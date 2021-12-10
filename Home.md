@@ -2,6 +2,8 @@ Welcome to the autorest.java wiki!
 
 ## Guide for Developers
 
+- [AutoRest](https://github.com/Azure/autorest)
+- [ModelFour Options](https://github.com/Azure/autorest/tree/main/packages/extensions/modelerfour#modelfour-options)
 - [Developer Guide](https://github.com/Azure/autorest.java/tree/main/docs/developer)
 
 ## Convenient Utility from [REST API specifications](https://github.com/Azure/azure-rest-api-specs) to [SDK for Java](https://github.com/Azure/azure-sdk-for-java/)
