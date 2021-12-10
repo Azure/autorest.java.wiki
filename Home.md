@@ -1,6 +1,9 @@
 Welcome to the autorest.java wiki!
 
----
+## Convenient Utility from [REST API specifications](https://github.com/Azure/azure-rest-api-specs) to [SDK for Java](https://github.com/Azure/azure-sdk-for-java/)
+
+- Data-plane [Quickstart](https://github.com/Azure/azure-sdk-for-java/wiki/Protocol-Methods-Quickstart-with-AutoRest)
+- Management-plane [Pipeline](https://github.com/Azure/azure-sdk-for-java/wiki/%5BManagement%5D--OpenAPI-specs)
 
 ## Smoke Test Report
 
