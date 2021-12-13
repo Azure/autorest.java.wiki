@@ -1,8 +1,8 @@
-Generated at 2021-12-12T19:28:07.449378
+Generated at 2021-12-13T19:32:33.654865
 
-## Success (185)
+## Success (186)
 <details>
-<summary>RP count: 185</summary>
+<summary>RP count: 186</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -146,6 +146,7 @@ Generated at 2021-12-12T19:28:07.449378
 - redis
 - redisenterprise
 - relay
+- reservations
 - resourceconnector
 - resourcegraph
 - resourcehealth
@@ -196,11 +197,9 @@ Generated at 2021-12-12T19:28:07.449378
 - securityinsights
 - softwareplan
 
-## Failure at Build (5)
-- applicationinsights
+## Failure at Build (3)
 - authorization
 - botservice
-- chaos
 - iotspaces
 
 ## Logs
@@ -210,7 +209,7 @@ Generated at 2021-12-12T19:28:07.449378
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -252,97 +251,326 @@ FATAL: Error: Enum 'nextPartitionKey' cannot have a value ' ' that result in an 
 
 **stdout**
 ```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-applicationinsights >--
-[INFO] Building Microsoft Azure SDK for ApplicationInsights Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-applicationinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-applicationinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 237 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/target/classes
-[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/fluent/OperationsClient.java:[46,39] method list() is already defined in interface com.azure.resourcemanager.applicationinsights.fluent.OperationsClient
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/fluent/OperationsClient.java:[58,39] method list(com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.fluent.OperationsClient
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/models/Operations.java:[39,34] method list() is already defined in interface com.azure.resourcemanager.applicationinsights.models.Operations
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/models/Operations.java:[50,34] method list(com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.models.Operations
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[42,41] method list() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[47,41] method list(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[220,53] method listSinglePageAsync() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[253,53] method listSinglePageAsync(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[284,43] method listAsync() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[298,43] method listAsync(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[311,46] method list() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[325,46] method list(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[78,46] method list(java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl.OperationsService
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[43,76] incompatible types: com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner> cannot be converted to com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[48,76] incompatible types: com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner> cannot be converted to com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[233,42] incompatible types: bad return type in lambda expression
-    cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-      reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[265,17] incompatible types: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[285,29] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedFlux<>
-    reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[299,29] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedFlux<>
-    reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[312,33] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedIterable<>
-    reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[326,33] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedIterable<>
-    reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[INFO] 21 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.740 s
-[INFO] Finished at: 2021-12-12T18:08:12Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-applicationinsights: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/fluent/OperationsClient.java:[46,39] method list() is already defined in interface com.azure.resourcemanager.applicationinsights.fluent.OperationsClient
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/fluent/OperationsClient.java:[58,39] method list(com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.fluent.OperationsClient
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/models/Operations.java:[39,34] method list() is already defined in interface com.azure.resourcemanager.applicationinsights.models.Operations
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/models/Operations.java:[50,34] method list(com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.models.Operations
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[42,41] method list() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[47,41] method list(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[220,53] method listSinglePageAsync() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[253,53] method listSinglePageAsync(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[284,43] method listAsync() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[298,43] method listAsync(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[311,46] method list() is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[325,46] method list(com.azure.core.util.Context) is already defined in class com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[78,46] method list(java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context) is already defined in interface com.azure.resourcemanager.applicationinsights.implementation.OperationsClientImpl.OperationsService
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[43,76] incompatible types: com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner> cannot be converted to com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsImpl.java:[48,76] incompatible types: com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner> cannot be converted to com.azure.core.http.rest.PagedIterable<com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[233,42] incompatible types: bad return type in lambda expression
-[ERROR]     cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR]       reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[265,17] incompatible types: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[285,29] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedFlux<>
-[ERROR]     reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[299,29] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedFlux<>
-[ERROR]     reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[312,33] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedIterable<>
-[ERROR]     reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights/src/main/java/com/azure/resourcemanager/applicationinsights/implementation/OperationsClientImpl.java:[326,33] incompatible types: cannot infer type arguments for com.azure.core.http.rest.PagedIterable<>
-[ERROR]     reason: inference variable T has incompatible equality constraints com.azure.resourcemanager.applicationinsights.fluent.models.OperationLiveInner,com.azure.resourcemanager.applicationinsights.fluent.models.OperationInner
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+SourceMapConsumer.initialize is a no-op when running in node.js
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.4.5.
+   Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.4.5/nodemodules/@autorest/core/dist' (3.4.5)
+INFORMATION: > Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
+INFORMATION: > Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+INFORMATION: > Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
+INFORMATION: > Loading AutoRest extension '@autorest/modelerfour' (4.21.4->4.21.4)
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ApplicationInsightsComponentAvailableFeatures > properties > Result > items)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json:198:6
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ApplicationInsightsComponentFeature > properties > Capabilities > items)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json:238:6
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > MyWorkbook > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json:131:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Workbook > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-08-01/workbooks_API.json:106:5
+WARNING: Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/preview/2020-06-02-preview/livetoken_API.json:10:2
+WARNING (PreCheck/SchemaMissingType): The schema 'Operation-display' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'OperationListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'AnnotationsListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentAPIKeyListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkItemConfigurationsListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentFavorite' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsWebTestLocationsListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WebtestsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WebtestsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'webTestListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WebTest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WebTestProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplatesListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplate' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateGallery' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateLocalizedGallery' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateUpdateParameters' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateErrorFieldContract' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateError' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookTemplateErrorBody' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookResource-etag' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbooksListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbook' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookError' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ErrorDefinition' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'InnerErrorTrace' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookManagedIdentity' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookUserAssignedIdentities' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookResource-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponent' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'PrivateLinkScopedResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeBody' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeBodyFilters' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeResponse' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeStatusResponse' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+WARNING (PreCheck/CheckDuplicateSchemas): Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Modeler/MissingType): The schema 'ErrorDefinition-innererror' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json#/components/schemas/ErrorDefinition-innererror
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Modeler/MissingType): The schema 'WorkbookErrorDefinition-innerError' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-08-01/workbooks_API.json#/components/schemas/WorkbookErrorDefinition-innerError
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Modeler/MissingType): The schema 'ComponentPurgeBodyFilters-value' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/preview/2018-05-01-preview/components_API.json#/components/schemas/ComponentPurgeBodyFilters-value
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+INFORMATION (FluentNamer): Load fluent settings
+INFORMATION (FluentJavaSettings): Option, string, add-inner : null
+INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
+INFORMATION (FluentJavaSettings): Option, string, rename-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-model : null
+INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
+INFORMATION (FluentJavaSettings): Option, string, pom-file : null
+INFORMATION (FluentJavaSettings): Option, string, package-version : null
+INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
+INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
+INFORMATION (FluentNamer): Transform code model
+WARNING (FluentTransformer): Duplicate operations found in operation group 'Operations'
+INFORMATION (NamingConflictResolver): Rename operation group from 'ComponentLinkedStorageAccounts' to 'ComponentLinkedStorageAccountsOperation'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'WebTests'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'WorkbookTemplates'
+INFORMATION (OperationNameNormalization): Rename operation from 'listBySubscription' to 'list', in operation group 'MyWorkbooks'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'MyWorkbooks'
+INFORMATION (OperationNameNormalization): Rename operation from 'listBySubscription' to 'list', in operation group 'Workbooks'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'Workbooks'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'Components'
+INFORMATION (ResourceTypeNormalization): Add parent Resource, for 'WebtestsResource'
+INFORMATION (ResourceTypeNormalization): Add parent Resource, for 'WorkbookTemplateResource'
+INFORMATION (ResourceTypeNormalization): Add parent Resource, for 'MyWorkbookResource'
+INFORMATION (ResourceTypeNormalization): Change parent from 'TrackedResource' to 'Resource', for 'WorkbookResource'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'TrackedResource'
+INFORMATION (ResourceTypeNormalization): Add parent Resource, for 'ComponentsResource'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
+INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponse' to 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Modify error 'AnnotationError' as subclass of 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Modify error 'WorkItemConfigurationError' as subclass of 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Rename error from 'WorkbookTemplateError' to 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Modify error 'MyWorkbookError' as subclass of 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Modify error 'WorkbookError' as subclass of 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponseLinkedStorage' to 'ManagementError'
+INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
+INFORMATION (SchemaCleanup): Remove unused object schema 'WorkbookTemplateErrorFieldContract'
+INFORMATION (SchemaCleanup): Remove unused object schema 'TrackedResource'
+INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
+INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
+INFORMATION (SchemaCleanup): Remove unused object schema 'OperationsListResult'
+INFORMATION (SchemaCleanup): Remove unused object schema 'InnerErrorTrace'
+INFORMATION (SchemaCleanup): Remove unused object schema 'WorkbookInnerErrorTrace'
+INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
+INFORMATION (SchemaCleanup): Remove unused object schema 'OperationLive'
+INFORMATION (SchemaCleanup): Remove unused object schema 'OperationInfo'
+INFORMATION (FluentGen): Read YAML
+INFORMATION (FluentJavaSettings): Option, string, add-inner : null
+INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
+INFORMATION (FluentJavaSettings): Option, string, rename-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-model : null
+INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
+INFORMATION (FluentJavaSettings): Option, string, pom-file : null
+INFORMATION (FluentJavaSettings): Option, string, package-version : null
+INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
+INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
+INFORMATION (FluentGen): Map code model to client model
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentApiKey, Workbook, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponent, ComponentPurgeResponse, ComponentLinkedStorageAccounts, ApplicationInsightsComponentFavorite, ComponentPurgeStatusResponse, WorkItemConfiguration, Operation, ApplicationInsightsComponentQuotaStatus, WebTest, WorkbookTemplate, LiveTokenResponse, ApplicationInsightsComponentProactiveDetectionConfiguration, MyWorkbook, ApplicationInsightsComponentFeatureCapabilities, Annotation]
+INFORMATION (FluentGen): Java template for client model
+INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
+INFORMATION (ResourceParser): Fluent model 'WebTest' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'WebTest', method reference 'updateTags', body parameter 'TagsResource'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'WebTest', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'WebTest', method reference 'delete'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WorkbookTemplate', method reference 'createOrUpdate', body parameter 'WorkbookTemplateInner'
+INFORMATION (ResourceParser): Fluent model 'WorkbookTemplate' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'WorkbookTemplate', method reference 'update', body parameter 'WorkbookTemplateUpdateParameters'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'WorkbookTemplate', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'WorkbookTemplate', method reference 'delete'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'MyWorkbook', method reference 'createOrUpdate', body parameter 'MyWorkbookInner'
+INFORMATION (ResourceParser): Fluent model 'MyWorkbook' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'MyWorkbook', method reference 'update', body parameter 'MyWorkbookInner'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'MyWorkbook', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'MyWorkbook', method reference 'delete'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Workbook', method reference 'createOrUpdate', body parameter 'WorkbookInner'
+INFORMATION (ResourceParser): Fluent model 'Workbook' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'Workbook', method reference 'update', body parameter 'WorkbookUpdateParameters'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'Workbook', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'Workbook', method reference 'delete'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ApplicationInsightsComponent', method reference 'createOrUpdate', body parameter 'ApplicationInsightsComponentInner'
+INFORMATION (ResourceParser): Fluent model 'ApplicationInsightsComponent' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'ApplicationInsightsComponent', method reference 'updateTags', body parameter 'TagsResource'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'ApplicationInsightsComponent', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'ApplicationInsightsComponent', method reference 'delete'
+INFORMATION (ResourceActions): ResourceActions: Fluent model 'ApplicationInsightsComponent', action methods: [purge]
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ComponentLinkedStorageAccounts', method reference 'createAndUpdate', body parameter 'ComponentLinkedStorageAccountsInner'
+INFORMATION (ResourceParser): Fluent model 'ComponentLinkedStorageAccounts' as category NESTED_CHILD
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'ComponentLinkedStorageAccounts', method reference 'update', body parameter 'ComponentLinkedStorageAccountsPatch'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'ComponentLinkedStorageAccounts', method reference 'get'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'ComponentLinkedStorageAccounts', method reference 'delete'
+INFORMATION (ExampleParser): Parse collection method example 'AnnotationsList'
+INFORMATION (ExampleParser): Parse collection method example 'AnnotationsCreate'
+INFORMATION (ExampleParser): Parse collection method example 'AnnotationsDelete'
+INFORMATION (ExampleParser): Parse collection method example 'AnnotationsGet'
+INFORMATION (ExampleParser): Parse collection method example 'APIKeysList'
+INFORMATION (ExampleParser): Parse collection method example 'APIKeyCreate'
+INFORMATION (ExampleParser): Parse collection method example 'APIKeyDelete'
+INFORMATION (ExampleParser): Parse collection method example 'APIKeysGet'
+INFORMATION (ExampleParser): Parse collection method example 'ExportConfigurationsList'
+INFORMATION (ExampleParser): Parse collection method example 'ExportConfigurationPost'
+INFORMATION (ExampleParser): Parse collection method example 'ExportConfigurationDelete'
+INFORMATION (ExampleParser): Parse collection method example 'ExportConfigurationGet'
+INFORMATION (ExampleParser): Parse collection method example 'ExportConfigurationUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentCurrentBillingFeaturesGet'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentCurrentBillingFeaturesUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentCurrentBillingFeaturesGet'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentCurrentBillingFeaturesGet'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentCurrentBillingFeaturesGet'
+INFORMATION (ExampleParser): Parse collection method example 'ProactiveDetectionConfigurationsList'
+INFORMATION (ExampleParser): Parse collection method example 'ProactiveDetectionConfigurationGet'
+INFORMATION (ExampleParser): Parse collection method example 'ProactiveDetectionConfigurationUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationsList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationsCreate'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationsGetDefault'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationDelete'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationsGetDefault'
+INFORMATION (ExampleParser): Parse collection method example 'WorkItemConfigurationsCreate'
+INFORMATION (ExampleParser): Parse collection method example 'FavoritesList'
+INFORMATION (ExampleParser): Parse collection method example 'FavoriteGet'
+INFORMATION (ExampleParser): Parse collection method example 'FavoriteAdd'
+INFORMATION (ExampleParser): Parse collection method example 'FavoriteList'
+INFORMATION (ExampleParser): Parse collection method example 'FavoriteList'
+INFORMATION (ExampleParser): Parse collection method example 'WebTestLocationsList'
+INFORMATION (ExampleParser): Parse collection method example 'webTestListByResourceGroup'
+INFORMATION (ExampleParser): Parse collection method example 'webTestGet'
+INFORMATION (ExampleParser): Parse collection method example 'webTestDelete'
+INFORMATION (ExampleParser): Parse collection method example 'webTestList'
+INFORMATION (ExampleParser): Parse collection method example 'webTestListByComponent'
+INFORMATION (ExampleParser): Parse resource create example 'webTestCreate'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', resource define method 'define'
+INFORMATION (ExampleParser): Parse resource create example 'webTestUpdate'
+INFORMATION (ExampleParser): Parse resource update example 'webTestUpdateTags'
+INFORMATION (ExampleParser): Parse collection method example 'AnalyticsItemList'
+INFORMATION (ExampleParser): Parse collection method example 'AnalyticsItemGet'
+INFORMATION (ExampleParser): Parse collection method example 'AnalyticsItemPut'
+INFORMATION (ExampleParser): Parse collection method example 'AnalyticsItemDelete'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookTemplatesList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookTemplateGet'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookTemplateDelete'
+INFORMATION (ExampleParser): Parse resource create example 'WorkbookTemplateAdd'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WorkbookTemplate', resource define method 'define'
+INFORMATION (ExampleParser): Parse resource update example 'WorkbookTemplateUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList2'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList2'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookGet'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookDelete'
+INFORMATION (ExampleParser): Parse resource create example 'WorkbookAdd'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'MyWorkbook', resource define method 'define'
+INFORMATION (ExampleParser): Parse resource update example 'WorkbookUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksManagedList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksListSub'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList2'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbooksList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookGet1'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookManagedGet'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookGet'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookDelete'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookRevisionsList'
+INFORMATION (ExampleParser): Parse collection method example 'WorkbookRevisionGet'
+INFORMATION (ExampleParser): Parse resource create example 'WorkbookManagedAdd'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Workbook', resource define method 'define'
+INFORMATION (ExampleParser): Parse resource create example 'WorkbookAdd'
+INFORMATION (ExampleParser): Parse resource update example 'WorkbookUpdate'
+INFORMATION (ExampleParser): Parse resource update example 'WorkbookManagedUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentsList.json'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentListByResourceGroup'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentsDelete'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentGet'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentPurge'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentPurge'
+INFORMATION (ExampleParser): Parse resource create example 'ComponentCreate'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ApplicationInsightsComponent', resource define method 'define'
+INFORMATION (ExampleParser): Parse resource create example 'ComponentUpdate'
+INFORMATION (ExampleParser): Parse resource update example 'ComponentUpdateTagsOnly'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentLinkedStorageAccountsGet'
+INFORMATION (ExampleParser): Parse collection method example 'ComponentLinkedStorageAccountsDelete'
+INFORMATION (ExampleParser): Parse resource create example 'ComponentLinkedStorageAccountsCreateAndUpdate'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ComponentLinkedStorageAccounts', resource define method 'defineAndUpdate'
+INFORMATION (ExampleParser): Parse resource update example 'ComponentLinkedStorageAccountsUpdate'
+INFORMATION (ExampleParser): Parse collection method example 'Get live token for resource'
+INFORMATION (FluentJavaSettings): Option, string, tag : package-2021-11-01
+INFORMATION (FluentJavaSettings): Option, string, base-folder : .
+INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights
+INFORMATION (FluentJavaSettings): Option, string, azure-libraries-for-java-folder : null
+INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Insights/stable/2015-05-01/aiOperationsAPI.json, Microsoft.Insights/stable/2015-05-01/componentAnnotations_API.json, Microsoft.Insights/stable/2015-05-01/componentApiKeys_API.json, Microsoft.Insights/stable/2015-05-01/componentContinuousExport_API.json, Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json, Microsoft.Insights/stable/2015-05-01/componentProactiveDetection_API.json, Microsoft.Insights/stable/2015-05-01/componentWorkItemConfigs_API.json, Microsoft.Insights/stable/2015-05-01/favorites_API.json, Microsoft.Insights/stable/2015-05-01/webTestLocations_API.json, Microsoft.Insights/stable/2015-05-01/webTests_API.json, Microsoft.Insights/stable/2015-05-01/analyticsItems_API.json, Microsoft.Insights/stable/2020-11-20/workbookTemplates_API.json, Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json, Microsoft.Insights/stable/2021-08-01/workbooks_API.json, Microsoft.Insights/preview/2018-05-01-preview/components_API.json, Microsoft.Insights/preview/2020-03-01-preview/componentLinkedStorageAccounts_API.json, Microsoft.Insights/preview/2020-06-02-preview/livetokenAPI.json]
+INFORMATION (FluentGen): Write Java
+INFORMATION (JavaFormatter): Java version: 11.0.13
+INFORMATION (JavaFormatter): Java formatter enabled
+INFORMATION (FluentGen): Write Xml
+INFORMATION (FluentGen): Write Text
+[23.85 s] Generation Complete
 
 ```
 **stderr**
 ```
+ERROR (ExampleParser): Example value is not Map type: [{name=Title, value=Validate Only Title}, {name=Description, value=Validate Only Description}]
+ERROR (ExampleParser): Example value is not Map type: [{name=Title, value=Validate Only Title}, {name=Description, value=Validate Only Description}]
+ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
+ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
 
 ```
 </details>
@@ -379,8 +607,8 @@ FATAL: Error: Enum 'nextPartitionKey' cannot have a value ' ' that result in an 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.568 s
-[INFO] Finished at: 2021-12-12T18:09:28Z
+[INFO] Total time:  5.016 s
+[INFO] Finished at: 2021-12-13T18:09:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewDecisionProperties.java:[225,19] method principalId() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewDecisionProperties
@@ -410,7 +638,7 @@ FATAL: Error: Enum 'nextPartitionKey' cannot have a value ' ' that result in an 
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -868,7 +1096,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [GraphicalRunbookContent, Statistics, SoftwareUpdateConfigurationListResult, JobCollectionItem, SourceControl, Usage, Webhook, Runbook, LinkedWorkspace, DscNode, SourceControlSyncJobStream, SoftwareUpdateConfigurationMachineRunListResult, Operation, TestJob, Variable, KeyListResult, HybridRunbookWorkerGroup, SourceControlSyncJobById, Activity, Certificate, NodeCounts, DscCompilationJob, JobSchedule, PrivateEndpointConnection, RunbookDraftUndoEditResult, TypeField, SoftwareUpdateConfigurationRunListResult, SoftwareUpdateConfiguration, PrivateLinkResource, DscConfiguration, Job, Schedule, JobStreamListResult, AutomationAccount, HybridRunbookWorker, SoftwareUpdateConfigurationMachineRun, DscNodeReport, Credential, SoftwareUpdateConfigurationRun, ConnectionType, JobStream, SourceControlSyncJob, Connection, RunbookDraft, Module, Watcher, DscNodeConfiguration, SourceControlSyncJobStreamById, AgentRegistration]
+INFORMATION (FluentMapper): Add Inner to response types: [Credential, RunbookDraft, JobCollectionItem, Usage, JobStream, Operation, PrivateLinkResource, AgentRegistration, SoftwareUpdateConfigurationMachineRun, LinkedWorkspace, HybridRunbookWorker, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationListResult, TypeField, SoftwareUpdateConfigurationMachineRunListResult, Runbook, SourceControlSyncJobStreamById, TestJob, Job, Statistics, DscNodeReport, RunbookDraftUndoEditResult, Webhook, SourceControl, DscCompilationJob, GraphicalRunbookContent, JobStreamListResult, SourceControlSyncJob, Activity, DscNode, Module, SourceControlSyncJobById, Certificate, SourceControlSyncJobStream, NodeCounts, SoftwareUpdateConfiguration, DscNodeConfiguration, KeyListResult, ConnectionType, Watcher, SoftwareUpdateConfigurationRunListResult, PrivateEndpointConnection, Connection, Schedule, Variable, SoftwareUpdateConfigurationRun, AutomationAccount, DscConfiguration, JobSchedule]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
@@ -1126,7 +1354,7 @@ INFORMATION (ExampleParser): Parse collection method example 'Create or Update C
 ```
 **stderr**
 ```
-ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.IllegalStateException: model type not found for type String and value {name=SetupServer, location=East US 2, properties={description=sample configuration, source={type=embeddedContent, hash={algorithm=sha256, value=A9E5DB56BA21513F61E0B3868816FDC6D4DF5131F5617D7FF0D769674BD5072F}, value=Configuration SetupServer {
+ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.IllegalStateException: Model type not found for type String and value {name=SetupServer, location=East US 2, properties={description=sample configuration, source={type=embeddedContent, hash={algorithm=sha256, value=A9E5DB56BA21513F61E0B3868816FDC6D4DF5131F5617D7FF0D769674BD5072F}, value=Configuration SetupServer {
     Node localhost {
                                WindowsFeature IIS {
                                Name = "Web-Server";
@@ -1134,7 +1362,7 @@ ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.Illegal
         }
     }
 }}}}
-java.lang.IllegalStateException: model type not found for type String and value {name=SetupServer, location=East US 2, properties={description=sample configuration, source={type=embeddedContent, hash={algorithm=sha256, value=A9E5DB56BA21513F61E0B3868816FDC6D4DF5131F5617D7FF0D769674BD5072F}, value=Configuration SetupServer {
+java.lang.IllegalStateException: Model type not found for type String and value {name=SetupServer, location=East US 2, properties={description=sample configuration, source={type=embeddedContent, hash={algorithm=sha256, value=A9E5DB56BA21513F61E0B3868816FDC6D4DF5131F5617D7FF0D769674BD5072F}, value=Configuration SetupServer {
     Node localhost {
                                WindowsFeature IIS {
                                Name = "Web-Server";
@@ -1142,7 +1370,7 @@ java.lang.IllegalStateException: model type not found for type String and value 
         }
     }
 }}}}
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseNode(ExampleParser.java:620)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseNode(ExampleParser.java:630)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromMethodParameter(ExampleParser.java:529)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromParameter(ExampleParser.java:468)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseMethodForExample(ExampleParser.java:216)
@@ -1204,8 +1432,8 @@ java.lang.IllegalStateException: model type not found for type String and value 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.454 s
-[INFO] Finished at: 2021-12-12T18:14:38Z
+[INFO] Total time:  3.703 s
+[INFO] Finished at: 2021-12-13T18:15:09Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-botservice: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-botservice/src/main/java/com/azure/resourcemanager/botservice/models/Site.java:[306,17] method withSiteName(java.lang.String) is already defined in class com.azure.resourcemanager.botservice.models.Site
@@ -1230,61 +1458,188 @@ java.lang.IllegalStateException: model type not found for type String and value 
 
 **stdout**
 ```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -------< com.azure.resourcemanager:azure-resourcemanager-chaos >--------
-[INFO] Building Microsoft Azure SDK for Chaos Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-chaos ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-chaos ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 100 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/target/classes
-[INFO] 
-[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-chaos ---
-[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples added.
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-chaos ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/test/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ azure-resourcemanager-chaos ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 23 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/target/test-classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,381] illegal start of expression
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,406] ';' expected
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,407] illegal start of expression
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,436] ';' expected
-[INFO] 4 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.725 s
-[INFO] Finished at: 2021-12-12T18:15:56Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile (default-testCompile) on project azure-resourcemanager-chaos: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,381] illegal start of expression
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,406] ';' expected
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,407] illegal start of expression
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos/src/samples/java/com/azure/resourcemanager/chaos/generated/ExperimentsCreateOrUpdateSamples.java:[32,436] ';' expected
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+SourceMapConsumer.initialize is a no-op when running in node.js
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.4.5.
+   Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.4.5/nodemodules/@autorest/core/dist' (3.4.5)
+INFORMATION: > Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
+INFORMATION: > Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+INFORMATION: > Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
+INFORMATION: > Loading AutoRest extension '@autorest/modelerfour' (4.21.4->4.21.4)
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > targetType > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/targetTypes.json:20:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > targetTypeProperties > properties > propertiesSchema)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/targetTypes.json:53:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > targetTypeListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/targetTypes.json:80:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityType > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilityTypes.json:20:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityType > properties > properties)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilityTypes.json:29:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityTypeProperties > properties > parametersSchema)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilityTypes.json:61:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityTypeProperties > properties > urn)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilityTypes.json:66:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityTypeListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilityTypes.json:85:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > target > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/targets.json:20:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > targetListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/targets.json:57:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capability > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilities.json:20:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capability > properties > properties)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilities.json:25:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityProperties > properties > parametersSchema)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilities.json:52:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityProperties > properties > urn)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilities.json:57:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > capabilityListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/capabilities.json:76:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experiment > properties > systemData)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:65:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:127:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentCancelOperationResult > properties > statusUrl)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:376:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentStartOperationResult > properties > statusUrl)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:392:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentStatusListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:461:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentExecutionActionTargetDetailsProperties > properties > error)
+  keys: [ [32m'type'[39m, [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:496:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentExecutionDetailsListResult > properties > nextLink)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:534:5
+WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > experimentExecutionDetails > properties > properties)
+  keys: [ [32m'readOnly'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/chaos/resource-manager/Microsoft.Chaos/preview/2021-09-15-preview/types/experiments.json:560:5
+WARNING (PreCheck/CheckDuplicateSchemas): Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (UnkownSecurityScheme): Security scheme azure_auth is unknown and will not be processed. Only supported types are AADToken,AzureKey,Anonymous
+WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+INFORMATION (FluentNamer): Load fluent settings
+INFORMATION (FluentJavaSettings): Option, string, add-inner : null
+INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
+INFORMATION (FluentJavaSettings): Option, string, rename-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-model : null
+INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
+INFORMATION (FluentJavaSettings): Option, string, pom-file : null
+INFORMATION (FluentJavaSettings): Option, string, package-version : null
+INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
+INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
+INFORMATION (FluentNamer): Transform code model
+INFORMATION (OperationNameNormalization): Rename operation from 'listAll' to 'list', in operation group 'Experiments'
+INFORMATION (OperationNameNormalization): Rename operation from 'list' to 'listByResourceGroup', in operation group 'Experiments'
+INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'Experiments'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'Capability'
+INFORMATION (ResourceTypeNormalization): Change parent from 'TrackedResource' to 'Resource', for 'Experiment'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'TrackedResource'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'Target'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'TargetType'
+INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'CapabilityType'
+INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponse' to 'ManagementError'
+INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
+INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
+INFORMATION (SchemaCleanup): Remove unused object schema 'ErrorAdditionalInfo'
+INFORMATION (SchemaCleanup): Remove unused object schema 'TrackedResource'
+INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
+INFORMATION (FluentGen): Read YAML
+INFORMATION (FluentJavaSettings): Option, string, add-inner : null
+INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
+INFORMATION (FluentJavaSettings): Option, string, rename-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-model : null
+INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
+INFORMATION (FluentJavaSettings): Option, string, pom-file : null
+INFORMATION (FluentJavaSettings): Option, string, package-version : null
+INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
+INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
+INFORMATION (FluentGen): Map code model to client model
+INFORMATION (FluentMapper): Add Inner to response types: [CapabilityType, Target, TargetType, Operation, ExperimentCancelOperationResult, ExperimentExecutionDetails, ExperimentStatus, ExperimentStartOperationResult, Capability, Experiment]
+INFORMATION (FluentGen): Java template for client model
+INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
+INFORMATION (ResourceParser): Fluent model 'Experiment' as category RESOURCEGROUP_ASPARENT
+INFORMATION (ResourceUpdate): ResourceUpdate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
+INFORMATION (ResourceRefresh): ResourceRefresh: Fluent model 'Experiment', method reference 'getByResourceGroup'
+INFORMATION (ResourceDelete): ResourceDelete: Fluent model 'Experiment', method reference 'delete'
+INFORMATION (ResourceActions): ResourceActions: Fluent model 'Experiment', action methods: [cancel, start]
+INFORMATION (ExampleParser): Parse collection method example 'List all Capabilities that extend a virtual machine Target resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Get a Capability that extends a virtual machine Target resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Delete a Capability that extends a virtual machine Target resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Create/update a Capability that extends a virtual machine Target resource.'
+INFORMATION (ExampleParser): Parse collection method example 'List all Experiments in a subscription.'
+INFORMATION (ExampleParser): Parse collection method example 'List all Experiments in a resource group.'
+INFORMATION (ExampleParser): Parse collection method example 'Delete a Experiment in a resource group.'
+INFORMATION (ExampleParser): Parse collection method example 'Get a Experiment in a resource group.'
+INFORMATION (ExampleParser): Parse collection method example 'Cancel a running Experiment.'
+INFORMATION (ExampleParser): Parse collection method example 'Start a Experiment.'
+INFORMATION (ExampleParser): Parse collection method example 'List all statuses of a Experiment.'
+INFORMATION (ExampleParser): Parse collection method example 'Get the status of a Experiment.'
+INFORMATION (ExampleParser): Parse collection method example 'List experiment executions details'
+INFORMATION (ExampleParser): Parse collection method example 'Get experiment execution details'
+INFORMATION (ExampleParser): Parse resource create example 'Create/update a Experiment in a resource group.'
+INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', resource define method 'define'
+INFORMATION (ExampleParser): Skip possible resource create example 'Create/update a Experiment in a resource group.' in update
+INFORMATION (ExampleParser): Parse collection method example 'List all Targets that extend a virtual machine resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Get a Target that extends a virtual machine resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Delete a Target that extends a virtual machine resource.'
+INFORMATION (ExampleParser): Parse collection method example 'Create/update a Target that extends a virtual machine resource.'
+INFORMATION (ExampleParser): Parse collection method example 'List all Target Types for westus2 location.'
+INFORMATION (ExampleParser): Parse collection method example 'Get a Target Type for westus2 location'
+INFORMATION (ExampleParser): Parse collection method example 'List all Capability Types for a virtual machine Target resource on westus2 location.'
+INFORMATION (ExampleParser): Parse collection method example 'Get a Capability Type for a virtual machine Target resource on westus2 location.'
+INFORMATION (FluentJavaSettings): Option, string, tag : package-2021-09-15-preview
+INFORMATION (FluentJavaSettings): Option, string, base-folder : .
+INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos
+INFORMATION (FluentJavaSettings): Option, string, azure-libraries-for-java-folder : null
+INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Chaos/preview/2021-09-15-preview/capabilities.json, Microsoft.Chaos/preview/2021-09-15-preview/experiments.json, Microsoft.Chaos/preview/2021-09-15-preview/operations.json, Microsoft.Chaos/preview/2021-09-15-preview/targets.json, Microsoft.Chaos/preview/2021-09-15-preview/targetTypes.json, Microsoft.Chaos/preview/2021-09-15-preview/capabilityTypes.json]
+INFORMATION (FluentGen): Write Java
+INFORMATION (JavaFormatter): Java version: 11.0.13
+INFORMATION (JavaFormatter): Java formatter enabled
+INFORMATION (FluentGen): Write Xml
+INFORMATION (FluentGen): Write Text
+[14.04 s] Generation Complete
 
 ```
 **stderr**
 ```
+ERROR (ExampleParser): Example value is not List type: {restartWhenComplete=true}
 
 ```
 </details>
@@ -1295,7 +1650,7 @@ java.lang.IllegalStateException: model type not found for type String and value 
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -1322,7 +1677,7 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -1449,7 +1804,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [IOsmamPolicy, OperationResult, FlaggedEnrolledApp, GroupItem, AndroidMamPolicy, Device, Location, FlaggedUser, WipeDeviceOperationResult, Application]
+INFORMATION (FluentMapper): Add Inner to response types: [GroupItem, FlaggedUser, WipeDeviceOperationResult, OperationResult, FlaggedEnrolledApp, IOsmamPolicy, Location, Device, AndroidMamPolicy, Application]
 
 ```
 **stderr**
@@ -1507,8 +1862,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.233 s
-[INFO] Finished at: 2021-12-12T18:42:12Z
+[INFO] Total time:  2.340 s
+[INFO] Finished at: 2021-12-13T18:44:13Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1534,7 +1889,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -1560,7 +1915,7 @@ Use --help to get help information.
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -1711,39 +2066,12 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 </details>
 
 <details>
-<summary>reservations</summary>
-
-**stdout**
-```
-SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.4.5.
-Failure:
-
-```
-**stderr**
-```
-Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
-Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
-    at SharedLock.acquire (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/vendors-common_temp_node_modules_pnpm_azure-tools_uri_3_1_1_node_modules_azure-tools_uri_dist-d8365b.js:657:19)
-    at Function.Create (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:10056:61)
-    at isAutorestUpdateAvailable (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:37:24)
-    at checkForAutoRestUpdate (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:24:32)
-    at resolveCoreVersion (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:580:5)
-    at main (/opt/hostedtoolcache/node/16.13.0/x64/lib/node_modules/autorest/dist/app.js:107:33)
-
-```
-</details>
-
-<details>
 <summary>resources</summary>
 
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -1769,7 +2097,7 @@ Use --help to get help information.
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -2066,7 +2394,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [EntityTimelineResponse, WatchlistItem, Settings, Relation, ThreatIntelligenceInformation, BookmarkExpandResponse, AlertRuleTemplate, IncidentAlertList, AutomationRule, SourceControl, Watchlist, DataConnector, IncidentComment, TeamInformation, SentinelOnboardingStatesList, SettingList, EntityGetInsightsResponse, DataConnectorRequirementsState, Bookmark, EnrichmentIpGeodata, SentinelOnboardingState, OfficeConsent, EntityQueryTemplate, Entity, IncidentEntitiesResponse, ThreatIntelligenceMetricsList, AlertRule, IncidentBookmarkList, MetadataModel, Repo, Incident, Operation, EntityQuery, EntityExpandResponse, EnrichmentDomainWhois, GetQueriesResponse, ActionResponse]
+INFORMATION (FluentMapper): Add Inner to response types: [EntityGetInsightsResponse, SettingList, Watchlist, AlertRuleTemplate, DataConnectorRequirementsState, EnrichmentDomainWhois, EntityQuery, Incident, GetQueriesResponse, ThreatIntelligenceMetricsList, Operation, OfficeConsent, SourceControl, AutomationRule, EntityExpandResponse, IncidentAlertList, TeamInformation, AlertRule, Relation, MetadataModel, WatchlistItem, EntityTimelineResponse, DataConnector, SentinelOnboardingStatesList, Repo, BookmarkExpandResponse, EnrichmentIpGeodata, EntityQueryTemplate, Entity, IncidentEntitiesResponse, ActionResponse, IncidentBookmarkList, Bookmark, ThreatIntelligenceInformation, Settings, SentinelOnboardingState, IncidentComment]
 INFORMATION (FluentMapper): Add Inner for type 'TeamInformation': [IncidentProperties]
 INFORMATION (FluentMapper): Add Inner for type 'IncidentProperties': []
 
@@ -2113,7 +2441,7 @@ java.lang.IllegalArgumentException: discriminator not found in type ThreatIntell
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -2210,26 +2538,26 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
-WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
 WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
+WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3132:8 ($.definitions.Liveness.properties.live)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -2266,7 +2594,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Process, Port, ClientGroup, ClientGroupMember, Machine, ClientGroupMembersCount, MachinesSummary, MachineGroup, Liveness, Connection, MapResponse]
+INFORMATION (FluentMapper): Add Inner to response types: [Process, ClientGroupMembersCount, Machine, ClientGroupMember, ClientGroup, Liveness, MachinesSummary, MapResponse, MachineGroup, Port, Connection]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -2347,7 +2675,7 @@ ERROR (XmsEnumValidation/R2018/SDKViolation): The enum types should have x-ms-en
 **stdout**
 ```
 SourceMapConsumer.initialize is a no-op when running in node.js
-AutoRest code generation utility [cli version: 3.5.1; node: v16.13.0]
+AutoRest code generation utility [cli version: 3.5.1; node: v16.13.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.4.5.
@@ -2390,10 +2718,10 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
+WARNING (FluentTransformer): Duplicate operations found in operation group 'Operations'
 WARNING (OperationNameNormalization): Conflict operation name found after attempted rename '[register]', in operation group 'SoftwarePlan'
 WARNING (OperationNameNormalization): Conflict operation name found after attempted rename '[get, update, create, list, delete]', in operation group 'HybridUseBenefit'
 WARNING (OperationNameNormalization): Conflict operation name found after attempted rename '[list]', in operation group 'HybridUseBenefitRevision'
-WARNING (OperationNameNormalization): Conflict operation name found after attempted rename '[list]', in operation group 'Operations'
 INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'HybridUseBenefitModel'
 INFORMATION (ErrorTypeNormalization): Rename error from 'Error' to 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
