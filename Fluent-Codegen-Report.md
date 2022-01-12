@@ -1,4 +1,4 @@
-Generated at 2022-01-11T19:31:28.433623
+Generated at 2022-01-12T19:19:29.133115
 
 ## Success (189)
 <details>
@@ -564,7 +564,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.13
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[22.99 s] Generation Complete
+[20 s] Generation Complete
 
 ```
 **stderr**
@@ -609,8 +609,8 @@ ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.683 s
-[INFO] Finished at: 2022-01-11T18:09:57Z
+[INFO] Total time:  4.102 s
+[INFO] Finished at: 2022-01-12T18:09:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewDecisionProperties.java:[225,19] method principalId() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewDecisionProperties
@@ -1098,10 +1098,10 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [SoftwareUpdateConfigurationRun, PrivateEndpointConnection, Credential, Module, SoftwareUpdateConfigurationListResult, SourceControl, Webhook, Certificate, JobStream, DscNodeReport, RunbookDraftUndoEditResult, NodeCounts, Job, Statistics, TypeField, JobStreamListResult, SourceControlSyncJobStreamById, Runbook, SoftwareUpdateConfigurationMachineRun, SoftwareUpdateConfiguration, JobCollectionItem, Watcher, AutomationAccount, Activity, PrivateLinkResource, SourceControlSyncJobById, Operation, DscCompilationJob, GraphicalRunbookContent, TestJob, Usage, Schedule, DscNode, LinkedWorkspace, DscConfiguration, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationMachineRunListResult, AgentRegistration, HybridRunbookWorker, KeyListResult, Variable, ConnectionType, SourceControlSyncJob, SourceControlSyncJobStream, RunbookDraft, JobSchedule, SoftwareUpdateConfigurationRunListResult, Connection, DscNodeConfiguration]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
+INFORMATION (FluentMapper): Add Inner to response types: [GraphicalRunbookContent, Webhook, JobStreamListResult, Variable, Credential, SourceControlSyncJobById, SourceControl, Operation, Job, AutomationAccount, TestJob, DscNodeReport, HybridRunbookWorker, AgentRegistration, Statistics, PrivateEndpointConnection, Connection, JobCollectionItem, SoftwareUpdateConfigurationMachineRunListResult, Activity, RunbookDraftUndoEditResult, Schedule, DscNodeConfiguration, SourceControlSyncJob, KeyListResult, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationListResult, ConnectionType, RunbookDraft, DscConfiguration, Runbook, Watcher, TypeField, SoftwareUpdateConfigurationRunListResult, Certificate, Usage, NodeCounts, SoftwareUpdateConfiguration, PrivateLinkResource, JobStream, SourceControlSyncJobStreamById, SourceControlSyncJobStream, SoftwareUpdateConfigurationMachineRun, JobSchedule, SoftwareUpdateConfigurationRun, LinkedWorkspace, DscCompilationJob, DscNode, Module]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1434,8 +1434,8 @@ java.lang.IllegalStateException: Model type not found for type String and value 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.596 s
-[INFO] Finished at: 2022-01-11T18:15:16Z
+[INFO] Total time:  2.907 s
+[INFO] Finished at: 2022-01-12T18:13:35Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-botservice: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-botservice/src/main/java/com/azure/resourcemanager/botservice/models/Site.java:[306,17] method withSiteName(java.lang.String) is already defined in class com.azure.resourcemanager.botservice.models.Site
@@ -1592,7 +1592,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Experiment, ExperimentExecutionDetails, TargetType, Operation, ExperimentStartOperationResult, CapabilityType, ExperimentCancelOperationResult, ExperimentStatus, Target, Capability]
+INFORMATION (FluentMapper): Add Inner to response types: [ExperimentStatus, ExperimentCancelOperationResult, ExperimentStartOperationResult, ExperimentExecutionDetails, Target, Operation, TargetType, Experiment, Capability, CapabilityType]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1637,7 +1637,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.13
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[13.43 s] Generation Complete
+[11.58 s] Generation Complete
 
 ```
 **stderr**
@@ -1865,8 +1865,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.279 s
-[INFO] Finished at: 2022-01-11T18:43:17Z
+[INFO] Total time:  1.904 s
+[INFO] Finished at: 2022-01-12T18:37:49Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
