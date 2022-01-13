@@ -1,4 +1,4 @@
-Generated at 2022-01-12T19:19:29.133115
+Generated at 2022-01-13T09:21:58.209210
 
 ## Success (189)
 <details>
@@ -427,7 +427,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentExportConfiguration, WorkbookTemplate, ApplicationInsightsComponent, WebTest, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentFavorite, Operation, Annotation, WorkItemConfiguration, LiveTokenResponse, ApplicationInsightsComponentWebTestLocation, ComponentLinkedStorageAccounts, MyWorkbook, ApplicationInsightsComponentProactiveDetectionConfiguration, ComponentPurgeResponse, ApplicationInsightsComponentApiKey, Workbook, ComponentPurgeStatusResponse, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentAvailableFeatures]
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentWebTestLocation, WebTest, ApplicationInsightsComponentAvailableFeatures, WorkbookTemplate, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentProactiveDetectionConfiguration, Annotation, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentQuotaStatus, Operation, ApplicationInsightsComponentApiKey, ComponentPurgeResponse, Workbook, ApplicationInsightsComponent, WorkItemConfiguration, ApplicationInsightsComponentAnalyticsItem, MyWorkbook, ComponentLinkedStorageAccounts, LiveTokenResponse, ComponentPurgeStatusResponse, ApplicationInsightsComponentFavorite]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -564,7 +564,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.13
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[20 s] Generation Complete
+[23.54 s] Generation Complete
 
 ```
 **stderr**
@@ -609,8 +609,8 @@ ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.102 s
-[INFO] Finished at: 2022-01-12T18:09:01Z
+[INFO] Total time:  4.817 s
+[INFO] Finished at: 2022-01-13T07:58:02Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewDecisionProperties.java:[225,19] method principalId() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewDecisionProperties
@@ -1098,10 +1098,10 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [GraphicalRunbookContent, Webhook, JobStreamListResult, Variable, Credential, SourceControlSyncJobById, SourceControl, Operation, Job, AutomationAccount, TestJob, DscNodeReport, HybridRunbookWorker, AgentRegistration, Statistics, PrivateEndpointConnection, Connection, JobCollectionItem, SoftwareUpdateConfigurationMachineRunListResult, Activity, RunbookDraftUndoEditResult, Schedule, DscNodeConfiguration, SourceControlSyncJob, KeyListResult, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationListResult, ConnectionType, RunbookDraft, DscConfiguration, Runbook, Watcher, TypeField, SoftwareUpdateConfigurationRunListResult, Certificate, Usage, NodeCounts, SoftwareUpdateConfiguration, PrivateLinkResource, JobStream, SourceControlSyncJobStreamById, SourceControlSyncJobStream, SoftwareUpdateConfigurationMachineRun, JobSchedule, SoftwareUpdateConfigurationRun, LinkedWorkspace, DscCompilationJob, DscNode, Module]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+INFORMATION (FluentMapper): Add Inner to response types: [Variable, SourceControlSyncJobById, Schedule, DscNode, SoftwareUpdateConfigurationRunListResult, SourceControlSyncJobStream, NodeCounts, PrivateEndpointConnection, SoftwareUpdateConfiguration, AgentRegistration, JobSchedule, RunbookDraftUndoEditResult, Usage, TestJob, Module, DscCompilationJob, SoftwareUpdateConfigurationListResult, DscConfiguration, Activity, Webhook, Credential, JobStream, Certificate, SoftwareUpdateConfigurationMachineRunListResult, DscNodeConfiguration, HybridRunbookWorker, LinkedWorkspace, SoftwareUpdateConfigurationRun, Runbook, PrivateLinkResource, Connection, KeyListResult, HybridRunbookWorkerGroup, SourceControlSyncJobStreamById, Job, TypeField, SoftwareUpdateConfigurationMachineRun, JobStreamListResult, Operation, ConnectionType, SourceControlSyncJob, DscNodeReport, JobCollectionItem, RunbookDraft, GraphicalRunbookContent, AutomationAccount, Watcher, Statistics, SourceControl]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
+INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1434,8 +1434,8 @@ java.lang.IllegalStateException: Model type not found for type String and value 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.907 s
-[INFO] Finished at: 2022-01-12T18:13:35Z
+[INFO] Total time:  3.668 s
+[INFO] Finished at: 2022-01-13T08:03:31Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-botservice: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-botservice/src/main/java/com/azure/resourcemanager/botservice/models/Site.java:[306,17] method withSiteName(java.lang.String) is already defined in class com.azure.resourcemanager.botservice.models.Site
@@ -1592,7 +1592,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ExperimentStatus, ExperimentCancelOperationResult, ExperimentStartOperationResult, ExperimentExecutionDetails, Target, Operation, TargetType, Experiment, Capability, CapabilityType]
+INFORMATION (FluentMapper): Add Inner to response types: [Experiment, ExperimentExecutionDetails, TargetType, Operation, ExperimentStartOperationResult, CapabilityType, ExperimentCancelOperationResult, ExperimentStatus, Target, Capability]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1637,7 +1637,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.13
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[11.58 s] Generation Complete
+[13.84 s] Generation Complete
 
 ```
 **stderr**
@@ -1814,8 +1814,8 @@ INFORMATION (FluentMapper): Add Inner to response types: [IOsmamPolicy, WipeDevi
 ```
 ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
-	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:108)
-	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:73)
+	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:111)
+	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:76)
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:117)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:39)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:98)
@@ -1865,8 +1865,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.904 s
-[INFO] Finished at: 2022-01-12T18:37:49Z
+[INFO] Total time:  2.149 s
+[INFO] Finished at: 2022-01-13T08:32:43Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2211,16 +2211,16 @@ WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
-WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
-WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
 WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3132:8 ($.definitions.Liveness.properties.live)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3198:8 ($.definitions.MultipleMachinesMapRequest.properties.filterProcesses)
+WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
+WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
 INFORMATION (FluentNamer): Load fluent settings
 INFORMATION (FluentJavaSettings): Option, string, add-inner : null
 INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
@@ -2253,7 +2253,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ClientGroupMember, MapResponse, MachinesSummary, Machine, Port, ClientGroupMembersCount, Process, ClientGroup, MachineGroup, Connection, Liveness]
+INFORMATION (FluentMapper): Add Inner to response types: [MapResponse, Port, MachinesSummary, Connection, Machine, ClientGroupMember, Process, MachineGroup, ClientGroupMembersCount, Liveness, ClientGroup]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
