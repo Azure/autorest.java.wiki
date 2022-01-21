@@ -1,4 +1,4 @@
-Generated at 2022-01-20T19:32:04.423143
+Generated at 2022-01-21T19:19:18.943949
 
 ## Success (189)
 <details>
@@ -275,7 +275,7 @@ WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See 
   keys: [ [32m'readOnly'[39m ]
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-08-01/workbooks_API.json:106:5
 WARNING: Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/preview/2020-06-02-preview/livetoken_API.json:10:2
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-10-14/livetoken_API.json:10:2
 WARNING (PreCheck/SchemaMissingType): The schema 'Operation-display' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
 WARNING (PreCheck/SchemaMissingType): The schema 'OperationListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
 WARNING (PreCheck/SchemaMissingType): The schema 'AnnotationsListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -366,7 +366,7 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Modeler/MissingType): The schema 'ComponentPurgeBodyFilters-value' has no type or format information whatsoever. Location:
-   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/preview/2018-05-01-preview/components_API.json#/components/schemas/ComponentPurgeBodyFilters-value
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2020-02-02/components_API.json#/components/schemas/ComponentPurgeBodyFilters-value
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
@@ -381,7 +381,6 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
-WARNING (FluentTransformer): Duplicate operations found in operation group 'Operations'
 INFORMATION (NamingConflictResolver): Rename operation group from 'ComponentLinkedStorageAccounts' to 'ComponentLinkedStorageAccountsOperation'
 INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'WebTests'
 INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'WorkbookTemplates'
@@ -403,15 +402,17 @@ INFORMATION (ErrorTypeNormalization): Modify error 'WorkItemConfigurationError' 
 INFORMATION (ErrorTypeNormalization): Rename error from 'WorkbookTemplateError' to 'ManagementError'
 INFORMATION (ErrorTypeNormalization): Modify error 'MyWorkbookError' as subclass of 'ManagementError'
 INFORMATION (ErrorTypeNormalization): Modify error 'WorkbookError' as subclass of 'ManagementError'
+INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponseComponents' to 'ManagementError'
 INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponseLinkedStorage' to 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused object schema 'WorkbookTemplateErrorFieldContract'
 INFORMATION (SchemaCleanup): Remove unused object schema 'TrackedResource'
 INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
-INFORMATION (SchemaCleanup): Remove unused object schema 'OperationsListResult'
+INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused object schema 'InnerErrorTrace'
 INFORMATION (SchemaCleanup): Remove unused object schema 'WorkbookInnerErrorTrace'
+INFORMATION (SchemaCleanup): Remove unused object schema 'OperationsListResult'
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (SchemaCleanup): Remove unused object schema 'OperationLive'
 INFORMATION (SchemaCleanup): Remove unused object schema 'OperationInfo'
@@ -427,7 +428,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [WorkbookTemplate, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentProactiveDetectionConfiguration, MyWorkbook, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentFavorite, ApplicationInsightsComponentQuotaStatus, Workbook, ComponentPurgeResponse, WebTest, WorkItemConfiguration, Annotation, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponent, LiveTokenResponse, ComponentLinkedStorageAccounts, Operation, ComponentPurgeStatusResponse, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentApiKey, ApplicationInsightsComponentWebTestLocation]
+INFORMATION (FluentMapper): Add Inner to response types: [MyWorkbook, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentProactiveDetectionConfiguration, ComponentPurgeStatusResponse, WorkItemConfiguration, ApplicationInsightsComponentExportConfiguration, Operation, ApplicationInsightsComponentApiKey, ApplicationInsightsComponentWebTestLocation, WorkbookTemplate, ApplicationInsightsComponentFavorite, Workbook, ComponentPurgeResponse, ComponentLinkedStorageAccounts, LiveTokenResponse, ApplicationInsightsComponentFeatureCapabilities, WebTest, ApplicationInsightsComponentAnalyticsItem, Annotation, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponent]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -554,17 +555,17 @@ INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ComponentLinkedStora
 INFORMATION (ExampleParser): Parse resource update example 'ComponentLinkedStorageAccountsUpdate'
 INFORMATION (ExampleParser): Parse collection method example 'Get live token for resource'
 INFORMATION (FluentJavaSettings): Option, string, title : ApplicationInsightsManagementClient
-INFORMATION (FluentJavaSettings): Option, string, tag : package-2021-11-01
+INFORMATION (FluentJavaSettings): Option, string, tag : package-2022-01-11
 INFORMATION (FluentJavaSettings): Option, string, base-folder : .
 INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights
 INFORMATION (FluentJavaSettings): Option, string, azure-libraries-for-java-folder : null
-INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Insights/stable/2015-05-01/aiOperationsAPI.json, Microsoft.Insights/stable/2015-05-01/componentAnnotations_API.json, Microsoft.Insights/stable/2015-05-01/componentApiKeys_API.json, Microsoft.Insights/stable/2015-05-01/componentContinuousExport_API.json, Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json, Microsoft.Insights/stable/2015-05-01/componentProactiveDetection_API.json, Microsoft.Insights/stable/2015-05-01/componentWorkItemConfigs_API.json, Microsoft.Insights/stable/2015-05-01/favorites_API.json, Microsoft.Insights/stable/2015-05-01/webTestLocations_API.json, Microsoft.Insights/stable/2015-05-01/webTests_API.json, Microsoft.Insights/stable/2015-05-01/analyticsItems_API.json, Microsoft.Insights/stable/2020-11-20/workbookTemplates_API.json, Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json, Microsoft.Insights/stable/2021-08-01/workbooks_API.json, Microsoft.Insights/preview/2018-05-01-preview/components_API.json, Microsoft.Insights/preview/2020-03-01-preview/componentLinkedStorageAccounts_API.json, Microsoft.Insights/preview/2020-06-02-preview/livetokenAPI.json]
+INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Insights/stable/2015-05-01/aiOperationsAPI.json, Microsoft.Insights/stable/2015-05-01/componentAnnotations_API.json, Microsoft.Insights/stable/2015-05-01/componentApiKeys_API.json, Microsoft.Insights/stable/2015-05-01/componentContinuousExport_API.json, Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json, Microsoft.Insights/stable/2015-05-01/componentProactiveDetection_API.json, Microsoft.Insights/stable/2015-05-01/componentWorkItemConfigs_API.json, Microsoft.Insights/stable/2015-05-01/favorites_API.json, Microsoft.Insights/stable/2015-05-01/webTestLocations_API.json, Microsoft.Insights/stable/2015-05-01/webTests_API.json, Microsoft.Insights/stable/2015-05-01/analyticsItems_API.json, Microsoft.Insights/stable/2020-11-20/workbookTemplates_API.json, Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json, Microsoft.Insights/stable/2021-08-01/workbooks_API.json, Microsoft.Insights/stable/2020-02-02/components_API.json, Microsoft.Insights/preview/2020-03-01-preview/componentLinkedStorageAccounts_API.json, Microsoft.Insights/stable/2021-10-14/livetokenAPI.json]
 INFORMATION (FluentGen): Write Java
 INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[23.64 s] Generation Complete
+[19.67 s] Generation Complete
 
 ```
 **stderr**
@@ -612,8 +613,8 @@ ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.691 s
-[INFO] Finished at: 2022-01-20T18:09:53Z
+[INFO] Total time:  3.068 s
+[INFO] Finished at: 2022-01-21T18:08:22Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewHistoryScheduleSettings.java:[103,44] method type() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewHistoryScheduleSettings
@@ -1104,10 +1105,10 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [SourceControlSyncJobStreamById, SourceControl, JobCollectionItem, SoftwareUpdateConfiguration, NodeCounts, Module, Operation, DscCompilationJob, DscNode, KeyListResult, JobSchedule, Variable, SoftwareUpdateConfigurationRun, Webhook, SoftwareUpdateConfigurationMachineRun, RunbookDraftUndoEditResult, HybridRunbookWorkerGroup, Usage, Credential, AutomationAccount, PrivateLinkResource, DscNodeConfiguration, SoftwareUpdateConfigurationRunListResult, ConnectionType, LinkedWorkspace, JobStream, Schedule, RunbookDraft, Watcher, Runbook, Connection, JobStreamListResult, SoftwareUpdateConfigurationMachineRunListResult, Statistics, SourceControlSyncJob, GraphicalRunbookContent, TestJob, TypeField, SoftwareUpdateConfigurationListResult, SourceControlSyncJobById, Activity, Job, SourceControlSyncJobStream, PrivateEndpointConnection, DscConfiguration, AgentRegistration, DscNodeReport, Certificate, HybridRunbookWorker]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+INFORMATION (FluentMapper): Add Inner to response types: [SoftwareUpdateConfigurationRunListResult, LinkedWorkspace, Runbook, SourceControlSyncJob, JobCollectionItem, HybridRunbookWorkerGroup, JobStreamListResult, RunbookDraftUndoEditResult, SourceControl, SourceControlSyncJobById, SoftwareUpdateConfigurationRun, SoftwareUpdateConfigurationMachineRunListResult, SourceControlSyncJobStream, RunbookDraft, DscConfiguration, Statistics, NodeCounts, JobSchedule, Operation, PrivateEndpointConnection, Connection, Activity, HybridRunbookWorker, TestJob, Webhook, DscNode, SoftwareUpdateConfiguration, JobStream, PrivateLinkResource, Schedule, AgentRegistration, KeyListResult, SoftwareUpdateConfigurationMachineRun, SoftwareUpdateConfigurationListResult, SourceControlSyncJobStreamById, DscNodeConfiguration, Usage, Credential, Variable, Module, DscNodeReport, ConnectionType, Certificate, GraphicalRunbookContent, TypeField, Watcher, Job, AutomationAccount, DscCompilationJob]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
+INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1440,8 +1441,8 @@ java.lang.IllegalStateException: Model type not found for type String and value 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.514 s
-[INFO] Finished at: 2022-01-20T18:15:11Z
+[INFO] Total time:  3.023 s
+[INFO] Finished at: 2022-01-21T18:12:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-botservice: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-botservice/src/main/java/com/azure/resourcemanager/botservice/models/Site.java:[306,17] method withSiteName(java.lang.String) is already defined in class com.azure.resourcemanager.botservice.models.Site
@@ -1598,7 +1599,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ExperimentCancelOperationResult, ExperimentStartOperationResult, Target, Capability, ExperimentStatus, TargetType, Experiment, CapabilityType, Operation, ExperimentExecutionDetails]
+INFORMATION (FluentMapper): Add Inner to response types: [Target, ExperimentStartOperationResult, TargetType, Operation, ExperimentExecutionDetails, ExperimentStatus, Capability, ExperimentCancelOperationResult, Experiment, CapabilityType]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1643,7 +1644,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[13.55 s] Generation Complete
+[11.74 s] Generation Complete
 
 ```
 **stderr**
@@ -1813,7 +1814,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Application, OperationResult, AndroidMamPolicy, Device, WipeDeviceOperationResult, IOsmamPolicy, FlaggedEnrolledApp, Location, FlaggedUser, GroupItem]
+INFORMATION (FluentMapper): Add Inner to response types: [WipeDeviceOperationResult, OperationResult, Application, IOsmamPolicy, AndroidMamPolicy, GroupItem, Location, Device, FlaggedEnrolledApp, FlaggedUser]
 
 ```
 **stderr**
@@ -1871,8 +1872,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.341 s
-[INFO] Finished at: 2022-01-20T18:43:37Z
+[INFO] Total time:  1.961 s
+[INFO] Finished at: 2022-01-21T18:37:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
