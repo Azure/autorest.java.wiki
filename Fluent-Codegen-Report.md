@@ -1,8 +1,8 @@
-Generated at 2022-02-13T19:53:16.137031
+Generated at 2022-02-14T19:51:16.170850
 
-## Success (190)
+## Success (191)
 <details>
-<summary>RP count: 190</summary>
+<summary>RP count: 191</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -159,6 +159,7 @@ Generated at 2022-02-13T19:53:16.137031
 - search
 - security
 - securityandcompliance
+- securityinsights
 - serialconsole
 - servicebus
 - servicefabric
@@ -199,10 +200,9 @@ Generated at 2022-02-13T19:53:16.137031
 ## Failure at Codegen (1)
 - automation
 
-## Failure at Build (3)
+## Failure at Build (2)
 - authorization
 - iotspaces
-- securityinsights
 
 ## Logs
 <details>
@@ -429,7 +429,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Workbook, ComponentPurgeResponse, ApplicationInsightsComponentQuotaStatus, Operation, Annotation, MyWorkbook, ApplicationInsightsComponentAvailableFeatures, WorkItemConfiguration, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponent, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentFavorite, ApplicationInsightsComponentApiKey, ComponentPurgeStatusResponse, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentExportConfiguration, WebTest, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentProactiveDetectionConfiguration, ComponentLinkedStorageAccounts, WorkbookTemplate, LiveTokenResponse]
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentFavorite, ApplicationInsightsComponentApiKey, MyWorkbook, LiveTokenResponse, WebTest, ApplicationInsightsComponent, Annotation, ApplicationInsightsComponentQuotaStatus, WorkbookTemplate, Workbook, ApplicationInsightsComponentFeatureCapabilities, ComponentLinkedStorageAccounts, ApplicationInsightsComponentExportConfiguration, ComponentPurgeStatusResponse, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentProactiveDetectionConfiguration, WorkItemConfiguration, ComponentPurgeResponse, Operation, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentWebTestLocation]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -565,7 +565,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[28.51 s] Generation Complete
+[30.11 s] Generation Complete
 
 ```
 **stderr**
@@ -613,8 +613,8 @@ ERROR (ExampleParser): Example value is not Map type: [TagSample01, TagSample02]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.600 s
-[INFO] Finished at: 2022-02-13T18:11:29Z
+[INFO] Total time:  4.361 s
+[INFO] Finished at: 2022-02-14T18:11:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewHistoryScheduleSettings.java:[103,44] method type() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewHistoryScheduleSettings
@@ -1550,7 +1550,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ExperimentExecutionDetails, Target, TargetType, Capability, ExperimentCancelOperationResult, Experiment, Operation, ExperimentStatus, CapabilityType, ExperimentStartOperationResult]
+INFORMATION (FluentMapper): Add Inner to response types: [Operation, CapabilityType, ExperimentStartOperationResult, ExperimentStatus, TargetType, Capability, ExperimentExecutionDetails, Experiment, Target, ExperimentCancelOperationResult]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1594,7 +1594,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[16.2 s] Generation Complete
+[16.01 s] Generation Complete
 
 ```
 **stderr**
@@ -1764,7 +1764,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [FlaggedUser, FlaggedEnrolledApp, AndroidMamPolicy, IOsmamPolicy, Device, GroupItem, Location, WipeDeviceOperationResult, OperationResult, Application]
+INFORMATION (FluentMapper): Add Inner to response types: [Location, OperationResult, Device, GroupItem, IOsmamPolicy, WipeDeviceOperationResult, Application, FlaggedEnrolledApp, FlaggedUser, AndroidMamPolicy]
 
 ```
 **stderr**
@@ -1822,8 +1822,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.752 s
-[INFO] Finished at: 2022-02-13T18:53:31Z
+[INFO] Total time:  2.701 s
+[INFO] Finished at: 2022-02-14T18:52:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2052,65 +2052,6 @@ Use --help to get help information.
 </details>
 
 <details>
-<summary>securityinsights</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-securityinsights >--
-[INFO] Building Microsoft Azure SDK for SecurityInsights Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-securityinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-securityinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 672 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/classes
-[INFO] 
-[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-securityinsights ---
-[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/samples added.
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-securityinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ azure-resourcemanager-securityinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 101 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/test-classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/samples/java/com/azure/resourcemanager/securityinsights/generated/AutomationRulesCreateOrUpdateSamples.java:[28,30] incompatible types: <nulltype> cannot be converted to int
-[INFO] 1 error
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.951 s
-[INFO] Finished at: 2022-02-13T19:29:27Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile (default-testCompile) on project azure-resourcemanager-securityinsights: Compilation failure
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/samples/java/com/azure/resourcemanager/securityinsights/generated/AutomationRulesCreateOrUpdateSamples.java:[28,30] incompatible types: <nulltype> cannot be converted to int
-[ERROR] 
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
 <summary>service-map</summary>
 
 **stdout**
@@ -2225,14 +2166,14 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
+WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
 WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
 WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
-WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3132:8 ($.definitions.Liveness.properties.live)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -2269,7 +2210,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Connection, Port, MapResponse, Machine, Liveness, ClientGroup, Process, MachinesSummary, ClientGroupMember, ClientGroupMembersCount, MachineGroup]
+INFORMATION (FluentMapper): Add Inner to response types: [ClientGroup, ClientGroupMembersCount, Connection, Liveness, Process, MapResponse, Machine, MachinesSummary, MachineGroup, Port, ClientGroupMember]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
