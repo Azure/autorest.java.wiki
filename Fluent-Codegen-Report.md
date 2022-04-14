@@ -1,4 +1,4 @@
-Generated at 2022-04-13T19:25:44.270073
+Generated at 2022-04-14T19:42:03.938470
 
 ## Success (195)
 <details>
@@ -409,6 +409,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -456,13 +457,14 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Operation, ComponentLinkedStorageAccounts, ApplicationInsightsComponentAvailableFeatures, Workbook, MyWorkbook, ComponentPurgeStatusResponse, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentProactiveDetectionConfiguration, LiveTokenResponse, ComponentPurgeResponse, ApplicationInsightsComponentFavorite, Annotation, ApplicationInsightsComponentBillingFeatures, WorkbookTemplate, WebTest, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentApiKey, ApplicationInsightsComponentExportConfiguration, WorkItemConfiguration, ApplicationInsightsComponent]
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentProactiveDetectionConfiguration, ApplicationInsightsComponentFavorite, WebTest, ComponentPurgeResponse, Workbook, ComponentLinkedStorageAccounts, WorkItemConfiguration, ApplicationInsightsComponent, ComponentPurgeStatusResponse, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentFeatureCapabilities, LiveTokenResponse, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentAnalyticsItem, MyWorkbook, Operation, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentQuotaStatus, Annotation, ApplicationInsightsComponentApiKey, ApplicationInsightsComponentExportConfiguration, WorkbookTemplate]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -599,11 +601,17 @@ INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[21.44 s] Generation Complete
+[25.39 s] Generation Complete
 
 ```
 **stderr**
 ```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (ModelExampleUtil): Example value is not Map type: [{name=Title, value=Validate Only Title}, {name=Description, value=Validate Only Description}]
 ERROR (ModelExampleUtil): Example value is not Map type: [{name=Title, value=Validate Only Title}, {name=Description, value=Validate Only Description}]
 ERROR (ModelExampleUtil): Example value is not Map type: [TagSample01, TagSample02]
@@ -647,8 +655,8 @@ ERROR (ModelExampleUtil): Example value is not Map type: [TagSample01, TagSample
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.366 s
-[INFO] Finished at: 2022-04-13T18:09:09Z
+[INFO] Total time:  3.502 s
+[INFO] Finished at: 2022-04-14T18:10:53Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/fluent/models/AccessReviewHistoryScheduleSettings.java:[99,44] method type() is already defined in class com.azure.resourcemanager.authorization.fluent.models.AccessReviewHistoryScheduleSettings
@@ -1304,6 +1312,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -1341,13 +1350,14 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [SoftwareUpdateConfigurationRunListResult, Module, JobStream, HybridRunbookWorkerGroup, DscNode, JobSchedule, DscNodeConfiguration, Runbook, TypeField, ConnectionType, Statistics, RunbookDraft, Job, SourceControlSyncJobStreamById, Operation, Connection, Webhook, DscCompilationJob, LinkedWorkspace, Variable, DscConfiguration, SoftwareUpdateConfigurationMachineRun, PrivateEndpointConnection, SoftwareUpdateConfigurationMachineRunListResult, DscNodeReport, Credential, Schedule, GraphicalRunbookContent, KeyListResult, JobCollectionItem, SoftwareUpdateConfigurationListResult, AgentRegistration, SourceControlSyncJobById, JobStreamListResult, AutomationAccount, NodeCounts, TestJob, HybridRunbookWorker, Certificate, Activity, Watcher, SourceControl, RunbookDraftUndoEditResult, SourceControlSyncJob, Usage, SoftwareUpdateConfigurationRun, SourceControlSyncJobStream, SoftwareUpdateConfiguration, PrivateLinkResource]
+INFORMATION (FluentMapper): Add Inner to response types: [HybridRunbookWorkerGroup, NodeCounts, DscConfiguration, GraphicalRunbookContent, Watcher, ConnectionType, DscCompilationJob, PrivateEndpointConnection, LinkedWorkspace, JobCollectionItem, SourceControlSyncJobStream, KeyListResult, DscNodeConfiguration, SoftwareUpdateConfigurationMachineRun, TypeField, Schedule, PrivateLinkResource, SourceControlSyncJobById, Usage, SourceControlSyncJob, RunbookDraft, SoftwareUpdateConfigurationRunListResult, JobStreamListResult, DscNode, Certificate, Credential, SoftwareUpdateConfigurationMachineRunListResult, JobSchedule, Variable, SoftwareUpdateConfiguration, Statistics, Operation, Activity, RunbookDraftUndoEditResult, DscNodeReport, SoftwareUpdateConfigurationRun, SoftwareUpdateConfigurationListResult, Runbook, Webhook, SourceControl, JobStream, Connection, Module, AgentRegistration, AutomationAccount, HybridRunbookWorker, SourceControlSyncJobStreamById, Job, TestJob]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
@@ -1603,6 +1613,12 @@ INFORMATION (ExampleParser): Parse collection method example 'Create or Update C
 ```
 **stderr**
 ```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.IllegalStateException: Model type not found for type String and value {name=SetupServer, location=East US 2, properties={description=sample configuration, source={type=embeddedContent, hash={algorithm=sha256, value=A9E5DB56BA21513F61E0B3868816FDC6D4DF5131F5617D7FF0D769674BD5072F}, value=Configuration SetupServer {
     Node localhost {
                                WindowsFeature IIS {
@@ -1751,6 +1767,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -1778,13 +1795,14 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Capability, CapabilityType, TargetType, Operation, Target, Experiment, ExperimentStartOperationResult, ExperimentExecutionDetails, ExperimentStatus, ExperimentCancelOperationResult]
+INFORMATION (FluentMapper): Add Inner to response types: [ExperimentStatus, ExperimentCancelOperationResult, TargetType, CapabilityType, ExperimentExecutionDetails, Operation, ExperimentStartOperationResult, Experiment, Capability, Target]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1829,11 +1847,17 @@ INFORMATION (JavaFormatter): Java version: 11.0.14
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[12.21 s] Generation Complete
+[14.63 s] Generation Complete
 
 ```
 **stderr**
 ```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (ModelExampleUtil): Example value is not List type: {restartWhenComplete=true}
 
 ```
@@ -1960,6 +1984,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -1976,13 +2001,14 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [OuContainer, DomainService, OperationEntity]
+INFORMATION (FluentMapper): Add Inner to response types: [OuContainer, OperationEntity, DomainService]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -2008,6 +2034,12 @@ INFORMATION (ExampleParser): Parse resource update example 'Update Domain Servic
 ```
 **stderr**
 ```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (FluentGen): Failed to successfully run fluentgen plugin java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not be parsed at index 4
 java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not be parsed at index 4
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
@@ -2161,6 +2193,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -2213,17 +2246,24 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Device, Location, FlaggedUser, IOsmamPolicy, OperationResult, WipeDeviceOperationResult, GroupItem, AndroidMamPolicy, Application, FlaggedEnrolledApp]
+INFORMATION (FluentMapper): Add Inner to response types: [OperationResult, Location, IOsmamPolicy, Application, GroupItem, FlaggedUser, AndroidMamPolicy, Device, WipeDeviceOperationResult, FlaggedEnrolledApp]
 
 ```
 **stderr**
 ```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (FluentGen): Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:114)
@@ -2231,7 +2271,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:120)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:42)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:110)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:141)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:142)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:184)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:109)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:210)
@@ -2277,8 +2317,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.073 s
-[INFO] Finished at: 2022-04-13T18:40:38Z
+[INFO] Total time:  2.716 s
+[INFO] Finished at: 2022-04-14T18:48:16Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2614,6 +2654,8 @@ WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
+WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
 WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -2632,19 +2674,17 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
-WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
 WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
+WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:8 ($.definitions.Liveness.properties.live)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -2655,6 +2695,7 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
@@ -2675,13 +2716,14 @@ INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
 INFORMATION (FluentJavaSettings): Option, string, rename-model : null
 INFORMATION (FluentJavaSettings): Option, string, remove-model : null
 INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
+INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
 INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
 INFORMATION (FluentJavaSettings): Option, string, pom-file : null
 INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Port, Process, ClientGroupMember, ClientGroup, MachinesSummary, ClientGroupMembersCount, MapResponse, Connection, Machine, Liveness, MachineGroup]
+INFORMATION (FluentMapper): Add Inner to response types: [Port, MachineGroup, Liveness, Connection, MapResponse, Machine, Process, MachinesSummary, ClientGroupMembersCount, ClientGroup, ClientGroupMember]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -2746,6 +2788,12 @@ ERROR (XmsEnumValidation/R2018/SDKViolation): The enum types should have x-ms-en
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:8 ($.definitions.ProcessHostingConfiguration.properties.kind)
 ERROR (XmsEnumValidation/R2018/SDKViolation): The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:8 ($.definitions.MapRequest.properties.kind)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
   Error: Plugin model-validator reported failure.
 
 ```
