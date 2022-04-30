@@ -1,4 +1,4 @@
-Generated at 2022-04-29T19:28:19.232032
+Generated at 2022-04-30T19:25:43.578645
 
 ## Success (198)
 <details>
@@ -603,7 +603,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[21.02 s] Generation Complete
+[20.92 s] Generation Complete
 
 ```
 **stderr**
@@ -1741,7 +1741,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Target, ExperimentStatus, Capability, ExperimentCancelOperationResult, Experiment, CapabilityType, Operation, ExperimentExecutionDetails, ExperimentStartOperationResult, TargetType]
+INFORMATION (FluentMapper): Add Inner to response types: [Capability, ExperimentStatus, Operation, ExperimentCancelOperationResult, TargetType, Target, CapabilityType, ExperimentStartOperationResult, ExperimentExecutionDetails, Experiment]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1785,7 +1785,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[13.04 s] Generation Complete
+[11.79 s] Generation Complete
 
 ```
 **stderr**
@@ -1946,7 +1946,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [OuContainer, OperationEntity, DomainService]
+INFORMATION (FluentMapper): Add Inner to response types: [DomainService, OperationEntity, OuContainer]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -2255,8 +2255,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.082 s
-[INFO] Finished at: 2022-04-29T18:41:55Z
+[INFO] Total time:  2.023 s
+[INFO] Finished at: 2022-04-30T18:40:56Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2547,8 +2547,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.107 s
-[INFO] Finished at: 2022-04-29T18:56:48Z
+[INFO] Total time:  3.105 s
+[INFO] Finished at: 2022-04-30T18:55:13Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
