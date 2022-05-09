@@ -1,4 +1,4 @@
-Generated at 2022-05-08T19:26:09.364658
+Generated at 2022-05-09T19:53:35.849678
 
 ## Success (198)
 <details>
@@ -467,7 +467,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponent, ComponentPurgeResponse, ComponentLinkedStorageAccounts, WebTest, Operation, ApplicationInsightsComponentApiKey, Workbook, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentProactiveDetectionConfiguration, ApplicationInsightsComponentFavorite, WorkItemConfiguration, ComponentPurgeStatusResponse, WorkbookTemplate, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentQuotaStatus, LiveTokenResponse, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentAnalyticsItem, MyWorkbook, ApplicationInsightsComponentAvailableFeatures, Annotation]
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentExportConfiguration, WorkItemConfiguration, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponent, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentProactiveDetectionConfiguration, Workbook, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentApiKey, ComponentPurgeResponse, ComponentPurgeStatusResponse, ApplicationInsightsComponentBillingFeatures, ComponentLinkedStorageAccounts, ApplicationInsightsComponentWebTestLocation, Annotation, LiveTokenResponse, WorkbookTemplate, MyWorkbook, Operation, ApplicationInsightsComponentAvailableFeatures, WebTest, ApplicationInsightsComponentFavorite]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -603,7 +603,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[20.76 s] Generation Complete
+[26.58 s] Generation Complete
 
 ```
 **stderr**
@@ -1296,10 +1296,10 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Usage, Module, SoftwareUpdateConfigurationMachineRun, Schedule, RunbookDraft, AutomationAccount, Watcher, JobStream, Operation, DscNodeConfiguration, SourceControlSyncJobStream, SourceControlSyncJob, DscNode, Statistics, GraphicalRunbookContent, SourceControlSyncJobStreamById, SoftwareUpdateConfigurationListResult, DscNodeReport, JobStreamListResult, SoftwareUpdateConfigurationRun, SoftwareUpdateConfigurationRunListResult, KeyListResult, SoftwareUpdateConfiguration, PrivateEndpointConnection, ConnectionType, Credential, AgentRegistration, HybridRunbookWorkerGroup, TypeField, NodeCounts, DscCompilationJob, DscConfiguration, Variable, Certificate, RunbookDraftUndoEditResult, JobCollectionItem, JobSchedule, Activity, SourceControl, LinkedWorkspace, Connection, SourceControlSyncJobById, Job, PrivateLinkResource, TestJob, Webhook, SoftwareUpdateConfigurationMachineRunListResult, Runbook, HybridRunbookWorker]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+INFORMATION (FluentMapper): Add Inner to response types: [DscNodeConfiguration, SoftwareUpdateConfigurationListResult, NodeCounts, AutomationAccount, PrivateEndpointConnection, DscCompilationJob, Job, DscNodeReport, Activity, Connection, SourceControl, Module, JobStreamListResult, ConnectionType, JobSchedule, SourceControlSyncJobById, SourceControlSyncJob, DscConfiguration, Runbook, Schedule, JobStream, Credential, Operation, GraphicalRunbookContent, RunbookDraftUndoEditResult, DscNode, SoftwareUpdateConfigurationRun, Usage, SoftwareUpdateConfigurationRunListResult, LinkedWorkspace, Certificate, HybridRunbookWorkerGroup, Statistics, TypeField, Variable, JobCollectionItem, PrivateLinkResource, SourceControlSyncJobStream, SoftwareUpdateConfiguration, Webhook, AgentRegistration, TestJob, RunbookDraft, SoftwareUpdateConfigurationMachineRunListResult, Watcher, HybridRunbookWorker, SoftwareUpdateConfigurationMachineRun, SourceControlSyncJobStreamById, KeyListResult]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
+INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1785,7 +1785,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[12.27 s] Generation Complete
+[15.53 s] Generation Complete
 
 ```
 **stderr**
@@ -2191,7 +2191,7 @@ INFORMATION (FluentJavaSettings): Option, string, package-version : null
 INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
 INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [OperationResult, Application, Device, WipeDeviceOperationResult, AndroidMamPolicy, FlaggedEnrolledApp, FlaggedUser, IOsmamPolicy, GroupItem, Location]
+INFORMATION (FluentMapper): Add Inner to response types: [WipeDeviceOperationResult, IOsmamPolicy, GroupItem, Location, Application, FlaggedUser, OperationResult, Device, AndroidMamPolicy, FlaggedEnrolledApp]
 
 ```
 **stderr**
@@ -2255,8 +2255,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.991 s
-[INFO] Finished at: 2022-05-08T18:40:44Z
+[INFO] Total time:  2.502 s
+[INFO] Finished at: 2022-05-09T18:56:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2547,8 +2547,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.053 s
-[INFO] Finished at: 2022-05-08T18:55:17Z
+[INFO] Total time:  3.676 s
+[INFO] Finished at: 2022-05-09T19:14:55Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
