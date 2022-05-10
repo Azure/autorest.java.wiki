@@ -1,8 +1,8 @@
-Generated at 2022-05-09T19:53:35.849678
+Generated at 2022-05-10T19:56:16.241386
 
-## Success (198)
+## Success (199)
 <details>
-<summary>RP count: 198</summary>
+<summary>RP count: 199</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -73,6 +73,7 @@ Generated at 2022-05-09T19:53:35.849678
 - dnc
 - dns
 - dnsresolver
+- dynatrace
 - edgeorder
 - edgeorderpartner
 - education
@@ -407,17 +408,6 @@ WARNING (Modeler/MissingType): The schema 'ComponentPurgeBodyFilters-value' has 
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (NamingConflictResolver): Rename operation group from 'ComponentLinkedStorageAccounts' to 'ComponentLinkedStorageAccountsOperation'
 INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'WebTests'
@@ -455,19 +445,8 @@ INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (SchemaCleanup): Remove unused object schema 'OperationLive'
 INFORMATION (SchemaCleanup): Remove unused object schema 'OperationInfo'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentExportConfiguration, WorkItemConfiguration, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponent, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentProactiveDetectionConfiguration, Workbook, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentApiKey, ComponentPurgeResponse, ComponentPurgeStatusResponse, ApplicationInsightsComponentBillingFeatures, ComponentLinkedStorageAccounts, ApplicationInsightsComponentWebTestLocation, Annotation, LiveTokenResponse, WorkbookTemplate, MyWorkbook, Operation, ApplicationInsightsComponentAvailableFeatures, WebTest, ApplicationInsightsComponentFavorite]
+INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentProactiveDetectionConfiguration, ComponentPurgeResponse, WebTest, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentFavorite, ApplicationInsightsComponent, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentApiKey, MyWorkbook, LiveTokenResponse, WorkItemConfiguration, ApplicationInsightsComponentAnalyticsItem, Workbook, Annotation, ApplicationInsightsComponentFeatureCapabilities, Operation, ComponentLinkedStorageAccounts, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentAvailableFeatures, ComponentPurgeStatusResponse, ApplicationInsightsComponentBillingFeatures, WorkbookTemplate]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -593,17 +572,12 @@ INFORMATION (ExampleParser): Parse resource create example 'ComponentLinkedStora
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'ComponentLinkedStorageAccounts', resource define method 'defineAndUpdate'
 INFORMATION (ExampleParser): Parse resource update example 'ComponentLinkedStorageAccountsUpdate'
 INFORMATION (ExampleParser): Parse collection method example 'Get live token for resource'
-INFORMATION (FluentJavaSettings): Option, string, tag : package-2022-02-01
-INFORMATION (FluentJavaSettings): Option, string, base-folder : .
-INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-applicationinsights
-INFORMATION (FluentJavaSettings): Option, string, java-sdks-folder : null
-INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Insights/stable/2015-05-01/aiOperationsAPI.json, Microsoft.Insights/stable/2015-05-01/componentAnnotations_API.json, Microsoft.Insights/stable/2015-05-01/componentApiKeys_API.json, Microsoft.Insights/stable/2015-05-01/componentContinuousExport_API.json, Microsoft.Insights/stable/2015-05-01/componentFeaturesAndPricing_API.json, Microsoft.Insights/stable/2015-05-01/componentProactiveDetection_API.json, Microsoft.Insights/stable/2015-05-01/componentWorkItemConfigs_API.json, Microsoft.Insights/stable/2015-05-01/favorites_API.json, Microsoft.Insights/stable/2015-05-01/webTestLocations_API.json, Microsoft.Insights/stable/2015-05-01/webTests_API.json, Microsoft.Insights/stable/2015-05-01/analyticsItems_API.json, Microsoft.Insights/stable/2020-11-20/workbookTemplates_API.json, Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json, Microsoft.Insights/stable/2021-08-01/workbooks_API.json, Microsoft.Insights/stable/2020-02-02/components_API.json, Microsoft.Insights/preview/2020-03-01-preview/componentLinkedStorageAccounts_API.json, Microsoft.Insights/stable/2021-10-14/livetokenAPI.json]
 INFORMATION (FluentGen): Write Java
 INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[26.58 s] Generation Complete
+[27.65 s] Generation Complete
 
 ```
 **stderr**
@@ -1246,17 +1220,6 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (FluentTransformer): Rename ungrouped operation group to 'ResourceProvider'
 INFORMATION (SchemaNameNormalization): Override default name, from 'hostName' to 'hostname'
@@ -1284,19 +1247,8 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'RunbookCreateOrUpdateD
 INFORMATION (SchemaCleanup): Remove unused object schema 'RunbookCreateOrUpdateDraftParameters'
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [DscNodeConfiguration, SoftwareUpdateConfigurationListResult, NodeCounts, AutomationAccount, PrivateEndpointConnection, DscCompilationJob, Job, DscNodeReport, Activity, Connection, SourceControl, Module, JobStreamListResult, ConnectionType, JobSchedule, SourceControlSyncJobById, SourceControlSyncJob, DscConfiguration, Runbook, Schedule, JobStream, Credential, Operation, GraphicalRunbookContent, RunbookDraftUndoEditResult, DscNode, SoftwareUpdateConfigurationRun, Usage, SoftwareUpdateConfigurationRunListResult, LinkedWorkspace, Certificate, HybridRunbookWorkerGroup, Statistics, TypeField, Variable, JobCollectionItem, PrivateLinkResource, SourceControlSyncJobStream, SoftwareUpdateConfiguration, Webhook, AgentRegistration, TestJob, RunbookDraft, SoftwareUpdateConfigurationMachineRunListResult, Watcher, HybridRunbookWorker, SoftwareUpdateConfigurationMachineRun, SourceControlSyncJobStreamById, KeyListResult]
+INFORMATION (FluentMapper): Add Inner to response types: [Connection, TestJob, SourceControl, SoftwareUpdateConfigurationListResult, Runbook, SourceControlSyncJob, DscCompilationJob, RunbookDraft, SourceControlSyncJobStreamById, Operation, SoftwareUpdateConfiguration, Credential, Activity, SourceControlSyncJobById, Schedule, Module, AutomationAccount, DscNode, SoftwareUpdateConfigurationMachineRun, Watcher, ConnectionType, SoftwareUpdateConfigurationRun, SoftwareUpdateConfigurationMachineRunListResult, Statistics, DscNodeConfiguration, TypeField, JobSchedule, AgentRegistration, LinkedWorkspace, Certificate, HybridRunbookWorkerGroup, Job, Usage, JobCollectionItem, DscConfiguration, PrivateEndpointConnection, KeyListResult, PrivateLinkResource, Variable, HybridRunbookWorker, JobStreamListResult, JobStream, DscNodeReport, SourceControlSyncJobStream, GraphicalRunbookContent, SoftwareUpdateConfigurationRunListResult, RunbookDraftUndoEditResult, NodeCounts, Webhook]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
@@ -1701,17 +1653,6 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (OperationNameNormalization): Rename operation from 'listAll' to 'list', in operation group 'Experiments'
 INFORMATION (OperationNameNormalization): Rename operation from 'list' to 'listByResourceGroup', in operation group 'Experiments'
@@ -1729,19 +1670,8 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'ErrorAdditionalInfo'
 INFORMATION (SchemaCleanup): Remove unused object schema 'TrackedResource'
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ExperimentStartOperationResult, Operation, ExperimentExecutionDetails, ExperimentStatus, TargetType, ExperimentCancelOperationResult, Target, CapabilityType, Experiment, Capability]
+INFORMATION (FluentMapper): Add Inner to response types: [ExperimentStartOperationResult, TargetType, Capability, Operation, ExperimentCancelOperationResult, ExperimentExecutionDetails, ExperimentStatus, Experiment, CapabilityType, Target]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'Experiment', method reference 'createOrUpdate', body parameter 'ExperimentInner'
@@ -1775,17 +1705,12 @@ INFORMATION (ExampleParser): Parse collection method example 'List all Target Ty
 INFORMATION (ExampleParser): Parse collection method example 'Get a Target Type for westus2 location'
 INFORMATION (ExampleParser): Parse collection method example 'List all Capability Types for a virtual machine Target resource on westus2 location.'
 INFORMATION (ExampleParser): Parse collection method example 'Get a Capability Type for a virtual machine Target resource on westus2 location.'
-INFORMATION (FluentJavaSettings): Option, string, tag : package-2021-09-15-preview
-INFORMATION (FluentJavaSettings): Option, string, base-folder : .
-INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-chaos
-INFORMATION (FluentJavaSettings): Option, string, java-sdks-folder : null
-INFORMATION (FluentJavaSettings): List of input files : [Microsoft.Chaos/preview/2021-09-15-preview/capabilities.json, Microsoft.Chaos/preview/2021-09-15-preview/experiments.json, Microsoft.Chaos/preview/2021-09-15-preview/operations.json, Microsoft.Chaos/preview/2021-09-15-preview/targets.json, Microsoft.Chaos/preview/2021-09-15-preview/targetTypes.json, Microsoft.Chaos/preview/2021-09-15-preview/capabilityTypes.json]
 INFORMATION (FluentGen): Write Java
 INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[15.53 s] Generation Complete
+[15.2 s] Generation Complete
 
 ```
 **stderr**
@@ -1917,36 +1842,14 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (OperationNameNormalization): Rename operation from 'get' to 'getByResourceGroup', in operation group 'DomainServices'
 INFORMATION (ErrorTypeNormalization): Rename error from 'CloudError' to 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [OuContainer, DomainService, OperationEntity]
+INFORMATION (FluentMapper): Add Inner to response types: [DomainService, OuContainer, OperationEntity]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -2126,17 +2029,6 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (FluentTransformer): Rename ungrouped operation group to 'ResourceProvider'
 INFORMATION (SchemaNameNormalization): Override default name, from 'hostName' to 'hostname'
@@ -2179,19 +2071,8 @@ INFORMATION (SchemaNameNormalization): Override default name, from 'hostName' to
 INFORMATION (SchemaNameNormalization): Override default name, from 'hostName' to 'hostname'
 INFORMATION (ErrorTypeNormalization): Rename error from 'Error' to 'ManagementError'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [WipeDeviceOperationResult, IOsmamPolicy, GroupItem, Location, Application, FlaggedUser, OperationResult, Device, AndroidMamPolicy, FlaggedEnrolledApp]
+INFORMATION (FluentMapper): Add Inner to response types: [OperationResult, Device, FlaggedEnrolledApp, IOsmamPolicy, Application, GroupItem, Location, AndroidMamPolicy, FlaggedUser, WipeDeviceOperationResult]
 
 ```
 **stderr**
@@ -2255,8 +2136,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.502 s
-[INFO] Finished at: 2022-05-09T18:56:45Z
+[INFO] Total time:  2.682 s
+[INFO] Finished at: 2022-05-10T18:58:15Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2547,8 +2428,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.676 s
-[INFO] Finished at: 2022-05-09T19:14:55Z
+[INFO] Total time:  3.703 s
+[INFO] Finished at: 2022-05-10T19:16:49Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2673,8 +2554,12 @@ WARNING (PreCheck/SchemaMissingType): The schema 'Resource' with an undefined ty
     - openapi-document.json:31:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:119:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:215:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:237:3
 WARNING (PreCheck/SchemaMissingType): The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2763,10 +2648,6 @@ WARNING (PreCheck/SchemaMissingType): The schema 'MachineGroupMapRequest' with a
     - openapi-document.json:4675:3
 WARNING (PreCheck/CheckDuplicateSchemas): Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 WARNING (PreCheck/PropertyRedeclarationWarning): Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -2803,17 +2684,6 @@ WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive 
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3206:8 ($.definitions.MultipleMachinesMapRequest.properties.filterProcesses)
 INFORMATION (FluentNamer): Load fluent settings
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentNamer): Transform code model
 INFORMATION (SchemaNameNormalization): Override default name, from 'userName' to 'username'
 INFORMATION (ResourceTypeNormalization): Change parent from 'Resource' to 'ProxyResource', for 'CoreResource'
@@ -2824,19 +2694,8 @@ INFORMATION (ErrorTypeNormalization): Rename error from 'ErrorResponse' to 'Mana
 INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (FluentGen): Read YAML
-INFORMATION (FluentJavaSettings): Option, string, add-inner : null
-INFORMATION (FluentJavaSettings): Option, string, remove-inner : null
-INFORMATION (FluentJavaSettings): Option, string, rename-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-model : null
-INFORMATION (FluentJavaSettings): Option, string, preserve-model : null
-INFORMATION (FluentJavaSettings): Option, string, remove-operation-group : null
-INFORMATION (FluentJavaSettings): Option, string, name-for-ungrouped-operations : null
-INFORMATION (FluentJavaSettings): Option, string, pom-file : null
-INFORMATION (FluentJavaSettings): Option, string, package-version : null
-INFORMATION (FluentJavaSettings): Option, boolean, generate-samples : true
-INFORMATION (FluentJavaSettings): Option, boolean, sdk-integration : null
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Machine, MachinesSummary, MachineGroup, Port, ClientGroupMembersCount, ClientGroup, MapResponse, ClientGroupMember, Process, Connection, Liveness]
+INFORMATION (FluentMapper): Add Inner to response types: [Process, MapResponse, Connection, Port, ClientGroup, MachinesSummary, MachineGroup, ClientGroupMember, ClientGroupMembersCount, Liveness, Machine]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -2866,11 +2725,6 @@ INFORMATION (ExampleParser): Parse collection method example 'SMMachineGroupsCre
 INFORMATION (ExampleParser): Parse collection method example 'SMMachineGroupsGetGet'
 INFORMATION (ExampleParser): Parse collection method example 'SMMachineGroupsUpdatePut'
 INFORMATION (ExampleParser): Parse collection method example 'SMMachineGroupsDeleteDelete'
-INFORMATION (FluentJavaSettings): Option, string, tag : package-2015-11-preview
-INFORMATION (FluentJavaSettings): Option, string, base-folder : .
-INFORMATION (FluentJavaSettings): Option, string, output-folder : /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map
-INFORMATION (FluentJavaSettings): Option, string, java-sdks-folder : null
-INFORMATION (FluentJavaSettings): List of input files : [Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json]
 INFORMATION (FluentGen): Write Java
 INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
