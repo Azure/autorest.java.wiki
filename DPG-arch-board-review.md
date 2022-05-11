@@ -171,4 +171,57 @@ This is an overview of selected APIs to add.
   ```
 
   
-## Grow-up Example on Long-Running Operation
+## Grow-up Story on Long-Running Operation
+
+Since MetricsAdvisor does not contain long-running operation (LRO), we choose `azure-communication-phonenumbers` for grow-up story of the `SearchAvailablePhoneNumbers` method.
+
+### Initial DPG configuration
+
+We directly add the Java configuration to swagger `readme.java.md`, and sdk-automation will create the pull request, with all SDK CI pass.
+
+```yaml
+security: AADToken
+security-scopes: https://communication.azure.com//.default
+
+tag: package-phonenumber-2021-03-07
+
+output-folder: $(java-sdks-folder)/sdk/communication/azure-communication-phonenumbersdemo
+data-plane: true
+namespace: com.azure.communication.phonenumbersdemo
+
+service-name: PhoneNumbers
+service-versions:
+  - '2021-03-07'
+```
+
+[ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?revisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False), [Java code](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/3eabd2671260ed6aafd8b9fd4fc4f2f29aca7de8).
+
+### Write a test
+
+```java
+// request
+BinaryData body =
+        BinaryData.fromString(
+                "{\"areaCode\":\"425\",\"assignmentType\":\"application\",\"capabilities\":{\"calling\":\"none\",\"sms\":\"inbound+outbound\"},\"phoneNumberType\":\"tollFree\",\"quantity\":1}");
+RequestOptions requestOptions = new RequestOptions();
+SyncPoller<BinaryData, BinaryData> poller =
+        phoneNumbersClient.beginSearchAvailablePhoneNumbers("US", body, requestOptions);
+
+// poll once
+PollResponse<BinaryData> pollResponse = poller.poll();
+JsonNode pollResponseNode = MAPPER.readTree(pollResponse.getValue().toBytes());
+Assertions.assertEquals("search", pollResponseNode.get("operationType").asText());
+Assertions.assertEquals("notStarted", pollResponseNode.get("status").asText());
+
+// poll till completion
+PollResponse<BinaryData> lastPollResponse = poller.waitForCompletion();
+pollResponseNode = MAPPER.readTree(lastPollResponse.getValue().toBytes());
+Assertions.assertEquals("succeeded", pollResponseNode.get("status").asText());
+
+Assertions.assertEquals(LongRunningOperationStatus.SUCCESSFULLY_COMPLETED, lastPollResponse.getStatus());
+
+// final result
+BinaryData finalResult = poller.getFinalResult();
+JsonNode finalResultNode = MAPPER.readTree(finalResult.toBytes());
+Assertions.assertEquals("+18332705858", finalResultNode.get("phoneNumbers").get(0).asText());
+```
