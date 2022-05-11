@@ -267,7 +267,7 @@ SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> beginSearchAvailablePh
 
 Update configuration to
 1. Generate models from swagger (in implementation package), and expose some to user.
-2. Use the `PhoneNumberOperation` and `PhoneNumberSearchResult` as polling response and final result of the method.
+2. Use the `PhoneNumberOperation` and `PhoneNumberSearchResult` as polling response and final result of the method. AutoRest.Java would generate methods in implementation to help customization.
 ```yaml
 polling:
   PhoneNumbers_SearchAvailablePhoneNumbers:
