@@ -137,8 +137,8 @@ This is an overview of selected APIs to add.
    PagedIterable<BinaryData> response = metricsAdvisorAdministrationClient.listDataFeeds(requestOptions);
    BinaryData data = response.iterator().next();
    // Transformations to convert BinaryData to DataFeed object
-  DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
-  DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
+   DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
+   DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
    // use dataFeed
   ```
    
@@ -149,7 +149,7 @@ This is an overview of selected APIs to add.
    ListDataFeedFilter listDataFeedFilter = new ListDataFeedFilter();
    listDataFeedFilter.setDataFeedName("name_prefix");
    listDataFeedFilter.setCreator("demo@microsoft.com");
-   listDataFeedOptions.setListDataFeedFilter()
+   listDataFeedOptions.setListDataFeedFilter(listDataFeedFilter);
    PagedIterable<DataFeed> response = metricsAdvisorAdministrationClient.listDataFeeds();
    DataFeed dataFeed = response.iterator().next();
    //use dataFeed
