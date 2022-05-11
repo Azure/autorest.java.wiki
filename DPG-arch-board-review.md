@@ -186,6 +186,10 @@ namespace: com.azure.communication.phonenumbersdemo
 service-name: PhoneNumbers
 service-versions:
   - '2021-03-07'
+
+generate-samples: true
+generate-tests: true
+partial-update: true
 ```
 
 [ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?revisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False), [Java code](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/3eabd2671260ed6aafd8b9fd4fc4f2f29aca7de8).
@@ -219,3 +223,20 @@ BinaryData finalResult = poller.getFinalResult();
 JsonNode finalResultNode = MAPPER.readTree(finalResult.toBytes());
 Assertions.assertEquals("+18332705858", finalResultNode.get("phoneNumbers").get(0).asText());
 ```
+
+### Adapt to the non-standard LRO
+
+The test would fail, because it turned out that the LRO used in `SearchAvailablePhoneNumbers` method is not a standard one.
+
+The activation operation returns `operation-id` and `search-id` in headers, and uses these parameter for polling and getting final result.
+
+Therefore, developer is required to adapt to this, and provides a customized [PhoneNumbersSearchPollingStrategy](https://github.com/Azure/azure-sdk-for-java/blob/6338c084ae480f48a0029b85fd9b24dd722d4c4f/sdk/communication/azure-communication-phonenumbersdemo/src/main/java/com/azure/communication/phonenumbersdemo/implementation/PhoneNumbersSearchPollingStrategy.java), which implements above polling logic.
+
+And then update the configuration to let `SearchAvailablePhoneNumbers` method use the new `PhoneNumbersSearchPollingStrategy`.
+```yaml
+polling:
+  PhoneNumbers_SearchAvailablePhoneNumbers:
+    strategy: new com.azure.communication.phonenumbersdemo.implementation.PhoneNumbersSearchPollingStrategy<>(this, {httpPipeline}, null, {context})
+```
+
+There is no API change.
