@@ -35,8 +35,7 @@ We also generate [tests and samples](https://github.com/haolingdong-msft/metrics
 
 ### Add manual codes to the project
 
-Developers can add customized manual codes to the project, e.g. models and utils. Those manual codes need to pass arch board review. In this experiment, as MA is released and we already have our target SDK. For convenient purpose. I put all the manual classes from existing released code (target grow up codes) to this POC using the same namespace with the
-existing code. I did not change any of those code.
+Developers can add customized manual codes to the project, e.g. models and utils. In real case, those manual codes need to pass arch board review, and we will add manual code increamentally along with adding convenient methods. In this experiment, as MA is released and we already have our target SDK. For convenient purpose. I put all the manual classes from existing released code (target grow up codes) to this POC.
 
 Manual code: [API VIew](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=603cb6f7e7ad41499b6768cb2044c791&doc=False), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/7f0554c1a47e58757b4da9cdfcdff59dc69308ee)
 
