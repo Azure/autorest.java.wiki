@@ -70,7 +70,7 @@ This is an overview of selected APIs to add.
 |deleteDataFeed|DELETE|[API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=7384d93fddd84ffd86645da221a54392&doc=False&diffOnly=False&revisionId=3c03646e40b0412f90de084648710e2c)|[code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495)|
 
 
-#### Comparison between calling DPG protocol method and convenient methods
+#### Comparison between calling DPG protocol method and convenient method
 
 * getDataFeed
   
