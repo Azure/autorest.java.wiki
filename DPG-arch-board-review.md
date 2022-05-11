@@ -175,7 +175,7 @@ Since MetricsAdvisor does not contain long-running operation (LRO), we choose `a
 
 ### Initial DPG configuration
 
-We directly add the Java configuration to swagger `readme.java.md`, and sdk-automation will create the pull request, with all SDK CI pass.
+We directly add the Java configuration to swagger `readme.java.md`, and sdk-automation will create the pull request, with all SDK CI green.
 
 ```yaml
 security: AADToken
@@ -196,7 +196,8 @@ generate-tests: true
 partial-update: true
 ```
 
-[ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?revisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False). [Java code](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/3eabd2671260ed6aafd8b9fd4fc4f2f29aca7de8).
+* [ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?revisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False)
+* [Java code](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/3eabd2671260ed6aafd8b9fd4fc4f2f29aca7de8)
 
 ### Write a test
 
@@ -243,7 +244,8 @@ polling:
     strategy: new com.azure.communication.phonenumbersdemo.implementation.PhoneNumbersSearchPollingStrategy<>(this, {httpPipeline}, null, {context})
 ```
 
-There is no API change. [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/6338c084ae480f48a0029b85fd9b24dd722d4c4f) (only `PhoneNumbersSearchPollingStrategy.java` is hand-written).
+* No API change
+* [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/6338c084ae480f48a0029b85fd9b24dd722d4c4f) (only `PhoneNumbersSearchPollingStrategy.java` is hand-written)
 
 Test would pass now.
 
@@ -251,12 +253,12 @@ Test would pass now.
 
 Now, we are in the position to customize the `SearchAvailablePhoneNumbers` method.
 
-We can see in above code that uses the method, user is required to compose a JSON payload for the API, which is not convenient for a frequently used API.
+We can see in above code that uses the method, user is required to compose a JSON payload for the API, and parse the response as JSON, which is not convenient for a frequently used API.
 
-Developer would like to provide models for input and output of the method.
-After reviewing the models in swagger, we decide to re-use most of the models that directly generated from swagger.
+Developer chooses to provide models for input and output of the method.
+After reviewing the models in swagger, we decide to re-use some of the models that directly generated from swagger.
 
-Designed method would be
+Designed `SearchAvailablePhoneNumbers` method would be
 ```java
 SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> beginSearchAvailablePhoneNumbers(
     String countryCode, PhoneNumberType phoneNumberType, PhoneNumberAssignmentType assignmentType, 
@@ -278,7 +280,8 @@ custom-types: BillingFrequency,PhoneNumberAssignmentType,PhoneNumberCapabilities
 custom-types-subpackage: models
 ```
 
-[ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?diffRevisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False&diffOnly=False&revisionId=4048da5001f14312acf985a140bb8b35). [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/ea3ca197941e8bae5c717a701d9afd31e5b04e32) (`PhoneNumberOperation.java` and 3 methods in clients is hand-written).
+* [ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?diffRevisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False&diffOnly=False&revisionId=4048da5001f14312acf985a140bb8b35)
+* [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/ea3ca197941e8bae5c717a701d9afd31e5b04e32) (`PhoneNumberOperation.java` and 3 methods in clients is hand-written)
 
 Test can now use models as input and output.
 ```java
