@@ -171,34 +171,4 @@ This is an overview of selected APIs to add.
   Mono<Void> deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
   ```
 
-#### Convenient Methods Implementation Detail
-
-1. Add Query Parameters
-
-Use `requestOptions.addQueryParam()` to add query parameters.
-
-Example:
-
-```java
-requestOptions.addQueryParam("dataFeedName", "name");
-```
-
-Refer [listDataFeeds](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495) for example.
-
-2. Request Model Convert:
-
-Client model needs to be converted to `BinaryData` to call underline protocol methods. We use `BinaryData.fromObject()`
-to convert model to `BinaryData`.
-
-Refer [createDataFeed](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/acb4235e8c2f62bf497130cce7fc147818551565) for example.
-
-3. Response Model Convert:
-
-Response needs to be converted from `BinaryData` to client model. Below are the sample codes for model conversion
-for `PagedFlux` and `Mono`.
-
-* PagedFlux:
-  Refer [listDataFeeds](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495)
-* Mono:
-  Refer [createDataFeed]( https://github.com/haolingdong-msft/metrics-advisor-poc/commit/acb4235e8c2f62bf497130cce7fc147818551565)
   
