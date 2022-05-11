@@ -28,41 +28,40 @@ Highlight a few codegen properties:
 * **data-plane**: this enables data-plane codegen
 * **partial-update**: with this flag, user manually added/updated code will not be deleted in next codegen.
 
-DPG generated code like this: 
+DPG generated code: [API View](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=6919fc2319694d039069cd9e777e9d8b&doc=False
+), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/6b602c187bba2dec122da35837cbc4aedf051858)
 
-API View: https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=6919fc2319694d039069cd9e777e9d8b&doc=False
-
-code: https://github.com/haolingdong-msft/metrics-advisor-poc/commit/6b602c187bba2dec122da35837cbc4aedf051858
-
-### Add models/utils/other manual codes to the project
+### Add manual codes to the project
 
 Developers can add customized manual codes to the project, e.g. models and utils. Those manual codes need to pass arch board review. In this experiment, as MA is released and we already have our target SDK. For convenient purpose. I put all the manual classes from existing released code (target grow up codes) to this POC using the same namespace with the
 existing code. I did not change any of those code.
 
-Git commit for manual codes:
-https://github.com/haolingdong-msft/metrics-advisor-poc/commit/7f0554c1a47e58757b4da9cdfcdff59dc69308ee
+Manual code: [API VIew](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=603cb6f7e7ad41499b6768cb2044c791&doc=False), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/7f0554c1a47e58757b4da9cdfcdff59dc69308ee)
 
-### Customized Authentication
+### Customized authentication
 
 DPG supports AzureAD OAuth2 authentication and API key authentication.
 Refer [here](https://github.com/Azure/autorest/blob/main/docs/generate/authentication.md) for more detail.
 
-I added `MetricsAdvisorKeyCredential` authentication in `MetricsAdvisorClientBuilder`:
+I added a method that accepts MetricsAdvisorKeyCredential. Then modify createHttpPipeline() to handle MetricsAdvisorKeyCredential, putting keys to header.
 
-First provide a method which accepts a `MetricsAdvisorKeyCredential`. Then modify `createHttpPipeline()` to
-handle `MetricsAdvisorKeyCredential`, putting keys to header.
+Customized authentication code: [API View](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=603cb6f7e7ad41499b6768cb2044c791&doc=False&diffOnly=False&revisionId=dff270dd1f75419b86e43eff6f2dcac1#com.azure.ai.metricsadvisor.MetricsAdvisorAdministrationClientBuilder), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/79dbb93fb8ec395a6f79ea5971d6b4b2d090c765)
 
-API View: https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=603cb6f7e7ad41499b6768cb2044c791&doc=False&diffOnly=False&revisionId=dff270dd1f75419b86e43eff6f2dcac1#com.azure.ai.metricsadvisor.MetricsAdvisorAdministrationClientBuilder
+Usage:
+```java
+MetricsAdvisorAdministrationClientBuilder builder = new MetricsAdvisorAdministrationClientBuilder()
+            .endpoint(getEndpoint());
+builder.credential(new MetricsAdvisorKeyCredential("subscription_key", "api_key"));
+```
 
-Code: https://github.com/haolingdong-msft/metrics-advisor-poc/commit/79dbb93fb8ec395a6f79ea5971d6b4b2d090c765
-
-### Add Convenient methods
+### Add convenient methods
 
 We add a set of APIs to DPG code. Those methods are convenient to users, e.g. it can accept customized model as input value or return value.
 This is an overview of selected APIs to add.
 
 
-### Convenient APIs Overview
+#### Convenient APIs overview
+
 | API  | Method | API View | Code Reference |
 |------|--------|----------|----------------|
 |getDataFeed|GET|[API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=dff270dd1f75419b86e43eff6f2dcac1&doc=False&diffOnly=False&revisionId=11c5d413369e4f099e6e8db7157bebd5)|[code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/b86c9353a90c3cbf5709cb3c982b2ff175dc59d9)|
@@ -71,139 +70,133 @@ This is an overview of selected APIs to add.
 |deleteDataFeed|DELETE|[API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=7384d93fddd84ffd86645da221a54392&doc=False&diffOnly=False&revisionId=3c03646e40b0412f90de084648710e2c)|[code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495)|
 
 
-#### Comparison between calling pure DPG code and convenient methods
+#### Comparison between calling DPG protocol method and convenient methods
 
 * getDataFeed
+  
+  With pure DPG code, getting data feed is like below, we need to pass in requestOptions even we don't need it, in the response, we also need to convert `BinaryData` to `DataFeed` by ourselves.
+  
+  ```java
+  RequestOptions requestOptions = new RequestOptions();
+  Response<BinaryData> response =
+          metricsAdvisorAdministrationClient.getDataFeedByIdWithResponse(
+                  "01234567-8901-2345-6789-012345678901", requestOptions);
+  BinaryData data = response.getValue();
+  // Transformations to convert BinaryData to DataFeed object
+  DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
+  DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
+  // use datafeed
+  ```
 
-With pure DPG code, getting data feed is like below, we need to pass in requestOptions even we don't need it, in the response, we also need to convert `BinaryData` to `DataFeed` by ourselves.
-
-```
-RequestOptions requestOptions = new RequestOptions();
-Response<BinaryData> response =
-        metricsAdvisorAdministrationClient.getDataFeedByIdWithResponse(
-                "01234567-8901-2345-6789-012345678901", requestOptions);
-BinaryData data = response.getValue();
-// Transformations to convert BinaryData to DataFeed object
-DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
-DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
-// use datafeed
-```
-
-
-With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed directly from response:
-
-```
-metricsAdvisorAdministrationClient = metricsAdvisorAdministrationClientbuilder.buildClient();
-Response<DataFeed> response =
-        metricsAdvisorAdministrationClient.getDataFeedWithResponse(
-                "01234567-8901-2345-6789-012345678901");
-DataFeed dataFeed = response.getValue();
-//use datafeed
-```
+  With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed directly from response:
+  
+  ```java
+  Response<DataFeed> response =
+          metricsAdvisorAdministrationClient.getDataFeedWithResponse(
+                  "01234567-8901-2345-6789-012345678901");
+  DataFeed dataFeed = response.getValue();
+  //use datafeed
+  ```
 
 * createDataFeed
   
-With pure DPG code, when creating data feed, we need to create a `BinaryData` object first like using `BinaryData.fromString()` and pass it to the method, if we want to get the data feed being created, we also need to call `getDataFeed()` to get the data feed.
+  With pure DPG code, when creating data feed, we need to create a `BinaryData` object first like using `BinaryData.fromString()` and pass it to the method, if we want to get the data feed being created, we also need to call `getDataFeed()` to get the data feed.
+    
+  ```java
+  BinaryData body = BinaryData.fromString(
+                          "{\"allUpIdentification\":\"__SUM__\",\"authenticationType\":\"Basic\",\"dataFeedDescription\":\"This is a sample data feed.\",\"dataFeedName\":\"Sample - cost/revenue - city/category\",\"dataSourceParameter\":{\"connectionString\":\"Server=PlaceholderSqlServer,1433;Initial Catalog=PlaceholderDatabase;User ID=PlaceholderUserName;Password=PlaceholderPassword;\",\"query\":\"select * from your_table where timestamp = @StartTime\"},\"dataSourceType\":\"SqlServer\",\"dataStartFrom\":\"2020-01-01T00:00:00.000Z\",\"dimension\":[{\"dimensionDisplayName\":\"category\",\"dimensionName\":\"category\"},{\"dimensionDisplayName\":\"city\",\"dimensionName\":\"city\"}],\"fillMissingPointType\":\"SmartFilling\",\"granularityName\":\"Daily\",\"maxConcurrency\":5,\"metrics\":[{\"metricDisplayName\":\"cost\",\"metricName\":\"cost\"},{\"metricDisplayName\":\"revenue\",\"metricName\":\"revenue\"}],\"minRetryIntervalInSeconds\":3600,\"needRollup\":\"NeedRollup\",\"rollUpMethod\":\"Sum\",\"startOffsetInSeconds\":86400,\"stopRetryAfterInSeconds\":604800,\"timestampColumn\":\"timestamp\",\"viewMode\":\"Private\"}");
+  RequestOptions requestOptions = new RequestOptions();
+  Response<Void> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(body, requestOptions); 
+  Response<DataFeed> response =
+          metricsAdvisorAdministrationClient.getDataFeedWithResponse(
+                  "01234567-8901-2345-6789-012345678901");
+  DataFeed dataFeed = response.getValue();
+  // use datafeed 
+  ```
+    
+  With convenient method, we can create a `DataFeed` object directly, instead of creating it from JSON string. We can also get the created data feed directly from response.
+  ```java
+  DataFeed dataFeed = new DataFeed();
+  // set the properties of the dataFeed
+  dataFeed.dataFeedDescription("This is a sample data feed.");
+  //...
   
-```
-BinaryData body =
-                BinaryData.fromString(
-                        "{\"allUpIdentification\":\"__SUM__\",\"authenticationType\":\"Basic\",\"dataFeedDescription\":\"This is a sample data feed.\",\"dataFeedName\":\"Sample - cost/revenue - city/category\",\"dataSourceParameter\":{\"connectionString\":\"Server=PlaceholderSqlServer,1433;Initial Catalog=PlaceholderDatabase;User ID=PlaceholderUserName;Password=PlaceholderPassword;\",\"query\":\"select * from your_table where timestamp = @StartTime\"},\"dataSourceType\":\"SqlServer\",\"dataStartFrom\":\"2020-01-01T00:00:00.000Z\",\"dimension\":[{\"dimensionDisplayName\":\"category\",\"dimensionName\":\"category\"},{\"dimensionDisplayName\":\"city\",\"dimensionName\":\"city\"}],\"fillMissingPointType\":\"SmartFilling\",\"granularityName\":\"Daily\",\"maxConcurrency\":5,\"metrics\":[{\"metricDisplayName\":\"cost\",\"metricName\":\"cost\"},{\"metricDisplayName\":\"revenue\",\"metricName\":\"revenue\"}],\"minRetryIntervalInSeconds\":3600,\"needRollup\":\"NeedRollup\",\"rollUpMethod\":\"Sum\",\"startOffsetInSeconds\":86400,\"stopRetryAfterInSeconds\":604800,\"timestampColumn\":\"timestamp\",\"viewMode\":\"Private\"}");
-        
-RequestOptions requestOptions = new RequestOptions();
-
-Response<Void> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(body, requestOptions);
-
-Response<DataFeed> response =
-        metricsAdvisorAdministrationClient.getDataFeedWithResponse(
-                "01234567-8901-2345-6789-012345678901");
-DataFeed dataFeed = response.getValue();
-// use datafeed 
-```
-  
-With convenient method, we can create a `DataFeed` object directly, instead of creating it from JSON string. We can also get the created data feed directly from response.
-```
-DataFeed dataFeed = new DataFeed();
-// set the properties of the dataFeed
-dataFeed.dataFeedDescription("This is a sample data feed.");
-//...
-
-Response<DataFeed> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(dataFeed);
-DataFeed dataFeed = response.getValue();
-//use datafeed
-```
+  Response<DataFeed> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(dataFeed);
+  DataFeed dataFeed = response.getValue();
+  //use datafeed
+  ```
 
 * listDataFeeds
 
-With pure DPG code, we need to add query parameters to `RequestOptions` by ourselves. In the `PagedIterable` response, when iterating each page, we get the `BinaryData` object, we need to tranform it to `DataFeed` object by ourselves.
- 
-```
- RequestOptions requestOptions = new RequestOptions();
- requestOptions.addQueryParam("creator", "demo@microsoft.com");
- requestOptions.addQueryParam("dataFeedName", "name_prefix");
- PagedIterable<BinaryData> response = metricsAdvisorAdministrationClient.listDataFeeds(requestOptions);
- BinaryData data = response.iterator().next();
-// Transformations to convert BinaryData to DataFeed object
-DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
-DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
- // use dataFeed
-```
- 
-With convenient methods, users don't need to know details about how to add query parameters into `RequestOptions`, they just need to build ListDataFeedOptions model. They also don't need to convert the response to `DataFeed`.
- 
- ```
- ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
- ListDataFeedFilter listDataFeedFilter = new ListDataFeedFilter();
- listDataFeedFilter.setDataFeedName("name_prefix");
- listDataFeedFilter.setCreator("demo@microsoft.com");
- listDataFeedOptions.setListDataFeedFilter()
- PagedIterable<DataFeed> response = metricsAdvisorAdministrationClient.listDataFeeds();
- DataFeed dataFeed = response.iterator().next();
- //use dataFeed
- ```
+  With pure DPG code, we need to add query parameters to `RequestOptions` by ourselves. In the `PagedIterable` response, when iterating each page, we get the `BinaryData` object, we need to tranform it to `DataFeed` object by ourselves.
+   
+  ```java
+   RequestOptions requestOptions = new RequestOptions();
+   requestOptions.addQueryParam("creator", "demo@microsoft.com");
+   requestOptions.addQueryParam("dataFeedName", "name_prefix");
+   PagedIterable<BinaryData> response = metricsAdvisorAdministrationClient.listDataFeeds(requestOptions);
+   BinaryData data = response.iterator().next();
+   // Transformations to convert BinaryData to DataFeed object
+  DataFeedDetail dataFeedDeetail = data.toObject(DataFeedDetail.class);
+  DataFeed dataFeed = DataFeedTransforms.fromInner(dataFeedDetail);
+   // use dataFeed
+  ```
+   
+  With convenient methods, users don't need to know details about how to add query parameters into `RequestOptions`, they just need to build ListDataFeedOptions model. They also don't need to convert the response to `DataFeed`.
+   
+   ```java
+   ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
+   ListDataFeedFilter listDataFeedFilter = new ListDataFeedFilter();
+   listDataFeedFilter.setDataFeedName("name_prefix");
+   listDataFeedFilter.setCreator("demo@microsoft.com");
+   listDataFeedOptions.setListDataFeedFilter()
+   PagedIterable<DataFeed> response = metricsAdvisorAdministrationClient.listDataFeeds();
+   DataFeed dataFeed = response.iterator().next();
+   //use dataFeed
+   ```
  
 * deleteDataFeed
 
-With pure DPG code, we need to create an empty `RequestOptions` and pass into the protocol method.
-```
-RequestOptions requestOptions = new RequestOptions();
-Response<Void> response = metricsAdvisorAdministrationClient.deleteDataFeedWithResponse(
-                        "01234567-8901-2345-6789-012345678901", requestOptions);
-```
+  With pure DPG code, we need to create an empty `RequestOptions` and pass it into the protocol method.
+  ```java
+  RequestOptions requestOptions = new RequestOptions();
+  Response<Void> response = metricsAdvisorAdministrationClient.deleteDataFeedWithResponse(
+                          "01234567-8901-2345-6789-012345678901", requestOptions);
+  ```
+  
+  With convenient methods, we can simply call `deleteDataFeed()` API and pass in the data feed ID.
+  ```
+  Mono<Void> deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
+  ```
 
-With convenient methods, we can simply call `deleteDataFeed()` API and pass in the data feed ID.
-```
-Mono<Void> deleteDataFeed = client.deleteDataFeed("01234567-8901-2345-6789-012345678901");
-```
+#### Convenient Methods Implementation Detail
 
-#### Implementation Detail
-
-* Add Query Parameters
+1. Add Query Parameters
 
 Use `requestOptions.addQueryParam()` to add query parameters.
 
 Example:
 
-```
+```java
 requestOptions.addQueryParam("dataFeedName", "name");
 ```
 
 Refer [listDataFeeds](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495) for example.
 
-* Request Model Convert:
+2. Request Model Convert:
 
 Client model needs to be converted to `BinaryData` to call underline protocol methods. We use `BinaryData.fromObject()`
 to convert model to `BinaryData`.
 
 Refer [createDataFeed](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/acb4235e8c2f62bf497130cce7fc147818551565) for example.
 
-* Response Model Convert:
+3. Response Model Convert:
 
 Response needs to be converted from `BinaryData` to client model. Below are the sample codes for model conversion
 for `PagedFlux` and `Mono`.
 
-- PagedFlux:
+* PagedFlux:
   Refer [listDataFeeds](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495)
-- Mono:
+* Mono:
   Refer [createDataFeed]( https://github.com/haolingdong-msft/metrics-advisor-poc/commit/acb4235e8c2f62bf497130cce7fc147818551565)
   
