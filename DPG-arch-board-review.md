@@ -149,7 +149,7 @@ This is an overview of selected APIs to add.
    listDataFeedFilter.setDataFeedName("name_prefix");
    listDataFeedFilter.setCreator("demo@microsoft.com");
    listDataFeedOptions.setListDataFeedFilter(listDataFeedFilter);
-   PagedIterable<DataFeed> response = metricsAdvisorAdministrationClient.listDataFeeds();
+   PagedIterable<DataFeed> response = metricsAdvisorAdministrationClient.listDataFeeds(listDataFeedOptions);
    DataFeed dataFeed = response.iterator().next();
    //use dataFeed
    ```
