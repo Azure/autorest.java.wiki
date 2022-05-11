@@ -232,7 +232,7 @@ Assertions.assertEquals("+18332705858", finalResultNode.get("phoneNumbers").get(
 
 The test would fail, because it turned out that the LRO used in `SearchAvailablePhoneNumbers` method is not a standard one.
 
-The activation operation returns `operation-id` and `search-id` in headers, and SDK is required to use these parameter for polling and getting final result.
+The activation operation returns `operation-id` and `search-id` in headers, and SDK is required to use these parameters for polling and getting final result.
 
 Therefore, developer is required to adapt to this, and provides a customized [PhoneNumbersSearchPollingStrategy](https://github.com/Azure/azure-sdk-for-java/blob/6338c084ae480f48a0029b85fd9b24dd722d4c4f/sdk/communication/azure-communication-phonenumbersdemo/src/main/java/com/azure/communication/phonenumbersdemo/implementation/PhoneNumbersSearchPollingStrategy.java), which implements above polling logic.
 
@@ -243,8 +243,65 @@ polling:
     strategy: new com.azure.communication.phonenumbersdemo.implementation.PhoneNumbersSearchPollingStrategy<>(this, {httpPipeline}, null, {context})
 ```
 
-There is no API change. [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/6338c084ae480f48a0029b85fd9b24dd722d4c4f) (only `PhoneNumbersSearchPollingStrategy.java` is handwritten).
+There is no API change. [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/6338c084ae480f48a0029b85fd9b24dd722d4c4f) (only `PhoneNumbersSearchPollingStrategy.java` is hand-written).
 
 Test would pass now.
 
 ### Customize `SearchAvailablePhoneNumbers` method
+
+Now, we are in the position to customize the `SearchAvailablePhoneNumbers` method.
+
+We can see in above code that uses the method, user is required to compose a JSON payload for the API, which is not convenient for a frequently used API.
+
+Developer would like to provide models for input and output of the method.
+After reviewing the models in swagger, we decide to re-use most of the models that directly generated from swagger.
+
+Designed method would be
+```java
+SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> beginSearchAvailablePhoneNumbers(
+    String countryCode, PhoneNumberType phoneNumberType, PhoneNumberAssignmentType assignmentType, 
+    PhoneNumberCapabilities capabilities, Context context)
+```
+
+Update configuration to
+1. Generate models from swagger (in implementation package), and expose some to user.
+2. Use the `PhoneNumberOperation` and `PhoneNumberSearchResult` as polling response and final result of the method.
+```yaml
+polling:
+  PhoneNumbers_SearchAvailablePhoneNumbers:
+    strategy: new com.azure.communication.phonenumbersdemo.implementation.PhoneNumbersSearchPollingStrategy<>(this, {httpPipeline}, null, {context})
+    intermediate-type: com.azure.communication.phonenumbersdemo.models.PhoneNumberOperation
+    final-type: com.azure.communication.phonenumbersdemo.models.PhoneNumberSearchResult
+
+generate-models: true
+custom-types: BillingFrequency,PhoneNumberAssignmentType,PhoneNumberCapabilities,PhoneNumberCapabilityType,PhoneNumberCost,PhoneNumberOperationStatus,PhoneNumberOperationType,PhoneNumberSearchResult,PhoneNumberType
+custom-types-subpackage: models
+```
+
+[ApiView](https://apiview.dev/Assemblies/Review/10f4f4e429594af0ba7b78f19c2e4133?diffRevisionId=cf4ecd32a53b4a3e8a48109625ca10de&doc=False&diffOnly=False&revisionId=4048da5001f14312acf985a140bb8b35). [Java code change](https://github.com/Azure/azure-sdk-for-java/pull/28715/commits/ea3ca197941e8bae5c717a701d9afd31e5b04e32) (`PhoneNumberOperation.java` and 3 methods in clients is hand-written).
+
+Test can now use models as input and output.
+```java
+// request
+SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> poller =
+    phoneNumbersClient.beginSearchAvailablePhoneNumbers(
+        "US", PhoneNumberType.GEOGRAPHIC, PhoneNumberAssignmentType.APPLICATION,
+        new PhoneNumberCapabilities()
+            .setCalling(PhoneNumberCapabilityType.NONE)
+            .setSms(PhoneNumberCapabilityType.INBOUND_OUTBOUND), Context.NONE);
+
+// poll once
+PollResponse<PhoneNumberOperation> pollResponse = poller.poll();
+Assertions.assertEquals(PhoneNumberOperationType.SEARCH, pollResponse.getValue().getOperationType());
+Assertions.assertEquals(PhoneNumberOperationStatus.NOT_STARTED, pollResponse.getValue().getStatus());
+
+// poll till completion
+PollResponse<PhoneNumberOperation> lastPollResponse = poller.waitForCompletion();
+Assertions.assertEquals(PhoneNumberOperationStatus.SUCCEEDED, lastPollResponse.getValue().getStatus());
+
+Assertions.assertEquals(LongRunningOperationStatus.SUCCESSFULLY_COMPLETED, lastPollResponse.getStatus());
+
+// final result
+PhoneNumberSearchResult finalResult = poller.getFinalResult();
+Assertions.assertEquals("+18332705858", finalResult.getPhoneNumbers().get(0));
+```
