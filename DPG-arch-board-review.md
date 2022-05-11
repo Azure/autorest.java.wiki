@@ -31,6 +31,8 @@ Highlight a few codegen properties:
 DPG generated code: [API View](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=6919fc2319694d039069cd9e777e9d8b&doc=False
 ), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/6b602c187bba2dec122da35837cbc4aedf051858)
 
+We also generate [tests and samples](https://github.com/haolingdong-msft/metrics-advisor-poc/tree/master/src) automatically.
+
 ### Add manual codes to the project
 
 Developers can add customized manual codes to the project, e.g. models and utils. Those manual codes need to pass arch board review. In this experiment, as MA is released and we already have our target SDK. For convenient purpose. I put all the manual classes from existing released code (target grow up codes) to this POC using the same namespace with the
