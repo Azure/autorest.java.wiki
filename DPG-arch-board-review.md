@@ -102,8 +102,12 @@ This is an overview of selected APIs to add.
   With pure DPG code, when creating data feed, we need to create a `BinaryData` object first like using `BinaryData.fromString()` and pass it to the method, if we want to get the data feed being created, we also need to call `getDataFeed()` to get the data feed.
     
   ```java
-  BinaryData body = BinaryData.fromString(
-                          "{\"allUpIdentification\":\"__SUM__\",\"authenticationType\":\"Basic\",\"dataFeedDescription\":\"This is a sample data feed.\",\"dataFeedName\":\"Sample - cost/revenue - city/category\",\"dataSourceParameter\":{\"connectionString\":\"Server=PlaceholderSqlServer,1433;Initial Catalog=PlaceholderDatabase;User ID=PlaceholderUserName;Password=PlaceholderPassword;\",\"query\":\"select * from your_table where timestamp = @StartTime\"},\"dataSourceType\":\"SqlServer\",\"dataStartFrom\":\"2020-01-01T00:00:00.000Z\",\"dimension\":[{\"dimensionDisplayName\":\"category\",\"dimensionName\":\"category\"},{\"dimensionDisplayName\":\"city\",\"dimensionName\":\"city\"}],\"fillMissingPointType\":\"SmartFilling\",\"granularityName\":\"Daily\",\"maxConcurrency\":5,\"metrics\":[{\"metricDisplayName\":\"cost\",\"metricName\":\"cost\"},{\"metricDisplayName\":\"revenue\",\"metricName\":\"revenue\"}],\"minRetryIntervalInSeconds\":3600,\"needRollup\":\"NeedRollup\",\"rollUpMethod\":\"Sum\",\"startOffsetInSeconds\":86400,\"stopRetryAfterInSeconds\":604800,\"timestampColumn\":\"timestamp\",\"viewMode\":\"Private\"}");
+  ObjectNode dataFeedObjectNode = JsonNodeFactory.instance.objectNode();
+  // set the properties of data feed
+  objectNode.put("dataFeedDescription","This is a sample data feed.");
+  // set other properties...
+
+  BinaryData body=BinaryData.fromString(dataFeedObjectNode.toString());
   RequestOptions requestOptions = new RequestOptions();
   Response<Void> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(body, requestOptions); 
   Response<DataFeed> response =
@@ -118,7 +122,7 @@ This is an overview of selected APIs to add.
   DataFeed dataFeed = new DataFeed();
   // set the properties of the dataFeed
   dataFeed.dataFeedDescription("This is a sample data feed.");
-  //...
+  // set other properties...
   
   Response<DataFeed> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(dataFeed);
   DataFeed dataFeed = response.getValue();
