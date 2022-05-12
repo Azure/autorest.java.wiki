@@ -107,7 +107,7 @@ This is an overview of selected APIs to add.
   objectNode.put("dataFeedDescription","This is a sample data feed.");
   // set other properties...
 
-  BinaryData body=BinaryData.fromObject(dataFeedObjectNode);
+  BinaryData body = BinaryData.fromObject(dataFeedObjectNode);
   RequestOptions requestOptions = new RequestOptions();
   Response<Void> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(body, requestOptions); 
   Response<DataFeed> response =
