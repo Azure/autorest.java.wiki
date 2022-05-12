@@ -207,12 +207,17 @@ partial-update: true
 
 ```java
 // request
-BinaryData body =
-        BinaryData.fromString(
-                "{\"areaCode\":\"425\",\"assignmentType\":\"application\",\"capabilities\":{\"calling\":\"none\",\"sms\":\"inbound+outbound\"},\"phoneNumberType\":\"tollFree\",\"quantity\":1}");
-RequestOptions requestOptions = new RequestOptions();
+ObjectNode searchRequest = MAPPER.createObjectNode();
+searchRequest.put("assignmentType", "application");
+searchRequest.putObject("capabilities")
+    .put("calling", "none")
+    .put("sms", "inbound+outbound");
+searchRequest.put("phoneNumberType", "tollFree");
+searchRequest.put("quantity", 1);
+
+BinaryData body = BinaryData.fromObject(searchRequest);
 SyncPoller<BinaryData, BinaryData> poller =
-        phoneNumbersClient.beginSearchAvailablePhoneNumbers("US", body, requestOptions);
+        phoneNumbersClient.beginSearchAvailablePhoneNumbers("US", body, new RequestOptions());
 
 // poll once
 PollResponse<BinaryData> pollResponse = poller.poll();
