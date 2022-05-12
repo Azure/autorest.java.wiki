@@ -145,7 +145,7 @@ This is an overview of selected APIs to add.
    // use dataFeed
   ```
    
-  With convenient methods, users don't need to know details about how to add query parameters into `RequestOptions`, they just need to build ListDataFeedOptions model. They also don't need to convert the response to `DataFeed`.
+  With convenient methods, users don't need to know details about how to add query parameters into `RequestOptions`, and you don't need to know the key name, they just need to build ListDataFeedOptions model. They also don't need to convert the response to `DataFeed`.
    
    ```java
    ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
