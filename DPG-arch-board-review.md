@@ -43,7 +43,7 @@ We also generate [tests and samples](https://github.com/haolingdong-msft/metrics
 DPG supports AzureAD OAuth2 authentication and API key authentication.
 Refer [here](https://github.com/Azure/autorest/blob/main/docs/generate/authentication.md) for more detail.
 
-I added a method that accepts MetricsAdvisorKeyCredential. Then modify createHttpPipeline() to handle MetricsAdvisorKeyCredential, putting keys to header.
+Since MetricsAdvisor needs to have two keys in the header to do authentication, I added a method that accepts MetricsAdvisorKeyCredential. Then modify createHttpPipeline() to handle MetricsAdvisorKeyCredential, putting keys to header.
 
 Customized authentication code: [API View](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=603cb6f7e7ad41499b6768cb2044c791&doc=False&diffOnly=False&revisionId=dff270dd1f75419b86e43eff6f2dcac1#com.azure.ai.metricsadvisor.MetricsAdvisorAdministrationClientBuilder), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/79dbb93fb8ec395a6f79ea5971d6b4b2d090c765)
 
