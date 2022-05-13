@@ -32,6 +32,9 @@ Highlight a few codegen properties:
 * **generate-samples**: this enables sample generation
 * **generate-tests**: this enables test generation
 
+
+### Data-plane generated code
+
 DPG generated code: [API View](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?revisionId=6919fc2319694d039069cd9e777e9d8b&doc=False
 ), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/6b602c187bba2dec122da35837cbc4aedf051858)
 
