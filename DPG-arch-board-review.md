@@ -136,7 +136,7 @@ This is an overview of selected APIs to add.
 
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=6a47cc424fd842539135795a8f6c9863&doc=False&diffOnly=False&revisionId=7384d93fddd84ffd86645da221a54392)
 
-  With pure DPG code, we need to add query parameters to `RequestOptions` by ourselves (out JavaDoc lists the query parameter names). In the `PagedIterable` response, when iterating each page, we get the `BinaryData` object, we also need to parse the `BinaryData` by ourselves and get the data feed name.
+  With pure DPG code, we need to add query parameters to `RequestOptions` by ourselves (our JavaDoc lists the query parameter names). In the `PagedIterable` response, when iterating each page, we get the `BinaryData` object, we also need to parse the `BinaryData` by ourselves and get the data feed name.
    
   ```java
   RequestOptions requestOptions = new RequestOptions();
