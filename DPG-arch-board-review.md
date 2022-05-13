@@ -152,7 +152,7 @@ This is an overview of selected APIs to add.
   String name = dataFeed.get("dataFeedName");
   ```
    
-  With convenient methods, users don't need to know details about how to add query parameters into `RequestOptions`, they just need to build `ListDataFeedOptions` model. They can also get the data feed name from `DataFeed` object directly.
+  With convenient methods, we don't need to know details about how to add query parameters into `RequestOptions`, we just need to build `ListDataFeedOptions` model. We can also get the data feed name from `DataFeed` object directly.
    
    ```java
   ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
