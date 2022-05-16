@@ -39,6 +39,7 @@ DPG generated code: [API View](https://apiview.dev/Assemblies/Review/250323618f1
 ), [Java code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/6b602c187bba2dec122da35837cbc4aedf051858)
 
 We also generate JavaDoc for each method to let user know what does the payload look like.
+
 We also generate [tests and samples](https://github.com/haolingdong-msft/metrics-advisor-poc/tree/master/src) automatically.
 
 ### Customized authentication
