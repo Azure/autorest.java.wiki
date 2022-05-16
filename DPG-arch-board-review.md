@@ -336,3 +336,57 @@ Assertions.assertEquals(LongRunningOperationStatus.SUCCESSFULLY_COMPLETED, lastP
 PhoneNumberSearchResult finalResult = poller.getFinalResult();
 Assertions.assertEquals("+18332705858", finalResult.getPhoneNumbers().get(0));
 ```
+
+Difference for customer:
+
+<table>
+<tr>
+<td> Before </td> <td> After </td>
+</tr>
+<tr>
+<td>
+
+```java
+ObjectNode searchRequest = MAPPER.createObjectNode();
+searchRequest.put("assignmentType", "application");
+searchRequest.putObject("capabilities")
+    .put("calling", "none")
+    .put("sms", "inbound+outbound");
+searchRequest.put("phoneNumberType", "tollFree");
+searchRequest.put("quantity", 1);
+
+BinaryData body = BinaryData.fromObject(searchRequest);
+SyncPoller<BinaryData, BinaryData> poller =
+    phoneNumbersClient.beginSearchAvailablePhoneNumbers("US", body, null);
+
+PollResponse<BinaryData> lastPollResponse = poller.waitForCompletion();
+if (lastPollResponse.getStatus() == LongRunningOperationStatus.SUCCESSFULLY_COMPLETED) {
+    BinaryData finalResult = poller.getFinalResult();
+    JsonNode finalResultNode = MAPPER.readTree(finalResult.toBytes());
+    String phoneNumber = finalResultNode.get("phoneNumbers").get(0).asText();
+}
+```
+
+</td>
+<td>
+
+```java
+SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> poller =
+    phoneNumbersClient.beginSearchAvailablePhoneNumbers(
+        "US",
+        PhoneNumberType.GEOGRAPHIC,
+        PhoneNumberAssignmentType.APPLICATION,
+        new PhoneNumberCapabilities()
+            .setCalling(PhoneNumberCapabilityType.NONE)
+            .setSms(PhoneNumberCapabilityType.INBOUND_OUTBOUND), Context.NONE);
+
+PollResponse<PhoneNumberOperation> lastPollResponse = poller.waitForCompletion();
+if (lastPollResponse.getStatus() == LongRunningOperationStatus.SUCCESSFULLY_COMPLETED) {
+    PhoneNumberSearchResult finalResult = poller.getFinalResult();
+    String phoneNumber = finalResult.getPhoneNumbers().get(0);
+}
+```
+
+</td>
+</tr>
+</table>
