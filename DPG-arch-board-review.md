@@ -115,7 +115,7 @@ This is an overview of selected APIs to add.
   ```java
   ObjectNode dataFeedObjectNode = JsonNodeFactory.instance.objectNode();
   // set the properties of data feed
-  objectNode.put("dataFeedDescription","This is a sample data feed.");
+  dataFeedObjectNode.put("dataFeedDescription","This is a sample data feed.");
   // set other properties...
   BinaryData body = BinaryData.fromObject(dataFeedObjectNode);
 
@@ -130,7 +130,7 @@ This is an overview of selected APIs to add.
   ```java
   DataFeed dataFeed = new DataFeed();
   // set the properties of the dataFeed
-  dataFeed.dataFeedDescription("This is a sample data feed.");
+  dataFeed.setName("testDataFeed");
   // set other properties...
   
   Response<DataFeed> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(dataFeed);
@@ -164,7 +164,7 @@ This is an overview of selected APIs to add.
    ```java
   ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
   ListDataFeedFilter listDataFeedFilter = new ListDataFeedFilter();
-  listDataFeedFilter.setDataFeedName("name_prefix");
+  listDataFeedFilter.setName("name_prefix");
   listDataFeedFilter.setCreator("demo@microsoft.com");
   listDataFeedOptions.setListDataFeedFilter(listDataFeedFilter);
 
@@ -188,7 +188,7 @@ This is an overview of selected APIs to add.
   
   With convenient methods, we can simply call `deleteDataFeed()` API and pass in the data feed ID.
   ```
-  Mono<Void> deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
+  void deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
   ```
 
   
