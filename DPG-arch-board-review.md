@@ -153,9 +153,8 @@ This is an overview of selected APIs to add.
 
   PagedIterable<BinaryData> response = metricsAdvisorAdministrationClient.listDataFeeds(requestOptions);
 
-  BinaryData data = response.iterator().next();
-
   // get datafeed name
+  BinaryData data = response.iterator().next();
   JsonNode dataFeed = MAPPER.readTree(data.toBytes());
   String name = dataFeed.get("dataFeedName");
   ```
