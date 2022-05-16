@@ -1,5 +1,29 @@
 # DPG Java Arch Board Review
 
+## Goals of DPG clients
+
+1. Version resiliency
+2. Allow for growing up DPG clients to HLC clients
+
+## DPG vs Legacy codegen
+
+1. No models for DPG clients
+2. Only "WithResponse" client methods generated
+3. `sendRequest` method 
+3. JavaDocs for DPG client methods include REST API details 
+
+## DPG vs Legacy codegen - User experience comparison
+
+### Creating a client
+
+### GET request
+
+### POST request
+
+### Paging
+
+### LRO operations
+
 ## Grow-up Story Experiment on Metrics Advisor
 
 ### Overview of the experiment
