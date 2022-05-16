@@ -91,7 +91,7 @@ This is an overview of selected APIs to add.
 
   // get datafeed name
   JsonNode dataFeed = MAPPER.readTree(data.toBytes());
-  String name = dataFeed.get("dataFeedName");
+  String name = dataFeed.get("dataFeedName").asText();
   ```
 
   With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed  name directly from response:
@@ -156,7 +156,7 @@ This is an overview of selected APIs to add.
   // get datafeed name
   BinaryData data = response.iterator().next();
   JsonNode dataFeed = MAPPER.readTree(data.toBytes());
-  String name = dataFeed.get("dataFeedName");
+  String name = dataFeed.get("dataFeedName").asText();
   ```
    
   With convenient methods, we don't need to know details about how to add query parameters into `RequestOptions`, we just need to build `ListDataFeedOptions` model. We can also get the data feed name from `DataFeed` object directly.
