@@ -100,6 +100,7 @@ This is an overview of selected APIs to add.
           metricsAdvisorAdministrationClient.getDataFeedWithResponse(
                   "01234567-8901-2345-6789-012345678901");
   DataFeed dataFeed = response.getValue();
+
   // get datafeed name
   String name = dataFeed.getDataFeedName();
   ```
@@ -119,6 +120,7 @@ This is an overview of selected APIs to add.
 
   RequestOptions requestOptions = new RequestOptions();
   Response<Void> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(body, requestOptions); 
+
   // get data feed ID from "Location" header, then calls getDataFeedByIdWithResponse() to get the DataFeed BinaryData object
   // get name from DataFeed BinaryData object
   ```
@@ -131,6 +133,8 @@ This is an overview of selected APIs to add.
   // set other properties...
   
   Response<DataFeed> response = metricsAdvisorAdministrationClient.createDataFeedWithResponse(dataFeed);
+
+  // get data feed name
   DataFeed dataFeed = response.getValue();
   String name = dataFeed.getName();
   ```
