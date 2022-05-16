@@ -103,7 +103,7 @@ This is an overview of selected APIs to add.
   DataFeed dataFeed = response.getValue();
 
   // get datafeed name
-  String name = dataFeed.getDataName();
+  String name = dataFeed.getName();
   ```
 
 * createDataFeed
