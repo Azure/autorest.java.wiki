@@ -561,7 +561,7 @@ Test can now use models as input and output.
 // request
 SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> poller =
     phoneNumbersClient.beginSearchAvailablePhoneNumbers(
-        "US", PhoneNumberType.GEOGRAPHIC, PhoneNumberAssignmentType.APPLICATION,
+        "US", PhoneNumberType.TOLL_FREE, PhoneNumberAssignmentType.APPLICATION,
         new PhoneNumberCapabilities()
             .setCalling(PhoneNumberCapabilityType.NONE)
             .setSms(PhoneNumberCapabilityType.INBOUND_OUTBOUND), Context.NONE);
@@ -619,7 +619,7 @@ if (lastPollResponse.getStatus() == LongRunningOperationStatus.SUCCESSFULLY_COMP
 SyncPoller<PhoneNumberOperation, PhoneNumberSearchResult> poller =
     phoneNumbersClient.beginSearchAvailablePhoneNumbers(
         "US",
-        PhoneNumberType.GEOGRAPHIC,
+        PhoneNumberType.TOLL_FREE,
         PhoneNumberAssignmentType.APPLICATION,
         new PhoneNumberCapabilities()
             .setCalling(PhoneNumberCapabilityType.NONE)
