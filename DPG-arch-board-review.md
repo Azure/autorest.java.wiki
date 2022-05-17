@@ -33,6 +33,14 @@ PhoneNumberClient client = new PhoneNumberClientBuilder()
 public Response<PurchasedPhoneNumber> getByNumberWithResponse(String phoneNumber, Context context)
 ```
 
+User Experience
+
+```java
+PurchasedPhoneNumber purchasedPhoneNumber = client.getByNumberWithResponse("1112223333", Context.NONE).getValue();
+String phoneNumber = purchasedPhoneNumber.getPhoneNumber();
+OffsetDateTime purchaseDate = purchasedPhoneNumber.getPurchaseDate();
+```
+
 **DPG generator**
 
 ```java
@@ -40,8 +48,15 @@ public Response<PurchasedPhoneNumber> getByNumberWithResponse(String phoneNumber
 @ServiceMethod(returns = ReturnType.SINGLE)
 public Response<BinaryData> getByNumberWithResponse(String phoneNumber, RequestOptions requestOptions)
 ```
+User Experience
 
-
+```java
+ObjectMapper objectMapper = new ObjectMapper();
+BinaryData responseBody = client.getByNumberWithResponse("1112223333", null).getValue();
+JsonNode responseBodyJson = objectMapper.readTree(responseBody.toBytes());
+String phoneNumber = responseBodyJson.get("phoneNumber").asText();
+OffsetDateTime purchaseDate = OffsetDateTime.parse(responseBodyJson.get("purchasedDate").asText());
+```
 
 ### POST request
 
@@ -49,7 +64,15 @@ public Response<BinaryData> getByNumberWithResponse(String phoneNumber, RequestO
 ```java
 @Generated
 @ServiceMethod(returns = ReturnType.SINGLE)
-public Mono<Response<Group>> createOrUpdateGroupWithResponse(String groupId, Group group)
+public Response<Group> createOrUpdateGroupWithResponse(String groupId, Group group)
+```
+
+User experience
+
+```java
+Group groupToCreate = new Group().setGroupType(GroupType.IOT_HUB_TAG);
+Group group = client.createOrUpdateGroupWithResponse("a-group", groupToCreate).getValue();
+Integer deviceCount = group.getDeviceCount();
 ```
 
 **DPG generator**
@@ -57,8 +80,20 @@ public Mono<Response<Group>> createOrUpdateGroupWithResponse(String groupId, Gro
 ```java
 @Generated
 @ServiceMethod(returns = ReturnType.SINGLE)
-public Response<BinaryData> createOrUpdateGroupWithResponse(
-        String groupId, BinaryData group, RequestOptions requestOptions)
+public Response<BinaryData> createOrUpdateGroupWithResponse(String groupId, BinaryData group, RequestOptions requestOptions)
+```
+
+User experience
+```java
+ObjectNode groupNode = JsonNodeFactory.instance.objectNode();
+// set the properties of data feed
+groupNode.put("groupType","IoTHubTag");
+// set other properties...
+BinaryData body = BinaryData.fromObject(groupNode);
+
+BinaryData responseBody = client.createOrUpdateGroupWithResponse("a-group", body, null).getValue(); 
+JsonNode responseBodyJson = objectMapper.readTree(responseBody.toBytes());
+Integer deviceCount = responseBodyJson.get("deviceCount").asInt();
 ```
 
 ### Paging
@@ -97,7 +132,6 @@ public SyncPoller<PurchasedPhoneNumber, PurchasedPhoneNumber> beginUpdateCapabil
 public SyncPoller<BinaryData, BinaryData> beginUpdateCapabilities(
         String phoneNumber, RequestOptions requestOptions)
 ```
-
 
 ## Grow-up Story Experiment on Metrics Advisor
 
