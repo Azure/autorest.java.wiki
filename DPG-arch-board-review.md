@@ -16,6 +16,13 @@
 
 ### Creating a client
 
+There's no difference in user experience when creating a client for a DPG client or a legacy client.
+
+```java
+FooClient client = new FooClientBuilder()
+                  .credential(tokenCredential)
+                  .buildClient();
+```
 ### GET request
 
 ### POST request
