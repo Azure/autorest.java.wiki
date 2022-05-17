@@ -3,14 +3,16 @@
 ## Goals of DPG clients
 
 1. Version resiliency
-2. Allow for growing up DPG clients to HLC clients
+2. Clean grow-up story
+    * DPG methods and handwritten methods co-exist in the same artifact
+    * Support adding handwritten methods to a sub-set of REST operations
 
 ## DPG vs Legacy codegen
 
 1. No models for DPG clients
 2. Only "WithResponse" client methods generated
 3. `sendRequest` method 
-3. JavaDocs for DPG client methods include REST API details 
+4. JavaDocs for DPG client methods include REST API details 
 
 ## DPG vs Legacy codegen - User experience comparison
 
@@ -153,6 +155,37 @@ public SyncPoller<PurchasedPhoneNumber, PurchasedPhoneNumber> beginUpdateCapabil
 @ServiceMethod(returns = ReturnType.LONG_RUNNING_OPERATION)
 public SyncPoller<BinaryData, BinaryData> beginUpdateCapabilities(
         String phoneNumber, RequestOptions requestOptions)
+```
+
+### Requests with multiple media types
+
+**Legacy generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<String> binaryBodyWithTwoContentTypesWithResponse(ContentType contentType, long contentLength, BinaryData message)
+```
+
+User Experience
+```java
+String response = client.binaryBodyWithTwoContentTypesWithResponse(ContentType.OCTET_STREAM, 100, BinaryData.fromBytes(bytes));
+```
+
+**DPG generator**
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<BinaryData> binaryBodyWithTwoContentTypesWithResponse(BinaryData message, RequestOptions requestOptions)
+```
+
+User Experience
+```java
+RequestOptions requestOptions = new RequestOptions()
+        .addHeader("Content-Type", "application/octet-stream")
+        .addHeader("Content-Length", "100");
+BinaryData responseBody = client.binaryBodyWithTwoContentTypesWithResponse(requestOptions).getValue();
+String response = responseBody.toString();
 ```
 
 ## Grow-up Story Experiment on Metrics Advisor
