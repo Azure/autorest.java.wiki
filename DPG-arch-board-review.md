@@ -105,6 +105,16 @@ Integer deviceCount = responseBodyJson.get("deviceCount").asInt();
 @ServiceMethod(returns = ReturnType.COLLECTION)
 public PagedIterable<PurchasedPhoneNumber> listPhoneNumbers(Integer skip, Integer top, Context context)
 ```
+User experience
+
+```java
+PagedIterable<PurchasedPhoneNumber> purchasedPhoneNumbers = client.listPhoneNumbers(null, null, Context.NONE);
+purchasedPhoneNumbers
+        .forEach(purchasedPhoneNumber -> {
+            String phoneNumber = purchasedPhoneNumber.getPhoneNumber();
+            OffsetDateTime purchasedDate = purchasedPhoneNumber.getPurchaseDate();
+        });
+```
 
 **DPG generator**
 
@@ -112,6 +122,18 @@ public PagedIterable<PurchasedPhoneNumber> listPhoneNumbers(Integer skip, Intege
 @Generated
 @ServiceMethod(returns = ReturnType.COLLECTION)
 public PagedIterable<BinaryData> listPhoneNumbers(RequestOptions requestOptions)
+```
+
+User experience
+
+```java
+ObjectMapper objectMapper = new ObjectMapper();
+PagedIterable<BinaryData> purchasedPhoneNumbers = client.listPhoneNumbers(null);
+purchasedPhoneNumbers.forEach(purchasedPhoneNumber -> {
+    JsonNode responseBodyJson = objectMapper.readTree(purchasedPhoneNumber.toBytes());
+    String phoneNumber = responseBodyJson.get("phoneNumber").asText();
+    OffsetDateTime purchaseDate = OffsetDateTime.parse(responseBodyJson.get("purchasedDate").asText());
+});
 ```
 
 ### LRO operations
