@@ -104,7 +104,7 @@ This is an overview of selected APIs to add.
   
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=dff270dd1f75419b86e43eff6f2dcac1&doc=False&diffOnly=False&revisionId=11c5d413369e4f099e6e8db7157bebd5)
 
-  With pure DPG code, getting data feed is like below, we need to pass in requestOptions even we don't need it, in the response, we need to parse the `BinaryData` and get dataFeed name.
+  With pure DPG code, getting data feed is like below, we need to pass in requestOptions even we don't need it, in the response, we need to parse the `BinaryData` and get data feed name.
   
   ```java
   RequestOptions requestOptions = new RequestOptions();
@@ -118,7 +118,7 @@ This is an overview of selected APIs to add.
   String name = dataFeed.get("dataFeedName").asText();
   ```
 
-  With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed  name directly from response:
+  With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed name directly from response:
   
   ```java
   Response<DataFeed> response =
