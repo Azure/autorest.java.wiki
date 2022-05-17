@@ -86,7 +86,7 @@ public Response<BinaryData> createOrUpdateGroupWithResponse(String groupId, Bina
 User experience
 ```java
 ObjectNode groupNode = JsonNodeFactory.instance.objectNode();
-// set the properties of data feed
+// set the properties of group
 groupNode.put("groupType","IoTHubTag");
 // set other properties...
 BinaryData body = BinaryData.fromObject(groupNode);
