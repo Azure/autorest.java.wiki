@@ -7,11 +7,11 @@
     * DPG methods and handwritten methods co-exist in the same artifact
     * Support adding handwritten methods to a sub-set of REST operations
 
-## DPG vs Legacy codegen
+## Key changes in DPG client
 
 1. No models for DPG clients
 2. Only "WithResponse" client methods generated
-3. `sendRequest` method 
+3. Glass breaker `sendRequest` method
 4. JavaDocs for DPG client methods include REST API details 
 
 ## DPG vs Legacy codegen - User experience comparison
@@ -187,6 +187,25 @@ RequestOptions requestOptions = new RequestOptions()
 BinaryData responseBody = client.binaryBodyWithTwoContentTypesWithResponse(requestOptions).getValue();
 String response = responseBody.toString();
 ```
+
+### Glass breaker method
+
+**DPG generator**
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<BinaryData> sendRequest(HttpRequest httpRequest, Context context)
+```
+
+User experience
+```java
+BinaryData requestBody = BinaryData.fromObject(user);
+HttpHeaders httpHeaders = new HttpHeaders().add("header-key", "header-value");
+HttpRequest httpRequest = new HttpRequest(HttpMethod.POST, new URL("https://example.com/user"), httpHeaders,
+        requestBody);
+BinaryData responseBody = this.sendRequest(httpRequest, Context.NONE).getValue();
+```
+
 
 ## Grow-up Story Experiment on Metrics Advisor
 
