@@ -16,20 +16,88 @@
 
 ### Creating a client
 
-There's no difference in user experience when creating a client for a DPG client or a legacy client.
+There's no difference in either the generated code or user experience when creating a client for a DPG client or a legacy client.
 
 ```java
-FooClient client = new FooClientBuilder()
+PhoneNumberClient client = new PhoneNumberClientBuilder()
                   .credential(tokenCredential)
                   .buildClient();
 ```
 ### GET request
 
+**Legacy generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<PurchasedPhoneNumber> getByNumberWithResponse(String phoneNumber, Context context)
+```
+
+**DPG generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<BinaryData> getByNumberWithResponse(String phoneNumber, RequestOptions requestOptions)
+```
+
+
+
 ### POST request
+
+**Legacy generator**
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Mono<Response<Group>> createOrUpdateGroupWithResponse(String groupId, Group group)
+```
+
+**DPG generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.SINGLE)
+public Response<BinaryData> createOrUpdateGroupWithResponse(
+        String groupId, BinaryData group, RequestOptions requestOptions)
+```
 
 ### Paging
 
+**Legacy generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.COLLECTION)
+public PagedIterable<PurchasedPhoneNumber> listPhoneNumbers(Integer skip, Integer top, Context context)
+```
+
+**DPG generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.COLLECTION)
+public PagedIterable<BinaryData> listPhoneNumbers(RequestOptions requestOptions)
+```
+
 ### LRO operations
+
+**Legacy generator**
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.LONG_RUNNING_OPERATION)
+public SyncPoller<PurchasedPhoneNumber, PurchasedPhoneNumber> beginUpdateCapabilities(
+        String phoneNumber, PhoneNumberCapabilitiesRequest body)
+```
+
+**DPG generator**
+
+```java
+@Generated
+@ServiceMethod(returns = ReturnType.LONG_RUNNING_OPERATION)
+public SyncPoller<BinaryData, BinaryData> beginUpdateCapabilities(
+        String phoneNumber, RequestOptions requestOptions)
+```
+
 
 ## Grow-up Story Experiment on Metrics Advisor
 
