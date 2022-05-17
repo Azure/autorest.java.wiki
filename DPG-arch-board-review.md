@@ -167,7 +167,7 @@ This is an overview of selected APIs to add.
   ```java
   ObjectNode dataFeedObjectNode = JsonNodeFactory.instance.objectNode();
   // set the properties of data feed
-  dataFeedObjectNode.put("dataFeedDescription","This is a sample data feed.");
+  dataFeedObjectNode.put("dataFeedName","sampleDataFeed.");
   // set other properties...
   BinaryData body = BinaryData.fromObject(dataFeedObjectNode);
 
