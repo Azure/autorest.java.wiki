@@ -164,12 +164,12 @@ public SyncPoller<BinaryData, BinaryData> beginUpdateCapabilities(
 ```java
 @Generated
 @ServiceMethod(returns = ReturnType.SINGLE)
-public Response<String> binaryBodyWithTwoContentTypesWithResponse(ContentType contentType, long contentLength, BinaryData message)
+public Response<String> binaryBodyWithTwoContentTypesWithResponse(ContentType contentType, BinaryData message)
 ```
 
 User Experience
 ```java
-String response = client.binaryBodyWithTwoContentTypesWithResponse(ContentType.OCTET_STREAM, 100, BinaryData.fromBytes(bytes));
+String response = client.binaryBodyWithTwoContentTypesWithResponse(ContentType.OCTET_STREAM, BinaryData.fromBytes(bytes));
 ```
 
 **DPG generator**
@@ -182,8 +182,8 @@ public Response<BinaryData> binaryBodyWithTwoContentTypesWithResponse(BinaryData
 User Experience
 ```java
 RequestOptions requestOptions = new RequestOptions()
-        .addHeader("Content-Type", "application/octet-stream")
-        .addHeader("Content-Length", "100");
+        .addHeader("Content-Type", "application/octet-stream");
+
 BinaryData responseBody = client.binaryBodyWithTwoContentTypesWithResponse(requestOptions).getValue();
 String response = responseBody.toString();
 ```
