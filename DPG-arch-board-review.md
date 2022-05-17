@@ -340,7 +340,7 @@ This is an overview of selected APIs to add.
 <td>
 
   ```java
-  void deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
+  metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
   ```
 
 </td>
