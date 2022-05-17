@@ -98,13 +98,19 @@ This is an overview of selected APIs to add.
 |deleteDataFeed|DELETE| Void    |[API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=7384d93fddd84ffd86645da221a54392&doc=False&diffOnly=False&revisionId=3c03646e40b0412f90de084648710e2c)|[code](https://github.com/haolingdong-msft/metrics-advisor-poc/commit/effbe61a64dde133d47779b4787f17d91809e495)|
 
 
-#### Comparison between calling DPG protocol method and convenient method
+#### Comparison between calling DPG method and convenient method
 
 * getDataFeed
   
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=dff270dd1f75419b86e43eff6f2dcac1&doc=False&diffOnly=False&revisionId=11c5d413369e4f099e6e8db7157bebd5)
 
-  With pure DPG code, getting data feed is like below, we need to pass in requestOptions even we don't need it, in the response, we need to parse the `BinaryData` and get data feed name.
+<table>
+<tr>
+<td> DPG </td>
+</tr>
+<tr>
+<td>
+
   
   ```java
   RequestOptions requestOptions = new RequestOptions();
@@ -118,8 +124,13 @@ This is an overview of selected APIs to add.
   String name = dataFeed.get("dataFeedName").asText();
   ```
 
-  With convenient method, getting data feed is like below, we only need to pass in the data feed ID, and we can get data feed name directly from response:
-  
+</td>
+</tr>
+<tr>
+<td> Convenient Method </td>
+</tr>
+<td>
+
   ```java
   Response<DataFeed> response =
           metricsAdvisorAdministrationClient.getDataFeedWithResponse(
@@ -129,13 +140,23 @@ This is an overview of selected APIs to add.
   // get datafeed name
   String name = dataFeed.getName();
   ```
+</td>
+</tr>
+</table>
+
 
 * createDataFeed
   
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=11c5d413369e4f099e6e8db7157bebd5&doc=False&diffOnly=False&revisionId=6a47cc424fd842539135795a8f6c9863)
 
-  With pure DPG code, when creating data feed, we need to create a `BinaryData` object, here we create it using `JsonNode` which is a library provided by Jackson, if we want to get the data feed being created, we will need to first get data feed ID from `Location` property in header and then calls `getDataFeedByIdWithResponse()` to get the `DataFeed` obeject.
-    
+
+<table>
+<tr>
+<td> DPG </td>
+</tr>
+<tr>
+<td>
+
   ```java
   ObjectNode dataFeedObjectNode = JsonNodeFactory.instance.objectNode();
   // set the properties of data feed
@@ -149,8 +170,13 @@ This is an overview of selected APIs to add.
   // get data feed ID from "Location" header, then calls getDataFeedByIdWithResponse() to get the DataFeed BinaryData object
   // get name from DataFeed BinaryData object
   ```
-    
-  With convenient method, we can create a `DataFeed` object directly, instead of creating it from JSON string. We can also get the created data feed directly from response.
+</td>
+</tr>
+<tr>
+<td> Convenient Method </td>
+</tr>
+<td>
+
   ```java
   DataFeed dataFeed = new DataFeed();
   // set the properties of the dataFeed
@@ -163,14 +189,22 @@ This is an overview of selected APIs to add.
   DataFeed dataFeed = response.getValue();
   String name = dataFeed.getName();
   ```
+</td>
+</tr>
+</table>
 
 * listDataFeeds
 
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=6a47cc424fd842539135795a8f6c9863&doc=False&diffOnly=False&revisionId=7384d93fddd84ffd86645da221a54392)
 
-  With pure DPG code, we need to add query parameters to `RequestOptions` by ourselves (our JavaDoc lists the query parameter names). In the `PagedIterable` response, when iterating each page, we get the `BinaryData` object, we also need to parse the `BinaryData` by ourselves and get the data feed name.
-   
-  ```java
+<table>
+<tr>
+<td> DPG </td>
+</tr>
+<tr>
+<td>
+
+```java
   RequestOptions requestOptions = new RequestOptions();
   requestOptions.addQueryParam("creator", "demo@microsoft.com");
   requestOptions.addQueryParam("dataFeedName", "name_prefix");
@@ -182,8 +216,12 @@ This is an overview of selected APIs to add.
   JsonNode dataFeed = MAPPER.readTree(data.toBytes());
   String name = dataFeed.get("dataFeedName").asText();
   ```
-   
-  With convenient methods, we don't need to know details about how to add query parameters into `RequestOptions`, we just need to build `ListDataFeedOptions` model. We can also get the data feed name from `DataFeed` object directly.
+</td>
+</tr>
+<tr>
+<td> Convenient Method </td>
+</tr>
+<td>
    
    ```java
   ListDataFeedOptions listDataFeedOptions = new ListDataFeedOptions();
@@ -198,22 +236,41 @@ This is an overview of selected APIs to add.
   DataFeed dataFeed = response.iterator().next();
   String name = dataFeed.getName();
    ```
+</td>
+</tr>
+</table>
  
 * deleteDataFeed
 
   [API](https://apiview.dev/Assemblies/Review/250323618f12485eaadcc4822c880f46?diffRevisionId=7384d93fddd84ffd86645da221a54392&doc=False&diffOnly=False&revisionId=3c03646e40b0412f90de084648710e2c)
 
-  With pure DPG code, we need to create an empty `RequestOptions` and pass it into the protocol method.
+<table>
+<tr>
+<td> DPG </td>
+</tr>
+<tr>
+<td>
+
   ```java
   RequestOptions requestOptions = new RequestOptions();
   Response<Void> response = metricsAdvisorAdministrationClient.deleteDataFeedWithResponse(
                           "01234567-8901-2345-6789-012345678901", requestOptions);
   ```
   
-  With convenient methods, we can simply call `deleteDataFeed()` API and pass in the data feed ID.
-  ```
+</td>
+</tr>
+<tr>
+<td> Convenient Method </td>
+</tr>
+<td>
+
+  ```java
   void deleteDataFeed = metricsAdvisorAdministrationClient.deleteDataFeed("01234567-8901-2345-6789-012345678901");
   ```
+
+</td>
+</tr>
+</table>
 
   
 ## Grow-up Story on Long-Running Operation
