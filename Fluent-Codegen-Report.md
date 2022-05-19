@@ -1,4 +1,4 @@
-Generated at 2022-05-18T19:25:36.785072
+Generated at 2022-05-19T19:52:29.773640
 
 ## Success (202)
 <details>
@@ -580,7 +580,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[20.68 s] Generation Complete
+[25.68 s] Generation Complete
 
 ```
 **stderr**
@@ -1251,7 +1251,7 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'RunbookCreateOrUpdateD
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [RunbookDraftUndoEditResult, SourceControlSyncJobStream, JobStream, Credential, TestJob, PrivateLinkResource, Runbook, Usage, Module, Certificate, Statistics, PrivateEndpointConnection, SourceControlSyncJobStreamById, SoftwareUpdateConfigurationMachineRunListResult, AutomationAccount, GraphicalRunbookContent, JobStreamListResult, SourceControlSyncJobById, SoftwareUpdateConfigurationRun, ConnectionType, Watcher, SoftwareUpdateConfigurationRunListResult, JobSchedule, AgentRegistration, SourceControl, DscNode, Connection, RunbookDraft, Operation, Webhook, LinkedWorkspace, NodeCounts, HybridRunbookWorker, TypeField, DscNodeReport, DscCompilationJob, Schedule, DscConfiguration, Variable, SoftwareUpdateConfigurationMachineRun, JobCollectionItem, SoftwareUpdateConfigurationListResult, Job, SoftwareUpdateConfiguration, DscNodeConfiguration, SourceControlSyncJob, KeyListResult, Activity, HybridRunbookWorkerGroup]
+INFORMATION (FluentMapper): Add Inner to response types: [JobStreamListResult, PrivateEndpointConnection, SourceControlSyncJobStreamById, JobStream, SourceControl, LinkedWorkspace, Usage, Watcher, ConnectionType, SoftwareUpdateConfigurationMachineRunListResult, AutomationAccount, SourceControlSyncJobById, RunbookDraftUndoEditResult, Activity, Module, Connection, SoftwareUpdateConfiguration, DscNodeReport, AgentRegistration, DscNodeConfiguration, TypeField, DscNode, Job, SoftwareUpdateConfigurationMachineRun, Certificate, RunbookDraft, JobSchedule, Variable, SourceControlSyncJobStream, Schedule, Credential, SourceControlSyncJob, DscCompilationJob, SoftwareUpdateConfigurationListResult, Operation, DscConfiguration, Runbook, NodeCounts, Statistics, KeyListResult, SoftwareUpdateConfigurationRun, HybridRunbookWorker, Webhook, HybridRunbookWorkerGroup, GraphicalRunbookContent, PrivateLinkResource, TestJob, SoftwareUpdateConfigurationRunListResult, JobCollectionItem]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
@@ -1713,7 +1713,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[12.09 s] Generation Complete
+[14.69 s] Generation Complete
 
 ```
 **stderr**
@@ -2139,8 +2139,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.168 s
-[INFO] Finished at: 2022-05-18T18:40:53Z
+[INFO] Total time:  2.509 s
+[INFO] Finished at: 2022-05-19T18:56:08Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2431,8 +2431,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.071 s
-[INFO] Finished at: 2022-05-18T18:55:28Z
+[INFO] Total time:  3.514 s
+[INFO] Finished at: 2022-05-19T19:14:29Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2557,12 +2557,8 @@ WARNING (PreCheck/SchemaMissingType): The schema 'Resource' with an undefined ty
     - openapi-document.json:31:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:119:3
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:215:3
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:237:3
 WARNING (PreCheck/SchemaMissingType): The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2605,8 +2601,12 @@ WARNING (PreCheck/SchemaMissingType): The schema 'Ipv4NetworkInterface' with an 
     - openapi-document.json:2293:3
 WARNING (PreCheck/SchemaMissingType): The schema 'Ipv6NetworkInterface' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:2357:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'NetworkConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:2399:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'AgentConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:2605:3
 WARNING (PreCheck/SchemaMissingType): The schema 'Timezone' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
