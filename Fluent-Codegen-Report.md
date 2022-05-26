@@ -1,4 +1,4 @@
-Generated at 2022-05-25T20:05:40.385268
+Generated at 2022-05-26T19:29:48.189308
 
 ## Success (201)
 <details>
@@ -283,7 +283,7 @@ WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json:131:5
 WARNING: Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Workbook > properties > systemData)
   keys: [ [32m'readOnly'[39m ]
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-08-01/workbooks_API.json:106:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2022-04-01/workbooks_API.json:102:5
 WARNING: Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-10-14/livetoken_API.json:10:2
 WARNING (PreCheck/SchemaMissingType): The schema 'Operation-display' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -359,29 +359,29 @@ WARNING (PreCheck/SchemaMissingType): The schema 'MyWorkbookUserAssignedIdentiti
 WARNING (PreCheck/SchemaMissingType): The schema 'WorkbookResource-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:7109:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8168:3
+    - openapi-document.json:8149:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8292:3
+    - openapi-document.json:8273:3
 WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8330:3
+    - openapi-document.json:8311:3
 WARNING (PreCheck/SchemaMissingType): The schema 'TagsResource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8352:3
+    - openapi-document.json:8333:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponent' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8390:3
+    - openapi-document.json:8371:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8463:3
+    - openapi-document.json:8444:3
 WARNING (PreCheck/SchemaMissingType): The schema 'PrivateLinkScopedResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8902:3
+    - openapi-document.json:8883:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ApplicationInsightsComponentListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:8962:3
+    - openapi-document.json:8943:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeBody' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:9028:3
+    - openapi-document.json:9009:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeBodyFilters' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:9097:3
+    - openapi-document.json:9078:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeResponse' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:9201:3
+    - openapi-document.json:9182:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ComponentPurgeStatusResponse' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - openapi-document.json:9243:3
+    - openapi-document.json:9224:3
 WARNING (PreCheck/CheckDuplicateSchemas): Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -398,8 +398,9 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Modeler/MissingType): The schema 'ErrorDefinition-innererror' has no type or format information whatsoever. Location:
    file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-03-08/myworkbooks_API.json#/components/schemas/ErrorDefinition-innererror
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Modeler/MissingType): The schema 'WorkbookErrorDefinition-innerError' has no type or format information whatsoever. Location:
-   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2021-08-01/workbooks_API.json#/components/schemas/WorkbookErrorDefinition-innerError
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/applicationinsights/resource-manager/Microsoft.Insights/stable/2022-04-01/workbooks_API.json#/components/schemas/WorkbookErrorDefinition-innerError
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -449,7 +450,7 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'OperationLive'
 INFORMATION (SchemaCleanup): Remove unused object schema 'OperationInfo'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentBillingFeatures, MyWorkbook, ApplicationInsightsComponentFavorite, Operation, ApplicationInsightsComponentProactiveDetectionConfiguration, LiveTokenResponse, ComponentPurgeStatusResponse, ApplicationInsightsComponentAvailableFeatures, ApplicationInsightsComponentWebTestLocation, Workbook, WebTest, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponent, ComponentPurgeResponse, WorkbookTemplate, ComponentLinkedStorageAccounts, WorkItemConfiguration, Annotation, ApplicationInsightsComponentAnalyticsItem, ApplicationInsightsComponentApiKey]
+INFORMATION (FluentMapper): Add Inner to response types: [Workbook, ComponentPurgeResponse, ApplicationInsightsComponentWebTestLocation, ApplicationInsightsComponentAvailableFeatures, WorkItemConfiguration, ApplicationInsightsComponentQuotaStatus, ApplicationInsightsComponentFavorite, ApplicationInsightsComponent, ApplicationInsightsComponentFeatureCapabilities, ApplicationInsightsComponentExportConfiguration, ApplicationInsightsComponentProactiveDetectionConfiguration, WorkbookTemplate, ApplicationInsightsComponentApiKey, ComponentPurgeStatusResponse, WebTest, Operation, MyWorkbook, ComponentLinkedStorageAccounts, LiveTokenResponse, ApplicationInsightsComponentBillingFeatures, ApplicationInsightsComponentAnalyticsItem, Annotation]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'WebTest', method reference 'createOrUpdate', body parameter 'WebTestInner'
@@ -580,7 +581,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[30.32 s] Generation Complete
+[20.68 s] Generation Complete
 
 ```
 **stderr**
@@ -1251,7 +1252,7 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'RunbookCreateOrUpdateD
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [DscConfiguration, Variable, Connection, JobStream, Activity, Module, TestJob, SourceControl, DscNode, KeyListResult, PrivateEndpointConnection, DscNodeConfiguration, SoftwareUpdateConfigurationMachineRun, PrivateLinkResource, HybridRunbookWorker, Statistics, JobCollectionItem, AutomationAccount, Job, SourceControlSyncJobById, ConnectionType, Runbook, RunbookDraftUndoEditResult, AgentRegistration, Webhook, DscNodeReport, NodeCounts, Certificate, SourceControlSyncJobStreamById, Credential, Operation, GraphicalRunbookContent, DscCompilationJob, SourceControlSyncJobStream, SoftwareUpdateConfigurationRunListResult, SoftwareUpdateConfigurationRun, JobSchedule, TypeField, JobStreamListResult, SourceControlSyncJob, Schedule, SoftwareUpdateConfigurationMachineRunListResult, RunbookDraft, Usage, Watcher, HybridRunbookWorkerGroup, LinkedWorkspace, SoftwareUpdateConfigurationListResult, SoftwareUpdateConfiguration]
+INFORMATION (FluentMapper): Add Inner to response types: [JobStreamListResult, PrivateEndpointConnection, SourceControlSyncJobStreamById, JobStream, SourceControl, LinkedWorkspace, Usage, Watcher, ConnectionType, SoftwareUpdateConfigurationMachineRunListResult, AutomationAccount, SourceControlSyncJobById, RunbookDraftUndoEditResult, Activity, Module, Connection, SoftwareUpdateConfiguration, DscNodeReport, AgentRegistration, DscNodeConfiguration, TypeField, DscNode, Job, SoftwareUpdateConfigurationMachineRun, Certificate, RunbookDraft, JobSchedule, Variable, SourceControlSyncJobStream, Schedule, Credential, SourceControlSyncJob, DscCompilationJob, SoftwareUpdateConfigurationListResult, Operation, DscConfiguration, Runbook, NodeCounts, Statistics, KeyListResult, SoftwareUpdateConfigurationRun, HybridRunbookWorker, Webhook, HybridRunbookWorkerGroup, GraphicalRunbookContent, PrivateLinkResource, TestJob, SoftwareUpdateConfigurationRunListResult, JobCollectionItem]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
@@ -1713,7 +1714,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[17.56 s] Generation Complete
+[12.03 s] Generation Complete
 
 ```
 **stderr**
@@ -1891,7 +1892,8 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 	at java.base/java.time.OffsetDateTime.parse(OffsetDateTime.java:402)
 	at com.azure.core.util.DateTimeRfc1123.parse(DateTimeRfc1123.java:91)
 	at com.azure.core.util.DateTimeRfc1123.<init>(DateTimeRfc1123.java:40)
-	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:166)
+	at com.azure.autorest.util.ModelExampleUtil.convertLiteralToClientValue(ModelExampleUtil.java:184)
+	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:163)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:132)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromModelProperty(ExampleParser.java:523)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:427)
@@ -1953,8 +1955,8 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.756 s
-[INFO] Finished at: 2022-05-25T18:56:48Z
+[INFO] Total time:  2.769 s
+[INFO] Finished at: 2022-05-26T18:42:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-imagebuilder: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-imagebuilder/src/main/java/com/azure/resourcemanager/imagebuilder/fluent/models/ImageTemplateInner.java:[301,17] method validate() is already defined in class com.azure.resourcemanager.imagebuilder.fluent.models.ImageTemplateInner
@@ -2188,8 +2190,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.095 s
-[INFO] Finished at: 2022-05-25T18:58:43Z
+[INFO] Total time:  1.979 s
+[INFO] Finished at: 2022-05-26T18:43:19Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2480,8 +2482,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.348 s
-[INFO] Finished at: 2022-05-25T19:20:38Z
+[INFO] Total time:  2.909 s
+[INFO] Finished at: 2022-05-26T18:58:41Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2636,8 +2638,12 @@ WARNING (PreCheck/SchemaMissingType): The schema 'MachinesSummary' with an undef
     - openapi-document.json:1403:3
 WARNING (PreCheck/SchemaMissingType): The schema 'Relationship' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:1430:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'Connection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:1463:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'Acceptor' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:1491:3
 WARNING (PreCheck/SchemaMissingType): The schema 'RelationshipProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2696,10 +2702,6 @@ WARNING (PreCheck/SchemaMissingType): The schema 'MachineGroupMapRequest' with a
     - openapi-document.json:4675:3
 WARNING (PreCheck/CheckDuplicateSchemas): Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 WARNING (PreCheck/PropertyRedeclarationWarning): Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (SecurityDefinedSpecAndConfig): OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -2721,12 +2723,12 @@ WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 WARNING (Deprecated): seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
-WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
 WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
@@ -2747,7 +2749,7 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [Machine, Port, ClientGroupMembersCount, ClientGroupMember, Liveness, Connection, Process, MachineGroup, ClientGroup, MapResponse, MachinesSummary]
+INFORMATION (FluentMapper): Add Inner to response types: [MapResponse, Connection, MachinesSummary, Liveness, Port, ClientGroupMember, Machine, ClientGroup, MachineGroup, ClientGroupMembersCount, Process]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
