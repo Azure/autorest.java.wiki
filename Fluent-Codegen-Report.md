@@ -1,8 +1,8 @@
-Generated at 2022-05-29T19:20:43.290266
+Generated at 2022-05-30T19:58:35.669987
 
-## Success (202)
+## Success (200)
 <details>
-<summary>RP count: 202</summary>
+<summary>RP count: 200</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -41,7 +41,6 @@ Generated at 2022-05-29T19:20:43.290266
 - confluent
 - connectedvmware
 - consumption
-- containerinstance
 - containerregistry
 - containerservice
 - cosmos-db
@@ -114,7 +113,6 @@ Generated at 2022-05-29T19:20:43.290266
 - managednetwork
 - managedservices
 - managementgroups
-- managementpartner
 - maps
 - mariadb
 - marketplace
@@ -581,7 +579,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[18.71 s] Generation Complete
+[29.57 s] Generation Complete
 
 ```
 **stderr**
@@ -1252,10 +1250,10 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'RunbookCreateOrUpdateD
 INFORMATION (SchemaCleanup): Remove unused choice schema 'CreatedByType'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [JobStreamListResult, PrivateEndpointConnection, SourceControlSyncJobStreamById, JobStream, SourceControl, LinkedWorkspace, Usage, Watcher, ConnectionType, SoftwareUpdateConfigurationMachineRunListResult, AutomationAccount, SourceControlSyncJobById, RunbookDraftUndoEditResult, Activity, Module, Connection, SoftwareUpdateConfiguration, DscNodeReport, AgentRegistration, DscNodeConfiguration, TypeField, DscNode, Job, SoftwareUpdateConfigurationMachineRun, Certificate, RunbookDraft, JobSchedule, Variable, SourceControlSyncJobStream, Schedule, Credential, SourceControlSyncJob, DscCompilationJob, SoftwareUpdateConfigurationListResult, Operation, DscConfiguration, Runbook, NodeCounts, Statistics, KeyListResult, SoftwareUpdateConfigurationRun, HybridRunbookWorker, Webhook, HybridRunbookWorkerGroup, GraphicalRunbookContent, PrivateLinkResource, TestJob, SoftwareUpdateConfigurationRunListResult, JobCollectionItem]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+INFORMATION (FluentMapper): Add Inner to response types: [Certificate, SourceControl, HybridRunbookWorker, RunbookDraftUndoEditResult, Runbook, SoftwareUpdateConfigurationRunListResult, Activity, JobCollectionItem, KeyListResult, SourceControlSyncJobById, Webhook, SourceControlSyncJob, JobStream, Credential, Variable, SoftwareUpdateConfigurationListResult, Module, DscCompilationJob, DscNodeReport, DscNodeConfiguration, Connection, AutomationAccount, SoftwareUpdateConfigurationMachineRun, TestJob, PrivateEndpointConnection, Usage, SourceControlSyncJobStreamById, PrivateLinkResource, NodeCounts, Watcher, Operation, DscNode, Job, SoftwareUpdateConfiguration, JobSchedule, SourceControlSyncJobStream, DscConfiguration, SoftwareUpdateConfigurationMachineRunListResult, JobStreamListResult, AgentRegistration, GraphicalRunbookContent, Statistics, TypeField, ConnectionType, Schedule, HybridRunbookWorkerGroup, LinkedWorkspace, RunbookDraft, SoftwareUpdateConfigurationRun]
+INFORMATION (FluentMapper): Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 INFORMATION (FluentMapper): Add Inner for type 'RunbookProperties': []
+INFORMATION (FluentMapper): Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ResourceCreate): ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1714,7 +1712,7 @@ INFORMATION (JavaFormatter): Java version: 11.0.15
 INFORMATION (JavaFormatter): Java formatter enabled
 INFORMATION (FluentGen): Write Xml
 INFORMATION (FluentGen): Write Text
-[10.93 s] Generation Complete
+[16.76 s] Generation Complete
 
 ```
 **stderr**
@@ -1726,6 +1724,25 @@ SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ERROR (ModelExampleUtil): Example value is not List type: {restartWhenComplete=true}
+
+```
+</details>
+
+<details>
+<summary>containerinstance</summary>
+
+**stdout**
+```
+AutoRest code generation utility [cli version: 3.6.1; node: v16.15.0]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.4.5.
+   Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.4.5/nodemodules/@autorest/core/dist' (3.4.5)
+
+```
+**stderr**
+```
+  Error: Unable to acquire exclusive lock on 'home_runner.autorest.busy-lock' before timeout 20000 msec.
 
 ```
 </details>
@@ -2077,7 +2094,7 @@ INFORMATION (SchemaNameNormalization): Override default name, from 'hostName' to
 INFORMATION (ErrorTypeNormalization): Rename error from 'Error' to 'ManagementError'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [FlaggedEnrolledApp, Location, IOsmamPolicy, OperationResult, AndroidMamPolicy, GroupItem, Device, Application, FlaggedUser, WipeDeviceOperationResult]
+INFORMATION (FluentMapper): Add Inner to response types: [Application, Device, WipeDeviceOperationResult, FlaggedEnrolledApp, AndroidMamPolicy, GroupItem, Location, FlaggedUser, OperationResult, IOsmamPolicy]
 
 ```
 **stderr**
@@ -2141,8 +2158,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.808 s
-[INFO] Finished at: 2022-05-29T18:38:48Z
+[INFO] Total time:  2.574 s
+[INFO] Finished at: 2022-05-30T18:57:00Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -2183,6 +2200,32 @@ Use --help to get help information.
 ```
 **stderr**
 ```
+
+```
+</details>
+
+<details>
+<summary>managementpartner</summary>
+
+**stdout**
+```
+AutoRest code generation utility [cli version: 3.6.1; node: v16.15.0]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.4.5.
+Failure:
+
+```
+**stderr**
+```
+Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
+Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
+    at SharedLock.acquire (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/vendors-common_temp_node_modules_pnpm_azure-tools_uri_3_1_1_node_modules_azure-tools_uri_dist-e91831.js:657:19)
+    at Function.Create (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:10182:61)
+    at isAutorestUpdateAvailable (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:37:24)
+    at checkForAutoRestUpdate (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:24:32)
+    at resolveCoreVersion (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/src_autorest-as-a-service_ts.js:575:5)
+    at main (/opt/hostedtoolcache/node/16.15.0/x64/lib/node_modules/autorest/dist/app.js:98:33)
 
 ```
 </details>
@@ -2433,8 +2476,8 @@ ERROR: Semantic violation: Discriminator must be a required property. (component
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.842 s
-[INFO] Finished at: 2022-05-29T18:52:34Z
+[INFO] Total time:  3.945 s
+[INFO] Finished at: 2022-05-30T19:17:15Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2563,12 +2606,8 @@ WARNING (PreCheck/SchemaMissingType): The schema 'MachineReference' with an unde
     - openapi-document.json:215:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:237:3
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:294:3
-WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'MachineReferenceWithHints' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:396:3
 WARNING (PreCheck/SchemaMissingType): The schema 'ClientGroupReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2645,8 +2684,12 @@ WARNING (PreCheck/SchemaMissingType): The schema 'AzureProcessHostingConfigurati
     - openapi-document.json:4149:3
 WARNING (PreCheck/SchemaMissingType): The schema 'SingleMachineDependencyMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:4533:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/generateMap"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'MultipleMachinesMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:4581:3
+WARNING (PostOperationIdContainsUrlVerb/R2066/SDKViolation): OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups"].post.operationId)
 WARNING (PreCheck/SchemaMissingType): The schema 'MachineListMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - openapi-document.json:4608:3
 WARNING (PreCheck/SchemaMissingType): The schema 'MachineGroupMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2678,12 +2721,12 @@ WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines"].get.parameters[4].name)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:12 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/processes"].get.parameters[5].name)
-WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (OperationIdNounVerb/R1001/SDKViolation): Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machines/{machineName}/machineGroups"].get.operationId)
 WARNING (PutInOperationName/R1006/SDKViolation): 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:8 ($.paths["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/features/serviceMap/machineGroups/{machineGroupName}"].put.operationId)
+WARNING (PreviewVersionOverOneYear/R4024/SDKViolation): The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:4 ($.info.version)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:8 ($.definitions.Liveness.properties.live)
 WARNING (EnumInsteadOfBoolean/R3018/ARMViolation): Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -2700,7 +2743,7 @@ INFORMATION (SchemaCleanup): Remove unused object schema 'Resource'
 INFORMATION (SchemaCleanup): Remove unused object schema 'ManagementError'
 INFORMATION (FluentGen): Read YAML
 INFORMATION (FluentGen): Map code model to client model
-INFORMATION (FluentMapper): Add Inner to response types: [MapResponse, Connection, MachinesSummary, Liveness, Port, ClientGroupMember, Machine, ClientGroup, MachineGroup, ClientGroupMembersCount, Process]
+INFORMATION (FluentMapper): Add Inner to response types: [Machine, Port, ClientGroupMembersCount, ClientGroupMember, Liveness, Connection, Process, MachineGroup, ClientGroup, MapResponse, MachinesSummary]
 INFORMATION (FluentGen): Java template for client model
 INFORMATION (FluentGen): Process for Fluent Lite, SDK integration disabled
 INFORMATION (ExampleParser): Parse collection method example 'SMMachinesListByWorkspaceGet'
