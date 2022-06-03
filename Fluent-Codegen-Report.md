@@ -1,4 +1,4 @@
-Generated at 2022-06-02T19:42:34.698960
+Generated at 2022-06-03T19:57:00.800694
 
 ## Success (204)
 <details>
@@ -916,10 +916,10 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [RunbookDraftUndoEditResult, Certificate, Statistics, DscCompilationJob, JobCollectionItem, SoftwareUpdateConfiguration, JobStreamListResult, DscNodeReport, DscNodeConfiguration, NodeCounts, SourceControl, Schedule, SoftwareUpdateConfigurationRun, RunbookDraft, Operation, ConnectionType, JobStream, SourceControlSyncJobStream, LinkedWorkspace, Connection, HybridRunbookWorkerGroup, DscConfiguration, SourceControlSyncJobStreamById, SourceControlSyncJob, Watcher, SoftwareUpdateConfigurationMachineRun, Activity, SoftwareUpdateConfigurationMachineRunListResult, Usage, PrivateLinkResource, GraphicalRunbookContent, SoftwareUpdateConfigurationListResult, SoftwareUpdateConfigurationRunListResult, Job, Module, Variable, JobSchedule, PrivateEndpointConnection, Credential, AutomationAccount, AgentRegistration, Runbook, TestJob, HybridRunbookWorker, TypeField, DscNode, KeyListResult, Webhook, SourceControlSyncJobById]
-info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+info    | FluentMapper | Add Inner to response types: [Statistics, Activity, Variable, RunbookDraftUndoEditResult, Watcher, SourceControlSyncJob, Operation, SourceControlSyncJobById, SoftwareUpdateConfigurationMachineRun, SourceControlSyncJobStream, NodeCounts, DscCompilationJob, AutomationAccount, DscNodeConfiguration, SourceControlSyncJobStreamById, Runbook, GraphicalRunbookContent, KeyListResult, JobStreamListResult, JobStream, DscConfiguration, TypeField, Module, SoftwareUpdateConfigurationRun, Credential, DscNodeReport, JobSchedule, Usage, PrivateLinkResource, PrivateEndpointConnection, RunbookDraft, TestJob, JobCollectionItem, SoftwareUpdateConfigurationListResult, ConnectionType, Connection, HybridRunbookWorker, Schedule, SourceControl, LinkedWorkspace, DscNode, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationMachineRunListResult, AgentRegistration, SoftwareUpdateConfigurationRunListResult, Job, SoftwareUpdateConfiguration, Webhook, Certificate]
+info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 info    | FluentMapper | Add Inner for type 'RunbookProperties': []
+info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1637,8 +1637,8 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.631 s
-[INFO] Finished at: 2022-06-02T18:49:36Z
+[INFO] Total time:  3.177 s
+[INFO] Finished at: 2022-06-03T18:57:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1813,8 +1813,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.636 s
-[INFO] Finished at: 2022-06-02T19:06:58Z
+[INFO] Total time:  4.265 s
+[INFO] Finished at: 2022-06-03T19:16:33Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2085,7 +2085,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [MachineGroup, Port, MapResponse, MachinesSummary, Machine, ClientGroupMembersCount, Liveness, Process, ClientGroup, Connection, ClientGroupMember]
+info    | FluentMapper | Add Inner to response types: [ClientGroupMembersCount, Machine, MapResponse, Connection, Port, MachineGroup, ClientGroup, ClientGroupMember, Process, Liveness, MachinesSummary]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
