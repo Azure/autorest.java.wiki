@@ -1,4 +1,4 @@
-Generated at 2022-06-03T19:57:00.800694
+Generated at 2022-06-04T19:45:15.808082
 
 ## Success (204)
 <details>
@@ -916,7 +916,7 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Statistics, Activity, Variable, RunbookDraftUndoEditResult, Watcher, SourceControlSyncJob, Operation, SourceControlSyncJobById, SoftwareUpdateConfigurationMachineRun, SourceControlSyncJobStream, NodeCounts, DscCompilationJob, AutomationAccount, DscNodeConfiguration, SourceControlSyncJobStreamById, Runbook, GraphicalRunbookContent, KeyListResult, JobStreamListResult, JobStream, DscConfiguration, TypeField, Module, SoftwareUpdateConfigurationRun, Credential, DscNodeReport, JobSchedule, Usage, PrivateLinkResource, PrivateEndpointConnection, RunbookDraft, TestJob, JobCollectionItem, SoftwareUpdateConfigurationListResult, ConnectionType, Connection, HybridRunbookWorker, Schedule, SourceControl, LinkedWorkspace, DscNode, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationMachineRunListResult, AgentRegistration, SoftwareUpdateConfigurationRunListResult, Job, SoftwareUpdateConfiguration, Webhook, Certificate]
+info    | FluentMapper | Add Inner to response types: [Schedule, Statistics, TypeField, SoftwareUpdateConfigurationRun, DscNodeConfiguration, NodeCounts, Runbook, JobStream, SourceControlSyncJobById, Connection, DscConfiguration, TestJob, DscNodeReport, LinkedWorkspace, SoftwareUpdateConfiguration, GraphicalRunbookContent, SoftwareUpdateConfigurationListResult, Webhook, Usage, RunbookDraft, DscNode, KeyListResult, JobSchedule, Activity, PrivateEndpointConnection, JobStreamListResult, JobCollectionItem, Job, Certificate, HybridRunbookWorker, Module, Watcher, RunbookDraftUndoEditResult, SourceControlSyncJobStreamById, Operation, PrivateLinkResource, SourceControlSyncJob, HybridRunbookWorkerGroup, SoftwareUpdateConfigurationMachineRun, AutomationAccount, SoftwareUpdateConfigurationMachineRunListResult, Variable, Credential, DscCompilationJob, SoftwareUpdateConfigurationRunListResult, ConnectionType, AgentRegistration, SourceControlSyncJobStream, SourceControl]
 info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 info    | FluentMapper | Add Inner for type 'RunbookProperties': []
 info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
@@ -1637,8 +1637,8 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.177 s
-[INFO] Finished at: 2022-06-03T18:57:01Z
+[INFO] Total time:  2.668 s
+[INFO] Finished at: 2022-06-04T18:50:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1813,8 +1813,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.265 s
-[INFO] Finished at: 2022-06-03T19:16:33Z
+[INFO] Total time:  3.966 s
+[INFO] Finished at: 2022-06-04T19:08:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -1920,10 +1920,6 @@ info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/hom
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.23.6->4.23.6)
 fatal   | [object Object]
 fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2018,8 +2014,10 @@ warning | PreCheck/SchemaMissingType | The schema 'MachineGroupMapRequest' with 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3233:5
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | PreCheck/PropertyRedeclarationWarning | Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -2040,6 +2038,8 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
@@ -2085,7 +2085,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ClientGroupMembersCount, Machine, MapResponse, Connection, Port, MachineGroup, ClientGroup, ClientGroupMember, Process, Liveness, MachinesSummary]
+info    | FluentMapper | Add Inner to response types: [MachinesSummary, Process, MapResponse, ClientGroupMember, Machine, MachineGroup, ClientGroupMembersCount, Port, ClientGroup, Connection, Liveness]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
