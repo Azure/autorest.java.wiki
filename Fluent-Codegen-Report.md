@@ -1,4 +1,4 @@
-Generated at 2022-06-09T19:44:47.644686
+Generated at 2022-06-10T19:34:02.548794
 
 ## Success (205)
 <details>
@@ -917,7 +917,7 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [SourceControlSyncJobStream, LinkedWorkspace, Schedule, RunbookDraft, Variable, SourceControl, JobCollectionItem, SourceControlSyncJob, SoftwareUpdateConfigurationRunListResult, PrivateLinkResource, JobStreamListResult, DscNodeConfiguration, SourceControlSyncJobStreamById, DscNodeReport, SourceControlSyncJobById, RunbookDraftUndoEditResult, Job, Operation, AutomationAccount, JobStream, DscCompilationJob, Watcher, Usage, PrivateEndpointConnection, SoftwareUpdateConfigurationListResult, ConnectionType, DscNode, HybridRunbookWorkerGroup, Statistics, HybridRunbookWorker, SoftwareUpdateConfigurationMachineRunListResult, Runbook, TypeField, SoftwareUpdateConfiguration, Connection, Certificate, Webhook, Activity, NodeCounts, JobSchedule, AgentRegistration, Credential, SoftwareUpdateConfigurationMachineRun, Module, SoftwareUpdateConfigurationRun, DscConfiguration, GraphicalRunbookContent, TestJob, KeyListResult]
+info    | FluentMapper | Add Inner to response types: [Connection, DscConfiguration, DscNodeConfiguration, JobSchedule, JobStream, SourceControlSyncJob, PrivateLinkResource, LinkedWorkspace, Watcher, SoftwareUpdateConfiguration, PrivateEndpointConnection, Module, Job, Statistics, GraphicalRunbookContent, Usage, AutomationAccount, Schedule, ConnectionType, HybridRunbookWorker, SourceControlSyncJobStreamById, Certificate, TestJob, SoftwareUpdateConfigurationRun, SourceControlSyncJobById, SourceControlSyncJobStream, JobCollectionItem, DscCompilationJob, KeyListResult, RunbookDraftUndoEditResult, Runbook, SoftwareUpdateConfigurationRunListResult, SourceControl, AgentRegistration, SoftwareUpdateConfigurationListResult, TypeField, HybridRunbookWorkerGroup, DscNode, Operation, SoftwareUpdateConfigurationMachineRunListResult, NodeCounts, DscNodeReport, Webhook, JobStreamListResult, SoftwareUpdateConfigurationMachineRun, Variable, Activity, RunbookDraft, Credential]
 info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 info    | FluentMapper | Add Inner for type 'RunbookProperties': []
@@ -1638,8 +1638,8 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.641 s
-[INFO] Finished at: 2022-06-09T18:50:57Z
+[INFO] Total time:  2.451 s
+[INFO] Finished at: 2022-06-10T18:45:39Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1814,8 +1814,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.991 s
-[INFO] Finished at: 2022-06-09T19:08:30Z
+[INFO] Total time:  3.467 s
+[INFO] Finished at: 2022-06-10T19:01:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
@@ -2048,10 +2048,12 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
+warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -2068,8 +2070,6 @@ error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
-warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
