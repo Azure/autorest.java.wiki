@@ -1,4 +1,4 @@
-Generated at 2022-06-21T19:24:28.305449
+Generated at 2022-06-22T19:37:47.945163
 
 ## Success (206)
 <details>
@@ -918,10 +918,10 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Credential, PrivateEndpointConnection, Variable, Usage, PrivateLinkResource, SourceControlSyncJobById, Module, Activity, Runbook, NodeCounts, ConnectionType, SoftwareUpdateConfigurationListResult, Watcher, JobCollectionItem, SourceControlSyncJobStreamById, DscNodeReport, SourceControlSyncJobStream, Schedule, GraphicalRunbookContent, TypeField, AgentRegistration, JobSchedule, Operation, JobStream, TestJob, RunbookDraftUndoEditResult, HybridRunbookWorkerGroup, Connection, SourceControlSyncJob, AutomationAccount, Job, SoftwareUpdateConfigurationMachineRunListResult, LinkedWorkspace, DscCompilationJob, SoftwareUpdateConfigurationMachineRun, DscConfiguration, Certificate, Statistics, RunbookDraft, SoftwareUpdateConfiguration, SourceControl, Webhook, JobStreamListResult, DscNode, SoftwareUpdateConfigurationRun, SoftwareUpdateConfigurationRunListResult, DscNodeConfiguration, KeyListResult, HybridRunbookWorker]
-info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
-info    | FluentMapper | Add Inner for type 'RunbookProperties': []
+info    | FluentMapper | Add Inner to response types: [ConnectionType, Schedule, Statistics, HybridRunbookWorker, SourceControlSyncJob, PrivateEndpointConnection, LinkedWorkspace, RunbookDraftUndoEditResult, Operation, JobStreamListResult, Connection, SoftwareUpdateConfiguration, Variable, TypeField, SourceControlSyncJobById, DscNode, PrivateLinkResource, Activity, Job, Usage, Module, HybridRunbookWorkerGroup, JobCollectionItem, DscCompilationJob, Runbook, RunbookDraft, Credential, Certificate, SourceControl, SourceControlSyncJobStreamById, DscConfiguration, SoftwareUpdateConfigurationMachineRun, JobSchedule, DscNodeConfiguration, SoftwareUpdateConfigurationRunListResult, Watcher, KeyListResult, SourceControlSyncJobStream, SoftwareUpdateConfigurationMachineRunListResult, GraphicalRunbookContent, NodeCounts, TestJob, JobStream, AgentRegistration, SoftwareUpdateConfigurationListResult, SoftwareUpdateConfigurationRun, DscNodeReport, AutomationAccount, Webhook]
+info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+info    | FluentMapper | Add Inner for type 'RunbookProperties': []
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1341,7 +1341,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OperationEntity, DomainService, OuContainer]
+info    | FluentMapper | Add Inner to response types: [OuContainer, OperationEntity, DomainService]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -1561,7 +1561,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Device, FlaggedUser, Location, OperationResult, FlaggedEnrolledApp, WipeDeviceOperationResult, Application, IOsmamPolicy, AndroidMamPolicy, GroupItem]
+info    | FluentMapper | Add Inner to response types: [Location, OperationResult, AndroidMamPolicy, WipeDeviceOperationResult, FlaggedUser, IOsmamPolicy, Application, FlaggedEnrolledApp, Device, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:116)
@@ -1621,8 +1621,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.193 s
-[INFO] Finished at: 2022-06-21T18:40:50Z
+[INFO] Total time:  2.518 s
+[INFO] Finished at: 2022-06-22T18:46:57Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1723,33 +1723,28 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-orbital ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 97 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/target/classes
+[INFO] Compiling 98 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/target/classes
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[34,5] variable FAILED is already defined in enum com.azure.resourcemanager.orbital.models.Status
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[41,48] cannot find symbol
   symbol:   class SpacecraftsListAvailableContactsNextResponse
   location: package com.azure.resourcemanager.orbital.models
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[202,14] cannot find symbol
   symbol:   class SpacecraftsListAvailableContactsNextResponse
   location: interface com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl.SpacecraftsService
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1572,37] cannot find symbol
-  symbol:   class AvailableContactsListResult
-  location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1573,37] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1569,35] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1574,37] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1569,64] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1570,35] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1581,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1570,64] cannot find symbol
+  symbol:   class AvailableContactsListResult
+  location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1582,28] cannot find symbol
   symbol:   method getT1()
   location: variable res of type java.lang.Object
@@ -1757,73 +1752,71 @@ error   | Autorest completed with an error. If you think the error message is un
   symbol:   method getT1()
   location: variable res of type java.lang.Object
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1584,28] cannot find symbol
-  symbol:   method getT2()
+  symbol:   method getT1()
   location: variable res of type java.lang.Object
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1585,28] cannot find symbol
   symbol:   method getT2()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1652,25] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1586,28] cannot find symbol
+  symbol:   method getT2()
+  location: variable res of type java.lang.Object
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1654,25] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1653,25] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1655,25] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1649,23] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1651,23] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1649,52] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1651,52] cannot find symbol
   symbol:   class AvailableContactsListResult
   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1918,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1924,28] cannot find symbol
   symbol:   method getRequest()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1919,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1925,28] cannot find symbol
   symbol:   method getStatusCode()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1920,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1926,28] cannot find symbol
   symbol:   method getHeaders()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1921,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1927,28] cannot find symbol
   symbol:   method getValue()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1922,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1928,28] cannot find symbol
   symbol:   method getValue()
   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1923,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1929,28] cannot find symbol
   symbol:   method getDeserializedHeaders()
   location: variable res of type java.lang.Object
-[INFO] 23 errors 
+[INFO] 21 errors 
 [INFO] -------------------------------------------------------------
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.050 s
-[INFO] Finished at: 2022-06-21T18:55:20Z
+[INFO] Total time:  3.509 s
+[INFO] Finished at: 2022-06-22T19:03:29Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-orbital: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[28,5] variable SUCCEEDED is already defined in enum com.azure.resourcemanager.orbital.models.Status
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/models/Status.java:[34,5] variable FAILED is already defined in enum com.azure.resourcemanager.orbital.models.Status
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[41,48] cannot find symbol
 [ERROR]   symbol:   class SpacecraftsListAvailableContactsNextResponse
 [ERROR]   location: package com.azure.resourcemanager.orbital.models
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[202,14] cannot find symbol
 [ERROR]   symbol:   class SpacecraftsListAvailableContactsNextResponse
 [ERROR]   location: interface com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl.SpacecraftsService
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1572,37] cannot find symbol
-[ERROR]   symbol:   class AvailableContactsListResult
-[ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1573,37] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1569,35] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1574,37] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1569,64] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1570,35] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1581,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1570,64] cannot find symbol
+[ERROR]   symbol:   class AvailableContactsListResult
+[ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1582,28] cannot find symbol
 [ERROR]   symbol:   method getT1()
 [ERROR]   location: variable res of type java.lang.Object
@@ -1831,39 +1824,42 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR]   symbol:   method getT1()
 [ERROR]   location: variable res of type java.lang.Object
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1584,28] cannot find symbol
-[ERROR]   symbol:   method getT2()
+[ERROR]   symbol:   method getT1()
 [ERROR]   location: variable res of type java.lang.Object
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1585,28] cannot find symbol
 [ERROR]   symbol:   method getT2()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1652,25] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1586,28] cannot find symbol
+[ERROR]   symbol:   method getT2()
+[ERROR]   location: variable res of type java.lang.Object
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1654,25] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1653,25] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1655,25] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1649,23] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1651,23] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1649,52] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1651,52] cannot find symbol
 [ERROR]   symbol:   class AvailableContactsListResult
 [ERROR]   location: class com.azure.resourcemanager.orbital.implementation.SpacecraftsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1918,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1924,28] cannot find symbol
 [ERROR]   symbol:   method getRequest()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1919,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1925,28] cannot find symbol
 [ERROR]   symbol:   method getStatusCode()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1920,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1926,28] cannot find symbol
 [ERROR]   symbol:   method getHeaders()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1921,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1927,28] cannot find symbol
 [ERROR]   symbol:   method getValue()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1922,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1928,28] cannot find symbol
 [ERROR]   symbol:   method getValue()
 [ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1923,28] cannot find symbol
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-orbital/src/main/java/com/azure/resourcemanager/orbital/implementation/SpacecraftsClientImpl.java:[1929,28] cannot find symbol
 [ERROR]   symbol:   method getDeserializedHeaders()
 [ERROR]   location: variable res of type java.lang.Object
 [ERROR] -> [Help 1]
@@ -1904,16 +1900,16 @@ info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/hom
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.23.6->4.23.6)
 fatal   | [object Object]
 fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1672:5
 warning | PreCheck/SchemaMissingType | The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2035,6 +2031,8 @@ warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -2051,8 +2049,6 @@ error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -2069,7 +2065,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [MachinesSummary, Process, ClientGroupMembersCount, MapResponse, ClientGroup, Machine, Liveness, ClientGroupMember, Port, MachineGroup, Connection]
+info    | FluentMapper | Add Inner to response types: [ClientGroupMembersCount, Machine, ClientGroup, ClientGroupMember, MachineGroup, MapResponse, Connection, Port, Liveness, Process, MachinesSummary]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
