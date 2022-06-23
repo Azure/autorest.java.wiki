@@ -36,7 +36,7 @@ Candidates (brainstorm):
 
 ### Proof of concept
 
-A standard flow without much advanced tech stack would be,
+A standard flow without much advanced tech stack would be (which is what Python does),
 
 ```mermaid
 flowchart LR
