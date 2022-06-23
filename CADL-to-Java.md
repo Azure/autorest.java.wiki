@@ -56,6 +56,7 @@ Sample:
 - [Java code](https://github.com/Azure/autorest.java/tree/cadl-integration/cadl-sample/src/main/java/petstore)
 
 Design and improvements (brainstorm):
+- Limit as little code in TypeScript of Java.emitter, as we are Java developer.
 - Should we use YAML or JSON? The difference is that snakeyaml in Java is not easy to use, but YAML supports anchor and reference natively.
 - Should we directly aim for ClientModel, or some data format more aligned with CodeModel from Modeler Four.
 - Should we generate the essential part of the ClientModel, and let code generator to fill the rest. E.g. only include `ProxyMethod` in YAML, get `ClientMethod` generated from it; only include `ServiceClient` in YAML, get `ClientBuilder` generated from it.
