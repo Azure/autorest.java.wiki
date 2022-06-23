@@ -61,3 +61,11 @@ Design and improvements (brainstorm):
 - Should we directly aim for ClientModel, or some data format more aligned with CodeModel from Modeler Four.
 - Should we generate the essential part of the ClientModel, and let code generator to fill the rest. E.g. only include `ProxyMethod` in YAML, get `ClientMethod` generated from it; only include `ServiceClient` in YAML, get `ClientBuilder` generated from it.
 - One difficulty is that the class initialized by snakeyaml is not compatible with existing Builder patten. In PoC the walkaround is many additional [setter methods](https://github.com/Azure/autorest.java/blob/cadl-integration/javagen/src/main/java/com/azure/autorest/model/clientmodel/ClientModel.java#L21-L39).
+
+# Complication of losing CodeModel
+
+The CodeModel from Modeler Four is much easier to analyze and manipulate than what we have now in ClientModel.
+
+And ClientModel has more duplication in its data representation. E.g. data about model could be in `IType`, `ClientModel`, and maybe in other classes that reference the model.
+
+A few DPG features, like [selectively generate models for operations](https://github.com/Azure/autorest.java/issues/1521), would require analyzing the operation and the models used in its parameter and response, and then the hierarchy/reference of the models.
