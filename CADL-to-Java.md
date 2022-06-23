@@ -66,7 +66,7 @@ Design and improvements (brainstorm):
 
 The CodeModel from Modeler Four is much easier to analyze and manipulate than what we have now in ClientModel.
 
-And ClientModel has more duplication in its data representation. E.g. data about model could be in `IType`, `ClientModel`, and maybe in other classes that reference the model.
+And ClientModel has more duplication in its data representation. E.g. data about model could be in `IType`, `ClientModel`, and maybe in other classes that have reference to the model.
 
 A few DPG features, like [selectively generate models for operations](https://github.com/Azure/autorest.java/issues/1521), would require analyzing the operation and the models used in its parameter and response, and then the hierarchy/reference of the models.
 We might either put the logic in TypeScript, or make ClientModel easy to analyze.
