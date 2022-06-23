@@ -52,6 +52,7 @@ Sample:
 - [CADL source](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-project/main.cadl)
 - [Java.emitter](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-extension)
 - [ClientModel in yaml](https://github.com/Azure/autorest.java/blob/cadl-integration/client-model.yaml)
+- [Codegen](https://github.com/Azure/autorest.java/blob/cadl-integration/javagen/src/test/java/com/azure/autorest/CadlMain.java#L32-L34)
 - [Java code](https://github.com/Azure/autorest.java/tree/cadl-integration/cadl-sample/src/main/java/petstore)
 
 Design and improvements (brainstorm):
