@@ -34,7 +34,7 @@ Candidates (brainstorm):
 - Compile both to binary, e.g. WebAssembly or GraalVM.
 - Java runs JavaScript engine, e.g. J2V8
 
-## Proof of concept
+## Proof of concept (ClientModel as IPC)
 
 A standard flow without much advanced tech stack would be (which is what Python does),
 
@@ -65,11 +65,28 @@ Design and improvements (brainstorm):
 # Complication of losing CodeModel
 
 The CodeModel from Modeler Four is much easier to analyze and manipulate than what we have now in ClientModel.
+For example, [management-plane](https://github.com/Azure/autorest.java/tree/main/fluentnamer/src/main/java/com/azure/autorest/fluent/transformer) does lots of analysis and modification based on CodeModel.
 
-And ClientModel has more duplication in its data representation. E.g. data about model could be in `IType`, `ClientModel`, and maybe in other classes that have reference to the model.
+On the contrary, ClientModel has more duplication in its data representation. E.g. data about model could be in `IType`, `ClientModel`, and maybe in other classes that have reference to the model.
 
 A few DPG features, like [selectively generate models for operations](https://github.com/Azure/autorest.java/issues/1521), would require analyzing the operation and the models used in its parameter and response, and then the hierarchy/reference of the models.
 We might either put the logic in TypeScript, or make ClientModel easy to analyze.
 
 Alternatively, we can let TypeScript output data similar to CodeModel.
 And later, we can evolve it outside the scope of current CodeModel from Modeler Four.
+
+# Continue to use CodeModel as IPC
+
+Another direction to explore, with standard flow, is to let `Java.emitter` output a simplified version of CodeModel.
+
+One advantage in development is that this almost completely de-couples work on TypeScript and work on Java.
+Work on TS would focus on generating a correct CodeModel from CADL. And work on Java would focus on consuming data from existing swagger for down-stream development, and later switch to CADL when the emitter is completed and tested.
+
+In the long term, a language-agnostic domain specific data format (as the CodeModel and its evolution) helps developer think on what is the essential information we need to pass from CADL to code generator, not what Java code needs.
+For example, when encounter `removedOn` decorator, we might be tempted to jump in and think about method overload or model de-serialization in Java.
+
+An apparent drawback, is that CADL is already language-agnostic, and there is no better representation than CADL itself.
+However, if we need data exchange between Typescript and Java, CodeModel might still be the right compromise on what we are familiar, and what is optimal (as we cannot output CADL itself).
+
+Another drawback is that having another abstraction layer could have some cost on the speed of design and implementation.
+If we need to support a new feature from CADL, we had to think about how we represent it in language-agnostic way, and how to transform it to ClientModel which is best for Java code.
