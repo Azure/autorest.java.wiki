@@ -86,7 +86,7 @@ In the long term, a language-agnostic domain specific data format (as the CodeMo
 For example, when encounter `removedOn` decorator, we might be tempted to jump in and think about method overload or model de-serialization in Java.
 
 An apparent drawback, is that CADL is already language-agnostic, and there is no better representation than CADL itself.
-However, if we need data exchange between Typescript and Java, CodeModel might still be the right compromise on what we are familiar, and what is optimal (as we cannot output CADL itself).
+However, if we need data exchange between Typescript and Java, CodeModel might still be the right compromise on what we are familiar (and known to work), and what is optimal (as we cannot output CADL itself).
 
 Another drawback is that having another abstraction layer could have some cost on the speed of design and implementation.
 If we need to support a new feature from CADL, we had to think about how we represent it in language-agnostic way, and how to transform it to ClientModel which is best for Java code.
