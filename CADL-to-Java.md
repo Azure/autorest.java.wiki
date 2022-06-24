@@ -34,7 +34,7 @@ Candidates (brainstorm):
 - Compile both to binary, e.g. WebAssembly or GraalVM.
 - Java runs JavaScript engine, e.g. J2V8
 
-### Proof of concept
+## Proof of concept
 
 A standard flow without much advanced tech stack would be (which is what Python does),
 
