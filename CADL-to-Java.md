@@ -68,6 +68,7 @@ Current state:
 1. Builder pattern (and immutability of basic ClientModel objects) is a major source of incompatibility with YAML.
 2. Singleton pattern (e.g. single `ClassType.UserDefinedModel` as `IType` for single model) and multiple references (e.g. `ProxyMethod` referenced from `Proxy` and `ClientMethod`) is a major source of incompatibility with JSON, which does not support anchor and reference (see `*ref_` in the [YAML](https://github.com/Azure/autorest.java/blob/cadl-integration/client-model.yaml)).
 3. Duplication (e.g. lots of `ClientMethod` to a single request in operation) is manageable issue.
+4. Some code in Mapper would need to be re-write in TypeScript, or in Java but based on ClientModel.
 
 # Complication of losing CodeModel
 
