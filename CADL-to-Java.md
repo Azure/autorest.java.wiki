@@ -13,6 +13,8 @@ Resources:
 - [DevOps page](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/718/Cadl)
 - [Data-plane in CADL](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-samples/data-plane)
 
+The Data-plane in CADL would be used for validation during development, until we had knowledge of the first real CADL for SDK release.
+
 # Pipeline from CADL to Java code
 
 AutoRest CLI currently does not support the pipeline from CADL to code generator.
