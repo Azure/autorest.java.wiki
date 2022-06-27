@@ -64,6 +64,11 @@ Design and improvements (brainstorm):
 - Should we generate the essential part of the ClientModel, and let code generator to fill the rest. E.g. only include `ProxyMethod` in YAML, get `ClientMethod` generated from it; only include `ServiceClient` in YAML, get `ClientBuilder` generated from it.
 - One difficulty is that the class initialized by snakeyaml is not compatible with existing Builder patten. In PoC the walkaround is many additional [setter methods](https://github.com/Azure/autorest.java/blob/cadl-integration/javagen/src/main/java/com/azure/autorest/model/clientmodel/ClientModel.java#L21-L39).
 
+Current state:
+1. Builder pattern (and immutability of basic ClientModel objects) is a major source of incompatibility with YAML.
+2. Singleton pattern (e.g. single `ClassType.UserDefinedModel` as `IType` for single model) and multiple references (`ProxyMethod` referenced from `Proxy` and `ClientMethod`) is a major source of incompatibility with JSON, which does not support anchor and reference (see [`*ref_` in the [YAML](https://github.com/Azure/autorest.java/blob/cadl-integration/client-model.yaml)).
+3. Duplication (e.g. lots of `ClientMethod` to a single request in operation) is manageable issue.
+
 # Complication of losing CodeModel
 
 The CodeModel from Modeler Four is much easier to analyze and manipulate than what we have now in ClientModel.
@@ -87,7 +92,7 @@ Work on TS would focus on generating a correct CodeModel from CADL. And work on 
 In the long term, a language-agnostic domain specific data format (as the CodeModel and its evolution) helps developer think on what is the essential information we need to pass from CADL to code generator, not what Java code needs.
 For example, when encounter `removedOn` decorator, we might be tempted to jump in and think about method overload or model de-serialization in Java.
 
-An apparent drawback, is that CADL is already language-agnostic, and there is no better representation than CADL itself.
+An apparent drawback is that CADL is already language-agnostic, and there is no better representation than CADL itself.
 However, if we need data exchange between Typescript and Java, CodeModel might still be the right compromise on what we are familiar (and known to work), and what is optimal (as we cannot output CADL itself).
 
 Another drawback is that having another abstraction layer could have some cost on the speed of design and implementation.
