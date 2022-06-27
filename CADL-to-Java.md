@@ -80,9 +80,6 @@ On the contrary, ClientModel has more duplication in its data representation. E.
 A few DPG features, like [selectively generate models for operations](https://github.com/Azure/autorest.java/issues/1521), would require analyzing the operation and the models used in its parameter and response, and then the hierarchy/reference of the models.
 We might either put the logic in TypeScript, or make ClientModel easy to analyze.
 
-Alternatively, we can let TypeScript output data similar to CodeModel.
-And later, we can evolve it outside the scope of current CodeModel from Modeler Four.
-
 # Continue to use CodeModel as IPC
 
 Another direction to explore, with standard flow, is to let `Java.emitter` output a simplified version of CodeModel.
