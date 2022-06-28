@@ -99,7 +99,7 @@ If we need to support a new feature from CADL, we had to think about how we repr
 
 # Make an RPC to CADL compiler
 
-Another thought is to make the Java.emitter a daemon providing RPC for Codegen.
+Another thought is to make the Java.emitter a daemon providing RPC for Codegen. (this one likely not going to fit in the Aug schedule)
 
 When code generator calls `getAllRoutes` (may route to `/localhost/getAllRoutes`), the emitter in TypeScript would in turn call `getAllRoutes` from `@cadl-lang/rest` and reply the response as JSON.
 
