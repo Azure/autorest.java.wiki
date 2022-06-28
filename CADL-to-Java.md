@@ -96,3 +96,16 @@ However, if we need data exchange between Typescript and Java, CodeModel might s
 
 Another drawback is that having another abstraction layer could have some cost on the speed of design and implementation.
 If we need to support a new feature from CADL, we had to think about how we represent it in language-agnostic way, and how to transform it to ClientModel which is best for Java code.
+
+# Make an RPC to CADL compiler
+
+Another thought is to make the Java.emitter a daemon providing RPC for Codegen.
+
+When code generator calls `getAllRoutes`, the emitter in TypeScript would in turn call `getAllRoutes` from `@cadl-lang/rest` and reply the response as JSON.
+
+This way, code generator almost directly works with CADL compiler, and the JSON in the response serves as intermediate data.
+There is no need to have any other language-agnostic domain specific data format.
+
+There is a lot to verify on this approach.
+- Is the response of all CADL API representable in JSON?
+- How does code generator handle the raw JSON? Do we still use a model in Java to de-serialize it? Does it affect the feasibility of evolution if CADL decide to change the response data?
