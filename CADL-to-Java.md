@@ -33,6 +33,7 @@ As CADL compiler is Node.js, and code generator is Java, some kind of IPC is req
 
 Candidates (brainstorm):
 - IPC supported by CADL package
+- A daemon service for IPC (e.g. Codegen calls `getAllRoutes` via REST API, the daemon call same to CADL compiler, then response to Codegen)
 - Compile both to binary, e.g. WebAssembly or GraalVM
 - Java runs JavaScript engine, e.g. J2V8
 
