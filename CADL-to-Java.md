@@ -101,7 +101,7 @@ If we need to support a new feature from CADL, we had to think about how we repr
 
 Another thought is to make the Java.emitter a daemon providing RPC for Codegen.
 
-When code generator calls `getAllRoutes`, the emitter in TypeScript would in turn call `getAllRoutes` from `@cadl-lang/rest` and reply the response as JSON.
+When code generator calls `getAllRoutes` (may route to `/localhost/getAllRoutes`), the emitter in TypeScript would in turn call `getAllRoutes` from `@cadl-lang/rest` and reply the response as JSON.
 
 This way, code generator almost directly works with CADL compiler, and the JSON in the response serves as intermediate data.
 There is no need to have any other language-agnostic domain specific data format.
