@@ -53,7 +53,7 @@ The `Java.emitter` is a TypeScript library that interact with CADL compiler and 
 
 Sample:
 - [CADL source](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-project/main.cadl)
-- [Java.emitter](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-extension), [code](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-extension/src/emitter.ts)
+- [Java.emitter](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-extension) ([src](https://github.com/Azure/autorest.java/blob/cadl-integration/cadl-extension/src/emitter.ts))
 - [ClientModel in yaml](https://github.com/Azure/autorest.java/blob/cadl-integration/client-model.yaml)
 - [Codegen](https://github.com/Azure/autorest.java/blob/cadl-integration/javagen/src/test/java/com/azure/autorest/CadlMain.java#L32-L34)
 - [Java code](https://github.com/Azure/autorest.java/tree/cadl-integration/cadl-sample/src/main/java/petstore)
@@ -109,3 +109,6 @@ There is no need to have any other language-agnostic domain specific data format
 There is a lot to verify on this approach.
 - Is the response of all CADL API representable in JSON?
 - How does code generator handle the raw JSON? Do we still use a model in Java to de-serialize it? Does it affect the feasibility of evolution if CADL decide to change the response data?
+
+Current state:
+- Response of `getAllRoutes` cannot be serialized to JSON, due to circular reference.
