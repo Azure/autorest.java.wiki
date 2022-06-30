@@ -1,4 +1,4 @@
-Generated at 2022-06-29T19:22:42.848686
+Generated at 2022-06-30T19:22:23.995372
 
 ## Success (207)
 <details>
@@ -1187,9 +1187,9 @@ java.lang.IllegalStateException: Model type not found for type String and value 
     }
 }}}}
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:155)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromMethodParameter(ExampleParser.java:568)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromParameter(ExampleParser.java:505)
-	at com.azure.autorest.fluent.mapper.ExampleParser.addMethodParametersToMethodExample(ExampleParser.java:227)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromMethodParameter(ExampleParser.java:569)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromParameter(ExampleParser.java:506)
+	at com.azure.autorest.fluent.mapper.ExampleParser.addMethodParametersToMethodExample(ExampleParser.java:228)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseMethodForExample(ExampleParser.java:206)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseMethod(ExampleParser.java:174)
 	at com.azure.autorest.fluent.mapper.ExampleParser.lambda$parseResourceCollection$2(ExampleParser.java:103)
@@ -1204,8 +1204,8 @@ java.lang.IllegalStateException: Model type not found for type String and value 
 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
 	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
 	at com.azure.autorest.fluent.mapper.FluentMapper.map(FluentMapper.java:66)
-	at com.azure.autorest.fluent.FluentGen.handleFluentLite(FluentGen.java:299)
-	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:115)
+	at com.azure.autorest.fluent.FluentGen.handleFluentLite(FluentGen.java:301)
+	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:116)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:210)
 	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
 	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:141)
@@ -1341,7 +1341,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OuContainer, DomainService, OperationEntity]
+info    | FluentMapper | Add Inner to response types: [OuContainer, OperationEntity, DomainService]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -1373,9 +1373,9 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 	at com.azure.autorest.util.ModelExampleUtil.convertLiteralToClientValue(ModelExampleUtil.java:184)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:163)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:132)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromModelProperty(ExampleParser.java:523)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:427)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:382)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromModelProperty(ExampleParser.java:524)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:428)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:383)
 	at com.azure.autorest.fluent.mapper.ExampleParser.lambda$parseResourceCollection$4(ExampleParser.java:115)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceCollection(ExampleParser.java:114)
@@ -1388,8 +1388,8 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
 	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
 	at com.azure.autorest.fluent.mapper.FluentMapper.map(FluentMapper.java:66)
-	at com.azure.autorest.fluent.FluentGen.handleFluentLite(FluentGen.java:299)
-	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:115)
+	at com.azure.autorest.fluent.FluentGen.handleFluentLite(FluentGen.java:301)
+	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:116)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:210)
 	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
 	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:141)
@@ -1561,7 +1561,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [WipeDeviceOperationResult, Application, OperationResult, IOsmamPolicy, Device, FlaggedUser, FlaggedEnrolledApp, GroupItem, Location, AndroidMamPolicy]
+info    | FluentMapper | Add Inner to response types: [Location, OperationResult, AndroidMamPolicy, WipeDeviceOperationResult, FlaggedUser, IOsmamPolicy, Application, FlaggedEnrolledApp, Device, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:116)
@@ -1570,8 +1570,8 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:44)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:111)
 	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:142)
-	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:184)
-	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:109)
+	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:185)
+	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:110)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:210)
 	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
 	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:141)
@@ -1621,8 +1621,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.978 s
-[INFO] Finished at: 2022-06-29T18:41:48Z
+[INFO] Total time:  1.898 s
+[INFO] Finished at: 2022-06-30T18:40:17Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1827,13 +1827,13 @@ warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
-error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -1858,10 +1858,10 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
