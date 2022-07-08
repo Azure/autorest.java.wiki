@@ -39,6 +39,28 @@ The Java.emitter and the JAR of the code generator is packed into a single NPM p
 2. Java.emitter then executes the JAR, with necessary information.
 3. JAR of the code generator parses the `code-model.yaml` and generates Java code.
 
+AutoRest
+```mermaid
+flowchart LR
+  Swagger-->m4
+  m4-->preprocessor
+  preprocessor-->javagen
+  javagen-->postprocessor
+  postprocessor-->Java.SDK
+  preprocessor-->androidgen
+  androidgen-->Android.SDK
+```
+
+CADL
+```mermaid
+flowchart LR
+  CADL-->Java.emitter-- yaml -->preprocessor
+  subgraph JAR
+  preprocessor-->javagen
+  end
+  javagen-->Java.SDK
+```
+
 Source:
 - [code](https://github.com/Azure/autorest.java/tree/cadl-code-model/cadl-extension/src)
 - [npm package](https://github.com/weidongxu-microsoft/autorest.java/releases/tag/azure-tools-java-client-emitter-0.1.0-dev.1)
