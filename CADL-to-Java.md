@@ -27,7 +27,46 @@ This is likely not an irreversible decision, as we can delegate it to a script t
 
 On the other hand, this could be a candidate for cross-language design.
 
-# IPC between Node.js and Java
+---
+
+# Plan (2022/07/08)
+
+## Pipeline
+
+The Java.emitter and the JAR of the code generator is packed into a single NPM package.
+
+1. Java.emitter first communicates with CADL compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
+2. Java.emitter then executes the JAR, with necessary information.
+3. JAR of the code generator parses the `code-model.yaml` and generate Java code.
+
+Source:
+- [code](https://github.com/Azure/autorest.java/tree/cadl-code-model/cadl-extension/src)
+- [npm package](https://github.com/weidongxu-microsoft/autorest.java/releases/tag/azure-tools-java-client-emitter-0.1.0-dev.1)
+
+## IPC
+
+The `code-model.yaml` is compatible with output of current Modeler Four.
+It will be enhanced from CADL features.
+
+Candidates of enhancement:
+- Summary on each type, operation, property
+- Namespace on type (if different from the global namespace)
+- Versioning information (`addedOn`, `removedOn`, `renamedFrom`, `madeOptional`)
+
+## Code generator
+
+`preprocessor` and `javagen` is packaged together in one JAR to form the code generator.
+`postprocessor` is temporary left out. But it can be included without much effort.
+
+Log is written to `stdout`, and it is connected to Java.emitter.
+
+Files are directly written to file system.
+
+---
+
+# Discussion (2022/06/30)
+
+## IPC between Node.js and Java
 
 As CADL compiler is Node.js, and code generator is Java, some kind of IPC is required.
 
@@ -37,7 +76,7 @@ Candidates (brainstorm):
 - Compile both to binary, e.g. WebAssembly or GraalVM
 - Java runs JavaScript engine, e.g. J2V8
 
-## Proof of concept (ClientModel as IPC)
+### Proof of concept (ClientModel as IPC)
 
 A standard flow without much advanced tech stack would be (which is what Python does),
 
@@ -71,7 +110,7 @@ Current state:
 3. Duplication (e.g. lots of `ClientMethod` to a single request in operation) is manageable issue.
 4. Some code in Mapper would need to be re-write in TypeScript, or in Java but based on ClientModel.
 
-# Complication of losing CodeModel
+## Complication of losing CodeModel
 
 The CodeModel from Modeler Four is much easier to analyze and manipulate than what we have now in ClientModel.
 For example, [management-plane](https://github.com/Azure/autorest.java/tree/main/fluentnamer/src/main/java/com/azure/autorest/fluent/transformer) does lots of analysis and modification based on CodeModel.
@@ -81,7 +120,7 @@ On the contrary, ClientModel has more duplication in its data representation. E.
 A few DPG features, like [selectively generate models for operations](https://github.com/Azure/autorest.java/issues/1521), would require analyzing the operation and the models used in its parameter and response, and then the hierarchy/reference of the models.
 We might either put the logic in TypeScript, or make ClientModel easy to analyze.
 
-# Continue to use CodeModel as IPC
+## Continue to use CodeModel as IPC
 
 Another direction to explore, with standard flow, is to let `Java.emitter` output a simplified version of CodeModel.
 
@@ -97,7 +136,7 @@ However, if we need data exchange between Typescript and Java, CodeModel might s
 Another drawback is that having another abstraction layer could have some cost on the speed of design and implementation.
 If we need to support a new feature from CADL, we had to think about how we represent it in language-agnostic way, and how to transform it to ClientModel which is best for Java code.
 
-# Make an RPC to CADL compiler
+## Make an RPC to CADL compiler
 
 Another thought is to make the Java.emitter a daemon providing RPC for Codegen. (this one likely not going to fit in the Aug schedule)
 
