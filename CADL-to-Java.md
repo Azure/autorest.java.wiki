@@ -37,7 +37,7 @@ The Java.emitter and the JAR of the code generator is packed into a single NPM p
 
 1. Java.emitter first communicates with CADL compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
 2. Java.emitter then executes the JAR, with necessary information.
-3. JAR of the code generator parses the `code-model.yaml` and generate Java code.
+3. JAR of the code generator parses the `code-model.yaml` and generates Java code.
 
 Source:
 - [code](https://github.com/Azure/autorest.java/tree/cadl-code-model/cadl-extension/src)
@@ -46,7 +46,7 @@ Source:
 ## IPC
 
 The `code-model.yaml` is compatible with output of current Modeler Four.
-It will be enhanced from CADL features.
+It will be enhanced for CADL features.
 
 Candidates of enhancement:
 - Summary on each type, operation, property
