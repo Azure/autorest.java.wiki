@@ -116,6 +116,15 @@ Enum maps to `Enum`.
 
 It maps to `ExpandableStringEnum`.
 
+## Nullable
+
+Union of `int64 | null` maps to `Integer`, while Model `int64` maps to `int`.
+
+This only apply to Java primitive data types.
+There is no different to Java object data type, as it is always nullable.
+
+Nullable could be handled differently in Patch model for "application/merge-patch+json".
+
 ---
 
 # Discussion (2022/06/30)
