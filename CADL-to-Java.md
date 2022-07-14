@@ -102,6 +102,20 @@ language:
 
 Code generator will do further processing, like replace `Azure.Core.Operation.Error` with [com.azure.core.models.ResponseError](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/core/azure-core/src/main/java/com/azure/core/models/ResponseError.java).
 
+## Literal Type
+
+Literal type maps to Constant.
+
+Union of literal type maps to `Enum`.
+
+## Enum
+
+Enum maps to `Enum`.
+
+## string with `@knownValues`
+
+It maps to `ExpandableStringEnum`.
+
 ---
 
 # Discussion (2022/06/30)
