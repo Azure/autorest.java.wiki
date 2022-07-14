@@ -86,6 +86,24 @@ Files are directly written to file system.
 
 ---
 
+# Detail
+
+## Namespace
+
+```yaml
+language:
+  default:
+    name: Confidential Ledger Service
+    description: ''
+    namespace: Azure.Security.ConfidentialLedger
+  java:
+    namespace: com.azure.security.confidentialledger
+```
+
+Code generator will do further processing, like replace `Azure.Core.Operation.Error` with [com.azure.core.models.ResponseError](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/core/azure-core/src/main/java/com/azure/core/models/ResponseError.java).
+
+---
+
 # Discussion (2022/06/30)
 
 ## IPC between Node.js and Java
