@@ -125,6 +125,23 @@ There is no difference to Java object data type, as it is always nullable.
 
 Nullable could be handled differently in Patch model for "application/merge-patch+json".
 
+## `@pagedResult`
+
+```typescript
+@pagedResult
+@friendlyName("Paged{name}", TResource)
+@doc("Paged collection of {name} items", TResource)
+model Page<TResource> {
+  @doc("The {name} items on this page", TResource)
+  @items
+  value: TResource[];
+
+  @doc("The link to the next page of items")
+  @nextLink
+  nextLink?: string;
+}
+```
+
 ---
 
 # Discussion (2022/06/30)
