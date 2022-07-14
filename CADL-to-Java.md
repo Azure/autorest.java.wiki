@@ -118,10 +118,10 @@ It maps to `ExpandableStringEnum`.
 
 ## Nullable
 
-Union of `int64 | null` maps to `Integer`, while Model `int64` maps to `int`.
+Union of `int64 | null` maps to `Long` (object), while Model `int64` maps to `long` (primitive).
 
-This only apply to Java primitive data types.
-There is no different to Java object data type, as it is always nullable.
+This difference only apply to Java primitive data types.
+There is no difference to Java object data type, as it is always nullable.
 
 Nullable could be handled differently in Patch model for "application/merge-patch+json".
 
