@@ -127,6 +127,8 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 ## `@pagedResult`
 
+Decorator `@pagedResult`, `@items`, `@nextLink` is from `@azure-tools/cadl-azure-core`.
+
 ```typescript
 @pagedResult
 @friendlyName("Paged{name}", TResource)
