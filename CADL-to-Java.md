@@ -104,13 +104,13 @@ Code generator will do further processing, like replace `Azure.Core.Operation.Er
 
 ## Literal Type
 
-Literal type maps to Constant.
+Literal type (`StringLiteralType`, `NumericLiteralType`, `BooleanLiteralType`) maps to Constant.
 
-Union of literal type maps to `Enum`.
+Union (`UnionType`) of literal type maps to `Enum`.
 
 ## Enum
 
-Enum maps to `Enum`.
+Enum (`EnumType`) maps to `Enum`.
 
 ## string with `@knownValues`
 
@@ -120,7 +120,7 @@ It maps to `ExpandableStringEnum`.
 
 Union of `int64 | null` maps to `Long` (object), while Model `int64` maps to `long` (primitive).
 
-This difference only apply to Java primitive data types.
+This difference only applies to Java primitive data types.
 There is no difference to Java object data type, as it is always nullable.
 
 Nullable could be handled differently in Patch model for "application/merge-patch+json".
