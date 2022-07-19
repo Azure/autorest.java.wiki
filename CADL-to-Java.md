@@ -127,7 +127,7 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 ## `@server`
 
-If there is no parameter, SDK takes a single `{endpoint}` parameter, while ignoring the host specified in `@server`.
+If there is no parameter, SDK takes a single `{endpoint}` parameter, while the host specified in `@server` serves as default.
 
 If there are parameters, SDK takes the parameters to populate the host as template, similar as for [`x-ms-parameterized-host`](https://github.com/Azure/autorest/blob/main/docs/extensions/readme.md#x-ms-parameterized-host).
 
