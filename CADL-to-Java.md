@@ -125,6 +125,14 @@ There is no difference to Java object data type, as it is always nullable.
 
 Nullable could be handled differently in Patch model for "application/merge-patch+json".
 
+## `@server`
+
+If there is no parameter, SDK takes a single `{endpoint}` parameter, while ignoring the host specified in `@server`.
+
+If there are parameters, SDK takes the parameters to populate the host as template, similar as for [`x-ms-parameterized-host`](https://github.com/Azure/autorest/blob/main/docs/extensions/readme.md#x-ms-parameterized-host).
+
+All these parameters are treated as client parameters.
+
 ## `@pagedResult`
 
 Decorator `@pagedResult`, `@items`, `@nextLink` is from `@azure-tools/cadl-azure-core`.
