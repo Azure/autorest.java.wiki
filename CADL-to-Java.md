@@ -125,6 +125,10 @@ There is no difference to Java object data type, as it is always nullable.
 
 Nullable could be handled differently in Patch model for "application/merge-patch+json".
 
+## Optional and default
+
+`foo?: string = "bar"` maps to optional parameter in API or optional property in model, with default value in SDK.
+
 ## `@server`
 
 If there is no parameter, SDK uses the `url` of the `@server` as host, similar to `host` in OpenAPI.
