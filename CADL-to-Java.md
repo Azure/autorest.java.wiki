@@ -129,7 +129,7 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 If there is no parameter, SDK uses the `url` of the `@server` as host, similar to `host` in OpenAPI.
 
-If there are parameters, SDK takes the parameters to populate the host (`url` would contains e.g. `https://{region}.foo.com` as template), similar to [`x-ms-parameterized-host`](https://github.com/Azure/autorest/blob/main/docs/extensions/readme.md#x-ms-parameterized-host).
+If there are parameters, SDK takes the parameters to populate the host (`url` would then be e.g. `https://{region}.foo.com` as template), similar to [`x-ms-parameterized-host`](https://github.com/Azure/autorest/blob/main/docs/extensions/readme.md#x-ms-parameterized-host).
 
 If there is no `@server`, SDK fallback to takes a single `{endpoint}` parameter as host.
 
