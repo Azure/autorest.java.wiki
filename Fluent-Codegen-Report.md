@@ -1,4 +1,4 @@
-Generated at 2022-07-23T19:32:05.341325
+Generated at 2022-07-24T19:25:47.801028
 
 ## Success (209)
 <details>
@@ -919,10 +919,10 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Variable, SoftwareUpdateConfigurationMachineRun, TestJob, JobStream, AgentRegistration, Webhook, Statistics, Usage, SoftwareUpdateConfigurationMachineRunListResult, DscNodeConfiguration, Watcher, PrivateEndpointConnection, RunbookDraftUndoEditResult, AutomationAccount, SoftwareUpdateConfigurationRun, SourceControlSyncJobStreamById, GraphicalRunbookContent, LinkedWorkspace, JobStreamListResult, TypeField, SourceControl, Connection, KeyListResult, JobCollectionItem, HybridRunbookWorker, NodeCounts, HybridRunbookWorkerGroup, Operation, DscCompilationJob, Job, ConnectionType, Module, JobSchedule, SoftwareUpdateConfiguration, RunbookDraft, DscNode, SourceControlSyncJob, SourceControlSyncJobById, Runbook, SoftwareUpdateConfigurationListResult, Activity, DeletedAutomationAccountListResult, SourceControlSyncJobStream, SoftwareUpdateConfigurationRunListResult, Schedule, DscNodeReport, Certificate, Credential, PrivateLinkResource, DscConfiguration]
-info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
-info    | FluentMapper | Add Inner for type 'RunbookProperties': []
+info    | FluentMapper | Add Inner to response types: [PrivateLinkResource, DscNodeReport, ConnectionType, SourceControl, KeyListResult, SoftwareUpdateConfigurationRunListResult, Credential, Activity, Webhook, Runbook, RunbookDraft, HybridRunbookWorker, Watcher, PrivateEndpointConnection, JobSchedule, HybridRunbookWorkerGroup, LinkedWorkspace, DscNodeConfiguration, JobStream, JobStreamListResult, Job, Statistics, SoftwareUpdateConfigurationMachineRun, Operation, DscNode, Module, SoftwareUpdateConfiguration, DeletedAutomationAccountListResult, AutomationAccount, DscCompilationJob, SourceControlSyncJob, SourceControlSyncJobStream, DscConfiguration, Connection, Variable, SoftwareUpdateConfigurationMachineRunListResult, TestJob, Certificate, Usage, SoftwareUpdateConfigurationListResult, SoftwareUpdateConfigurationRun, TypeField, NodeCounts, AgentRegistration, Schedule, RunbookDraftUndoEditResult, SourceControlSyncJobById, GraphicalRunbookContent, SourceControlSyncJobStreamById, JobCollectionItem]
+info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+info    | FluentMapper | Add Inner for type 'RunbookProperties': []
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1336,7 +1336,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OuContainer, OperationEntity, DomainService]
+info    | FluentMapper | Add Inner to response types: [OperationEntity, DomainService, OuContainer]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -1556,7 +1556,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Location, AndroidMamPolicy, FlaggedUser, WipeDeviceOperationResult, GroupItem, IOsmamPolicy, Application, OperationResult, FlaggedEnrolledApp, Device]
+info    | FluentMapper | Add Inner to response types: [WipeDeviceOperationResult, AndroidMamPolicy, FlaggedEnrolledApp, Application, IOsmamPolicy, Device, OperationResult, Location, FlaggedUser, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:124)
@@ -1616,8 +1616,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.004 s
-[INFO] Finished at: 2022-07-23T18:44:33Z
+[INFO] Total time:  1.945 s
+[INFO] Finished at: 2022-07-24T18:41:42Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1840,11 +1840,11 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
@@ -1889,7 +1889,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ClientGroup, MachinesSummary, MachineGroup, ClientGroupMembersCount, ClientGroupMember, Process, Port, MapResponse, Machine, Connection, Liveness]
+info    | FluentMapper | Add Inner to response types: [MachinesSummary, Machine, Port, Liveness, ClientGroup, Process, ClientGroupMembersCount, MapResponse, MachineGroup, ClientGroupMember, Connection]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
