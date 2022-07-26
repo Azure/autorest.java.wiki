@@ -131,6 +131,10 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 The default value is for service (when the parameter or property is not provided, service takes that value), SDK does not use it.
 
+## `@visibility`
+
+If a property has `@visibility` decorator but without `write` in it, it is read-only.
+
 ## `@server`
 
 If there is no parameter, SDK uses the `url` of the `@server` as host, similar to `host` in OpenAPI.
