@@ -129,7 +129,7 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 `foo?: string = "bar"` maps to optional parameter in API or optional property in model.
 
-The default value is for service (when the parameter or property is not provided, service takes that value), SDK will not use it.
+The default value is for service (when the parameter or property is not provided, service takes that value), SDK does not use it.
 
 ## `@server`
 
