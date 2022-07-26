@@ -166,6 +166,13 @@ model Page<TResource> {
 }
 ```
 
+## Exception (design changes expected)
+
+SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
+
+CADL does not yet able to specify that a particular status code as expected or not.
+Therefore, at present, any status code same or larger and 400 is treated as unexpected.
+
 ## Models for convenience method (design changes expected)
 
 CADL will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
