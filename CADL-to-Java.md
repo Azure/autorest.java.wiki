@@ -160,6 +160,24 @@ model Page<TResource> {
 }
 ```
 
+## Models for convenience method (design changes expected)
+
+CADL will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
+
+At present, we use `@convenienceMethod` to unblock development.
+
+The operation would be annotated with extension.
+```yaml
+extensions:
+  convenienceMethod: true
+```
+
+And all related models (object and enum) would be annotated with usage.
+```
+usage:
+  - convenience-method
+```
+
 ---
 
 # Discussion (2022/06/30)
