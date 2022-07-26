@@ -173,10 +173,12 @@ extensions:
 ```
 
 And all related models (object and enum) would be annotated with usage.
-```
+```yaml
 usage:
   - convenience-method
 ```
+
+And only those models having `convenience-method` in `usage` would be generated as Java file.
 
 ---
 
