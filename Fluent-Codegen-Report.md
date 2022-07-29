@@ -1,8 +1,8 @@
-Generated at 2022-07-28T19:19:53.112344
+Generated at 2022-07-29T05:09:47.922021
 
-## Success (204)
+## Success (209)
 <details>
-<summary>RP count: 204</summary>
+<summary>RP count: 209</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -10,6 +10,7 @@ Generated at 2022-07-28T19:19:53.112344
 - advisor
 - agrifood
 - alertsmanagement
+- analysisservices
 - apimanagement
 - app
 - appconfiguration
@@ -126,15 +127,18 @@ Generated at 2022-07-28T19:19:53.112344
 - marketplaceordering
 - mediaservices
 - migrate
+- mixedreality
 - mobilenetwork
 - monitor
 - msi
 - mysql
 - netapp
+- network
 - networkfunction
 - nginx
 - notificationhubs
 - oep
+- operationalinsights
 - operationsmanagement
 - orbital
 - peering
@@ -171,6 +175,7 @@ Generated at 2022-07-28T19:19:53.112344
 - search
 - security
 - securityandcompliance
+- securityinsights
 - serialconsole
 - servicebus
 - servicefabric
@@ -212,13 +217,8 @@ Generated at 2022-07-28T19:19:53.112344
 
 ## Failure at Codegen (0)
 
-## Failure at Build (6)
-- analysisservices
+## Failure at Build (1)
 - iotspaces
-- mixedreality
-- network
-- operationalinsights
-- securityinsights
 
 ## Logs
 <details>
@@ -256,69 +256,6 @@ fatal   | Error: Enum 'nextPartitionKey' cannot have a value ' ' that result in 
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin pre-namer reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>analysisservices</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-analysisservices >--
-[INFO] Building Microsoft Azure SDK for analysisservices Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-analysisservices ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-analysisservices ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 69 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/Status.java:[30,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/ManagedMode.java:[33,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/ServerMonitorMode.java:[33,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[INFO] 3 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.616 s
-[INFO] Finished at: 2022-07-28T18:06:29Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-analysisservices: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/Status.java:[30,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/ManagedMode.java:[33,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-analysisservices/src/main/java/com/azure/resourcemanager/analysisservices/models/ServerMonitorMode.java:[33,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -982,10 +919,10 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [PrivateLinkResource, DscNodeReport, ConnectionType, SourceControl, KeyListResult, SoftwareUpdateConfigurationRunListResult, Credential, Activity, Webhook, Runbook, RunbookDraft, HybridRunbookWorker, Watcher, PrivateEndpointConnection, JobSchedule, HybridRunbookWorkerGroup, LinkedWorkspace, DscNodeConfiguration, JobStream, JobStreamListResult, Job, Statistics, SoftwareUpdateConfigurationMachineRun, Operation, DscNode, Module, SoftwareUpdateConfiguration, DeletedAutomationAccountListResult, AutomationAccount, DscCompilationJob, SourceControlSyncJob, SourceControlSyncJobStream, DscConfiguration, Connection, Variable, SoftwareUpdateConfigurationMachineRunListResult, TestJob, Certificate, Usage, SoftwareUpdateConfigurationListResult, SoftwareUpdateConfigurationRun, TypeField, NodeCounts, AgentRegistration, Schedule, RunbookDraftUndoEditResult, SourceControlSyncJobById, GraphicalRunbookContent, SourceControlSyncJobStreamById, JobCollectionItem]
-info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
-info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+info    | FluentMapper | Add Inner to response types: [Certificate, Operation, PrivateLinkResource, SoftwareUpdateConfigurationMachineRun, Credential, TypeField, SoftwareUpdateConfigurationRunListResult, GraphicalRunbookContent, KeyListResult, JobCollectionItem, Activity, SoftwareUpdateConfiguration, SoftwareUpdateConfigurationRun, DscNode, Runbook, Variable, JobStream, DscConfiguration, RunbookDraft, ConnectionType, LinkedWorkspace, PrivateEndpointConnection, DscCompilationJob, SourceControl, JobSchedule, SoftwareUpdateConfigurationListResult, HybridRunbookWorkerGroup, Webhook, Watcher, DeletedAutomationAccountListResult, Job, NodeCounts, SourceControlSyncJob, Schedule, SourceControlSyncJobStreamById, HybridRunbookWorker, DscNodeReport, JobStreamListResult, Connection, SourceControlSyncJobById, SourceControlSyncJobStream, AutomationAccount, Module, AgentRegistration, SoftwareUpdateConfigurationMachineRunListResult, Usage, Statistics, DscNodeConfiguration, TestJob, RunbookDraftUndoEditResult]
+info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
 info    | FluentMapper | Add Inner for type 'RunbookProperties': []
+info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1619,7 +1556,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [FlaggedUser, Device, OperationResult, GroupItem, Location, AndroidMamPolicy, IOsmamPolicy, Application, WipeDeviceOperationResult, FlaggedEnrolledApp]
+info    | FluentMapper | Add Inner to response types: [Device, GroupItem, OperationResult, Application, FlaggedEnrolledApp, WipeDeviceOperationResult, FlaggedUser, AndroidMamPolicy, IOsmamPolicy, Location]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:124)
@@ -1679,8 +1616,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.050 s
-[INFO] Finished at: 2022-07-28T18:38:50Z
+[INFO] Total time:  1.737 s
+[INFO] Finished at: 2022-07-29T04:28:19Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1765,230 +1702,6 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
-<summary>mixedreality</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ----< com.azure.resourcemanager:azure-resourcemanager-mixedreality >----
-[INFO] Building Microsoft Azure SDK for MixedReality Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-mixedreality ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mixedreality/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-mixedreality ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 69 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mixedreality/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mixedreality/src/main/java/com/azure/resourcemanager/mixedreality/models/Serial.java:[33,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[INFO] 1 error
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.729 s
-[INFO] Finished at: 2022-07-28T18:46:25Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-mixedreality: Compilation failure
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mixedreality/src/main/java/com/azure/resourcemanager/mixedreality/models/Serial.java:[33,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] 
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>network</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-network >-------
-[INFO] Building Microsoft Azure SDK for Network Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-network ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-network ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1904 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureMode.java:[36,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureSeverity.java:[36,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureDirection.java:[36,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[INFO] 3 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.169 s
-[INFO] Finished at: 2022-07-28T18:50:17Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureMode.java:[36,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureSeverity.java:[36,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatureDirection.java:[36,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>operationalinsights</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-operationalinsights >--
-[INFO] Building Microsoft Azure SDK for LogAnalytics Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-operationalinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-operationalinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 257 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/src/main/java/com/azure/resourcemanager/operationalinsights/models/CapacityReservationLevel.java:[51,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/src/main/java/com/azure/resourcemanager/operationalinsights/models/Capacity.java:[39,19] bad operand types for binary operator '=='
-  first type:  long
-  second type: <nulltype>
-[INFO] 2 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.816 s
-[INFO] Finished at: 2022-07-28T18:51:41Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-operationalinsights: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/src/main/java/com/azure/resourcemanager/operationalinsights/models/CapacityReservationLevel.java:[51,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-operationalinsights/src/main/java/com/azure/resourcemanager/operationalinsights/models/Capacity.java:[39,19] bad operand types for binary operator '=='
-[ERROR]   first type:  long
-[ERROR]   second type: <nulltype>
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>securityinsights</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-securityinsights >--
-[INFO] Building Microsoft Azure SDK for SecurityInsights Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-securityinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ azure-resourcemanager-securityinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 714 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AvailabilityStatus.java:[30,19] bad operand types for binary operator '=='
-  first type:  int
-  second type: <nulltype>
-[INFO] 1 error
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.432 s
-[INFO] Finished at: 2022-07-28T19:03:34Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-securityinsights: Compilation failure
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AvailabilityStatus.java:[30,19] bad operand types for binary operator '=='
-[ERROR]   first type:  int
-[ERROR]   second type: <nulltype>
-[ERROR] 
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
 <summary>service-map</summary>
 
 **stdout**
@@ -2011,6 +1724,10 @@ info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/hom
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.23.7->4.23.7)
 fatal   | [object Object]
 fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -2105,10 +1822,6 @@ warning | PreCheck/SchemaMissingType | The schema 'MachineGroupMapRequest' with 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3233:5
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | PreCheck/PropertyRedeclarationWarning | Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
@@ -2176,7 +1889,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Liveness, Connection, Process, Port, MachinesSummary, ClientGroupMembersCount, ClientGroupMember, MapResponse, Machine, ClientGroup, MachineGroup]
+info    | FluentMapper | Add Inner to response types: [MachinesSummary, Machine, Port, Liveness, ClientGroup, Process, ClientGroupMembersCount, MapResponse, MachineGroup, ClientGroupMember, Connection]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
