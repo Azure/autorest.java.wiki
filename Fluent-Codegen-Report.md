@@ -1,4 +1,4 @@
-Generated at 2022-08-08T19:22:22.166776
+Generated at 2022-08-09T19:23:46.082020
 
 ## Success (209)
 <details>
@@ -919,10 +919,10 @@ info    | SchemaCleanup | Remove unused object schema 'RunbookCreateOrUpdateDraf
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ConnectionType, Module, HybridRunbookWorkerGroup, PrivateEndpointConnection, LinkedWorkspace, SourceControl, SoftwareUpdateConfigurationListResult, Runbook, Connection, GraphicalRunbookContent, SoftwareUpdateConfigurationRunListResult, HybridRunbookWorker, SoftwareUpdateConfigurationRun, DeletedAutomationAccountListResult, JobSchedule, KeyListResult, Operation, Certificate, Webhook, SourceControlSyncJob, Statistics, DscConfiguration, Watcher, RunbookDraft, AgentRegistration, DscNodeReport, SoftwareUpdateConfigurationMachineRunListResult, TypeField, NodeCounts, SourceControlSyncJobById, DscNodeConfiguration, Job, JobStreamListResult, TestJob, Schedule, PrivateLinkResource, DscCompilationJob, SourceControlSyncJobStream, JobStream, Activity, AutomationAccount, SourceControlSyncJobStreamById, Usage, Variable, RunbookDraftUndoEditResult, JobCollectionItem, Credential, DscNode, SoftwareUpdateConfigurationMachineRun, SoftwareUpdateConfiguration]
-info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookProperties, RunbookCreateOrUpdateProperties]
-info    | FluentMapper | Add Inner for type 'RunbookProperties': []
+info    | FluentMapper | Add Inner to response types: [DscNodeConfiguration, AgentRegistration, RunbookDraftUndoEditResult, SourceControlSyncJobById, SourceControlSyncJob, SourceControlSyncJobStream, AutomationAccount, DscNode, Job, Statistics, Schedule, SoftwareUpdateConfigurationRunListResult, SoftwareUpdateConfigurationMachineRun, PrivateLinkResource, Connection, Usage, DscNodeReport, HybridRunbookWorkerGroup, Certificate, Runbook, RunbookDraft, HybridRunbookWorker, Module, KeyListResult, SoftwareUpdateConfigurationMachineRunListResult, DscConfiguration, ConnectionType, SoftwareUpdateConfigurationListResult, DscCompilationJob, NodeCounts, Variable, Activity, JobSchedule, DeletedAutomationAccountListResult, Webhook, SourceControl, TypeField, Operation, SoftwareUpdateConfigurationRun, GraphicalRunbookContent, JobStream, Credential, LinkedWorkspace, Watcher, SoftwareUpdateConfiguration, SourceControlSyncJobStreamById, JobStreamListResult, JobCollectionItem, TestJob, PrivateEndpointConnection]
+info    | FluentMapper | Add Inner for type 'RunbookDraft': [RunbookCreateOrUpdateProperties, RunbookProperties]
 info    | FluentMapper | Add Inner for type 'RunbookCreateOrUpdateProperties': [RunbookCreateOrUpdateParameters]
+info    | FluentMapper | Add Inner for type 'RunbookProperties': []
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'PrivateEndpointConnection', method reference 'createOrUpdate', body parameter 'PrivateEndpointConnectionInner'
@@ -1336,7 +1336,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OuContainer, DomainService, OperationEntity]
+info    | FluentMapper | Add Inner to response types: [DomainService, OperationEntity, OuContainer]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -1556,7 +1556,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Application, IOsmamPolicy, FlaggedUser, Location, Device, WipeDeviceOperationResult, AndroidMamPolicy, GroupItem, FlaggedEnrolledApp, OperationResult]
+info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, Application, IOsmamPolicy, GroupItem, FlaggedUser, Location, Device, FlaggedEnrolledApp, WipeDeviceOperationResult, OperationResult]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:136)
@@ -1616,8 +1616,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.849 s
-[INFO] Finished at: 2022-08-08T18:39:47Z
+[INFO] Total time:  1.980 s
+[INFO] Finished at: 2022-08-09T18:40:36Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -1849,12 +1849,12 @@ error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must b
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -1889,7 +1889,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Port, Connection, MachineGroup, Machine, Liveness, ClientGroupMembersCount, ClientGroup, Process, MachinesSummary, ClientGroupMember, MapResponse]
+info    | FluentMapper | Add Inner to response types: [Port, ClientGroup, ClientGroupMembersCount, Process, MachineGroup, MachinesSummary, Machine, ClientGroupMember, Liveness, Connection, MapResponse]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
