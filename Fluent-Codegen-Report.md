@@ -1,4 +1,4 @@
-Generated at 2022-08-14T19:47:33.359825
+Generated at 2022-08-15T19:25:05.525440
 
 ## Success (210)
 <details>
@@ -660,8 +660,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.705 s
-[INFO] Finished at: 2022-08-14T18:52:16Z
+[INFO] Total time:  2.151 s
+[INFO] Finished at: 2022-08-15T18:41:33Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -933,7 +933,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [MapResponse, Process, ClientGroup, MachinesSummary, Machine, ClientGroupMembersCount, MachineGroup, Connection, Liveness, ClientGroupMember, Port]
+info    | FluentMapper | Add Inner to response types: [Port, Connection, Liveness, MachineGroup, ClientGroupMember, Process, ClientGroupMembersCount, MachinesSummary, Machine, MapResponse, ClientGroup]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
