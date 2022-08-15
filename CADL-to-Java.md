@@ -169,10 +169,8 @@ model Page<TResource> {
 ## Authentication
 
 ```typescript
-@serviceTitle("Auth")
-@serviceVersion("1.0.0")
 @useAuth(OAuth2Auth<[AuthFlow]> | ApiKeyAuth<ApiKeyLocation.header, "x-ms-api-key">)
-namespace Cadl.Auth;
+namespace ...;
 
 model AuthFlow {
     type: OAuth2FlowType.clientCredentials;
