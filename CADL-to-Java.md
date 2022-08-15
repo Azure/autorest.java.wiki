@@ -185,6 +185,7 @@ model AuthFlow {
 ```
 
 Only OAuth2 (with scopes) and ApiKey (with header) is supported.
+They produce trait `TokenCredentialTrait` and `AzureKeyCredentialTrait` in builder, respectively.
 
 ## Exception (design changes expected)
 
