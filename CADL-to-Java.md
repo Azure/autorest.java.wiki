@@ -166,6 +166,26 @@ model Page<TResource> {
 }
 ```
 
+## Authentication
+
+```typescript
+@serviceTitle("Auth")
+@serviceVersion("1.0.0")
+@useAuth(OAuth2Auth<[AuthFlow]> | ApiKeyAuth<ApiKeyLocation.header, "x-ms-api-key">)
+namespace Cadl.Auth;
+
+model AuthFlow {
+    type: OAuth2FlowType.clientCredentials;
+    tokenUrl: "https://api.example.com/oauth2/token";
+    refreshUrl: "https://api.example.com/oauth2/refresh";
+    scopes: [
+        "https://api.example.com/.default"
+    ]
+}
+```
+
+Only OAuth2 (with scopes) and ApiKey (with header) is supported.
+
 ## Exception (design changes expected)
 
 SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
