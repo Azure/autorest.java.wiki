@@ -1,0 +1,39 @@
+# Prerequisite
+
+Install [Node.js](https://nodejs.org/en/download/) 16 or above.
+
+Install [Java](https://docs.microsoft.com/en-us/java/openjdk/download) 11 or above.
+
+Install [Cadl](https://github.com/microsoft/cadl/).
+
+# Initialize Cadl Project
+
+Follow [Cadl Getting Started](https://github.com/microsoft/cadl/#using-node--npm).
+
+Make sure `cadl compile .` runs correctly.
+
+# Add Cadl-Java
+
+Modify `package.json`, add one line under `dependencies`:
+```diff
+    "dependencies": {
+      "@cadl-lang/compiler": "^0.34.0",
+      "@cadl-lang/rest": "^0.16.0",
+      "@azure-tools/cadl-azure-core": "^0.6.0",
++      "@azure-tools/cadl-java": "https://github.com/Azure/autorest.java/releases/download/%40azure-tools%2Fcadl-java_0.1.0-dev.3/cadl-extension.azure-tools-cadl-java-0.1.0-dev.3.tgz"
+    },
+```
+
+Run `npm install` again to install `@azure-tools/cadl-java`.
+
+Modify (or create) `cadl-project.yaml`, add one line under `emitters`:
+```diff
+emitters:
++  '@azure-tools/cadl-java': true
+```
+
+# Generate Java
+
+Same `cadl compile .` or `cadl compile . --outputPath=<target-folder>`.
+
+If `outputPath` option is not provided, generated Java code will be under `cadl-output` folder.
