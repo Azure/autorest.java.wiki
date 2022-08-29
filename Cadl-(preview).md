@@ -8,7 +8,7 @@ Install [Cadl](https://github.com/microsoft/cadl/).
 
 # Initialize Cadl Project
 
-Follow [Cadl Getting Started](https://github.com/microsoft/cadl/#using-node--npm).
+Follow [Cadl Getting Started](https://github.com/microsoft/cadl/#using-node--npm) to initialize your Cadl project.
 
 Make sure `cadl compile .` runs correctly.
 
