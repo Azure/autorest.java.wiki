@@ -6,7 +6,7 @@ Install [Java](https://docs.microsoft.com/en-us/java/openjdk/download) 11 or abo
 
 Install [Cadl](https://github.com/microsoft/cadl/).
 
-**Currently this guide only works for `@cadl-lang/compiler` 0.34.0**
+**Currently, the Cadl-Java in this guide requires `@cadl-lang/compiler` 0.34.0**
 
 # Initialize Cadl Project
 
