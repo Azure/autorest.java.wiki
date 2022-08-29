@@ -1,8 +1,8 @@
 # Prerequisite
 
-Install [Node.js](https://nodejs.org/en/download/) 16 or above.
+Install [Node.js](https://nodejs.org/en/download/) 16 or above. (Verify by `node --version`)
 
-Install [Java](https://docs.microsoft.com/en-us/java/openjdk/download) 11 or above.
+Install [Java](https://docs.microsoft.com/en-us/java/openjdk/download) 11 or above. (Verify by `java --version`)
 
 Install [Cadl](https://github.com/microsoft/cadl/).
 
