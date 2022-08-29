@@ -1,3 +1,5 @@
+**Currently this guide only works for `@cadl-lang/compiler` 0.34.0**
+
 # Prerequisite
 
 Install [Node.js](https://nodejs.org/en/download/) 16 or above.
