@@ -31,7 +31,7 @@ On the other hand, this could be a candidate for cross-language design.
 
 # Plan (2022/07/08)
 
-## Pipeline
+## Pipeline for Cadl-Java
 
 The Java.emitter and the JAR of the code generator is packed into a single NPM package.
 
@@ -147,9 +147,11 @@ All these parameters are treated as client parameters.
 
 Multiple `@server` is not supported.
 
-## `@pagedResult`
+## Pageable Operation
 
 Decorator `@pagedResult`, `@items`, `@nextLink` is from `@azure-tools/cadl-azure-core`.
+
+Service is recommended to use `op ResourceList<>` from `@azure-tools/cadl-azure-core`.
 
 ```typescript
 @pagedResult
@@ -164,6 +166,13 @@ model Page<TResource> {
   @nextLink
   nextLink?: string;
 }
+```
+
+Method signature:
+```java
+PagedFlux<BinaryData, BinaryData> list(...)
+
+PagedIterable<BinaryData, BinaryData> list(...)
 ```
 
 ## Authentication
@@ -185,6 +194,19 @@ model AuthFlow {
 Only OAuth2 (with scopes) and ApiKey (with header) is supported.
 They produce trait `TokenCredentialTrait` and `AzureKeyCredentialTrait` in builder, respectively.
 
+## Long-running Operation (design changes expected)
+
+Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
+
+At present, emitter targets `@pollingLocation` decorator.
+
+Method signature:
+```java
+PollerFlux<BinaryData, BinaryData> beginCreateOrUpdate(...)
+
+SyncPoller<BinaryData, BinaryData> beginCreateOrUpdate(...)
+```
+
 ## Exception (design changes expected)
 
 SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
@@ -197,6 +219,7 @@ Therefore, at present, any status code same or larger and 400 is treated as unex
 CADL will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
 
 At present, we use `@convenienceMethod` to unblock development.
+Alternatively, one can use `@extension("x-ms-convenient-api", true)` from `@cadl-lang/openapi` package.
 
 The operation would be annotated with extension.
 ```yaml
