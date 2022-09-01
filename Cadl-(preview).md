@@ -39,3 +39,9 @@ emitters:
 Same `cadl compile .` or `cadl compile . --outputPath=<target-folder>`.
 
 If `outputPath` option is not provided, generated Java code will be under `cadl-output` folder.
+
+# Optional Configuration (temporary solution)
+
+[Side-car](https://github.com/Azure/autorest.java/wiki/Cadl-to-Java#side-car-design-changes-expected) for override namespace or service name.
+
+[Convenience method](https://github.com/Azure/autorest.java/wiki/Cadl-to-Java#models-for-convenience-method-design-changes-expected) for generating models and methods for selected operations.
