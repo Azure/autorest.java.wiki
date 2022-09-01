@@ -22,7 +22,7 @@ Modify `package.json`, add one line under `dependencies`:
       "@cadl-lang/compiler": "^0.34.0",
       "@cadl-lang/rest": "^0.16.0",
       "@azure-tools/cadl-azure-core": "^0.6.0",
-+      "@azure-tools/cadl-java": "https://github.com/Azure/autorest.java/releases/download/%40azure-tools%2Fcadl-java_0.1.0-dev.3/cadl-extension.azure-tools-cadl-java-0.1.0-dev.3.tgz"
++      "@azure-tools/cadl-java": "https://github.com/Azure/autorest.java/releases/download/%40azure-tools%2Fcadl-java_0.1.0-dev.4/cadl-extension.azure-tools-cadl-java-0.1.0-dev.4.tgz"
     },
 ```
 
