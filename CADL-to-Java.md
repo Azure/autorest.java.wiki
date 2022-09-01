@@ -170,9 +170,9 @@ model Page<TResource> {
 
 Method signature:
 ```java
-PagedFlux<BinaryData, BinaryData> list(...)
+PagedFlux<BinaryData> list(...)
 
-PagedIterable<BinaryData, BinaryData> list(...)
+PagedIterable<BinaryData> list(...)
 ```
 
 ## Authentication
@@ -198,7 +198,7 @@ They produce trait `TokenCredentialTrait` and `AzureKeyCredentialTrait` in build
 
 Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
 
-At present, emitter targets `@pollingLocation` decorator.
+At present, emitter recognizes `@pollingLocation` decorator.
 
 Method signature:
 ```java
