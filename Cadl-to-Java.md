@@ -1,11 +1,11 @@
 # Requirement
 
-DPG 1.1 requires CADL as input, if service would like to generate models.
+DPG 1.1 requires Cadl as input, if service would like to generate models.
 
-Part of the reason is that CADL supports [versioning](https://github.com/microsoft/cadl/blob/main/packages/versioning/src/versioning.ts).
+Part of the reason is that Cadl supports [versioning](https://github.com/microsoft/cadl/blob/main/packages/versioning/src/versioning.ts).
 It is hard to support from OpenAPI, or from OpenAPI generated from CADL.
 
-# CADL
+# Cadl
 
 [GitHub](https://github.com/microsoft/cadl/)
 
@@ -13,15 +13,15 @@ Resources:
 - [DevOps page](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/718/Cadl)
 - [Data-plane in CADL](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-samples/data-plane)
 
-The Data-plane in CADL would be used for validation during development, until we had knowledge of the first real CADL for SDK release.
+The Data-plane in Cadl would be used for validation during development, until we had knowledge of the first real Cadl for SDK release.
 
-# Pipeline from CADL to Java code
+# Pipeline from Cadl to Java code
 
-AutoRest CLI currently does not support the pipeline from CADL to code generator.
+AutoRest CLI currently does not support the pipeline from Cadl to code generator.
 There might be a pipeline integration in future, similar to [cadl-autorest](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-autorest).
 But there will be no AutoRest Modeler Four.
 
-Alternatively, we can let AutoRest.Java provide the pipeline, take the CADL file, compile it, generate required intermediate data, and then generate the code.
+Alternatively, we can let AutoRest.Java provide the pipeline, take the Cadl file, compile it, generate required intermediate data, and then generate the code.
 
 This is likely not an irreversible decision, as we can delegate it to a script to hide the details.
 
@@ -35,7 +35,7 @@ On the other hand, this could be a candidate for cross-language design.
 
 The Java.emitter and the JAR of the code generator is packed into a single NPM package.
 
-1. Java.emitter first communicates with CADL compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
+1. Java.emitter first communicates with Cadl compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
 2. Java.emitter then executes the JAR, with necessary information.
 3. JAR of the code generator parses the `code-model.yaml` and generates Java code.
 
@@ -51,10 +51,10 @@ flowchart LR
   androidgen-->Android.SDK
 ```
 
-CADL
+Cadl 
 ```mermaid
 flowchart LR
-  CADL-->Java.emitter-- yaml -->preprocessor
+  Cadl-->Java.emitter-- yaml -->preprocessor
   subgraph JAR
   preprocessor-->javagen
   end
@@ -68,7 +68,7 @@ Source:
 ## IPC
 
 The `code-model.yaml` is compatible with output of current Modeler Four.
-It will be enhanced for CADL features.
+It will be enhanced for Cadl features.
 
 Candidates of enhancement:
 - Summary on each type, operation, property
@@ -147,7 +147,7 @@ All these parameters are treated as client parameters.
 
 Multiple `@server` is not supported.
 
-## Pageable Operation
+## Pageable operation
 
 Decorator `@pagedResult`, `@items`, `@nextLink` is from `@azure-tools/cadl-azure-core`.
 
@@ -194,7 +194,7 @@ model AuthFlow {
 Only OAuth2 (with scopes) and ApiKey (with header) is supported.
 They produce trait `TokenCredentialTrait` and `AzureKeyCredentialTrait` in builder, respectively.
 
-## Long-running Operation (design changes expected)
+## Long-running operation (design changes expected)
 
 Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
 
@@ -211,12 +211,12 @@ SyncPoller<BinaryData, BinaryData> beginCreateOrUpdate(...)
 
 SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
 
-CADL does not yet able to specify that a particular status code as expected or not.
+Cadl does not yet able to specify that a particular status code as expected or not.
 Therefore, at present, any status code same or larger and 400 is treated as unexpected.
 
 ## Models for convenience method (design changes expected)
 
-CADL will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
+Cadl will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
 
 At present, we use `@convenienceMethod` to unblock development.
 Alternatively, one can use `@extension("x-ms-convenient-api", true)` from `@cadl-lang/openapi` package.
@@ -234,6 +234,12 @@ usage:
 ```
 
 And only those models having `convenience-method` in `usage` would be generated as Java file.
+
+## Side-car (design changes expected)
+
+Before Cadl [side-car](https://github.com/microsoft/cadl/issues/218) materialize, we use a local "java.json" as extra configuration.
+
+Currently it supports "namespace" to override Cadl Namespace of the service, and "service-name" to override `@serviceTitle`.
 
 ---
 
