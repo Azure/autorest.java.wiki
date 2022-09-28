@@ -6,7 +6,7 @@ Install [Java](https://docs.microsoft.com/en-us/java/openjdk/download) 11 or abo
 
 Install [Cadl](https://github.com/microsoft/cadl/).
 
-**Currently, the Cadl-Java in this guide requires `@cadl-lang/compiler` 0.34.0**
+**Currently, the Cadl-Java in this guide requires `@cadl-lang/compiler` 0.35.0**
 
 # Initialize Cadl Project
 
@@ -19,10 +19,10 @@ Make sure `cadl compile .` runs correctly.
 Modify `package.json`, add one line under `dependencies`:
 ```diff
     "dependencies": {
-      "@cadl-lang/compiler": "^0.34.0",
-      "@cadl-lang/rest": "^0.16.0",
-      "@azure-tools/cadl-azure-core": "^0.6.0",
-+      "@azure-tools/cadl-java": "https://github.com/Azure/autorest.java/releases/download/%40azure-tools%2Fcadl-java_0.1.0-dev.5/cadl-extension.azure-tools-cadl-java-0.1.0-dev.5.tgz"
+      "@cadl-lang/compiler": "^0.35.0",
+      "@cadl-lang/rest": "^0.17.0",
+      "@azure-tools/cadl-azure-core": "^0.7.0",
++      "@azure-tools/cadl-java": "https://github.com/Azure/autorest.java/releases/download/%40azure-tools%2Fcadl-java_0.1.0-dev.7/cadl-extension.azure-tools-cadl-java-0.1.0-dev.7.tgz"
     },
 ```
 
