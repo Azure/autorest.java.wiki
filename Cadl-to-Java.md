@@ -56,8 +56,8 @@ flowchart LR
 ```
 
 Source:
-- [code](https://github.com/Azure/autorest.java/tree/cadl-code-model/cadl-extension/src)
-- [npm package](https://github.com/weidongxu-microsoft/autorest.java/releases/tag/azure-tools-java-client-emitter-0.1.0-dev.1)
+- [code](https://github.com/Azure/autorest.java/tree/main/cadl-extension/src)
+- [npm package](https://github.com/weidongxu-microsoft/autorest.java/releases/tag/azure-tools-java-client-emitter-0.1.0-dev.7)
 
 ## IPC
 
