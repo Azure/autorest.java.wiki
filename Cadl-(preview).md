@@ -16,6 +16,8 @@ Make sure `cadl compile .` runs correctly.
 
 # Add Cadl-Java
 
+Make sure the version of [Cadl-java release](https://github.com/Azure/autorest.java/releases) depends on same version of "@cadl-lang/compiler" as in your Cadl project.
+
 Modify `package.json`, add one line under `dependencies`:
 ```diff
     "dependencies": {
