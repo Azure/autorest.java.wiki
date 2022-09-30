@@ -188,6 +188,25 @@ model AuthFlow {
 Only OAuth2 (with scopes) and ApiKey (with header) is supported.
 They produce trait `TokenCredentialTrait` and `AzureKeyCredentialTrait` in builder, respectively.
 
+## Round-trip model in PUT
+
+PUT method is usually defined as [`ResourceCreateOrReplace<>`](https://github.com/Azure/cadl-azure/blob/7f0dcb9/packages/cadl-azure-core/lib/operations.cadl#L10-L18), for example:
+```typescript
+op createOrUpdate is ResourceCreateOrReplace<Project>;
+```
+
+The model of request body is `ResourceCreateOrReplaceModel<TResource>`, which passes [multiple templates/decorators](https://github.com/Azure/cadl-azure/blob/8f23398/packages/cadl-azure-core/lib/foundations.cadl#L120-L121).
+Hence, its definition is no longer same as `TResource`.
+
+SDK is still required to have same model for request body and response body, for example:
+```java
+Project createOrUpdate(String projectName, Project project);
+```
+
+## Model in JSON Merge Patch
+
+In design.
+
 ## Long-running operation (design changes expected)
 
 Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
