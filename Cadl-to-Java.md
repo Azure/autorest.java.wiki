@@ -18,14 +18,8 @@ The Data-plane in Cadl would be used for validation during development, until we
 # Pipeline from Cadl to Java code
 
 AutoRest CLI currently does not support the pipeline from Cadl to code generator.
-There might be a pipeline integration in future, similar to [cadl-autorest](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-autorest).
-But there will be no AutoRest Modeler Four.
 
-Alternatively, we can let AutoRest.Java provide the pipeline, take the Cadl file, compile it, generate required intermediate data, and then generate the code.
-
-This is likely not an irreversible decision, as we can delegate it to a script to hide the details.
-
-On the other hand, this could be a candidate for cross-language design.
+Cadl Java is integrated as plugin to Cadl compiler.
 
 ---
 
