@@ -211,7 +211,7 @@ In design.
 
 Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
 
-At present, emitter recognizes `@pollingLocation` decorator.
+At present, emitter recognizes `@pollingOperation` decorator on operation (for now, also `@pollingLocation` decorator in response headers).
 
 Method signature:
 ```java
