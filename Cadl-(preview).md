@@ -1,1 +1,1 @@
-See https://github.com/Azure/autorest.java/tree/main/cadl-extension
+See https://github.com/Azure/autorest.java/blob/main/cadl-extension/readme.md
