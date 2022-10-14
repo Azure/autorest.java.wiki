@@ -258,7 +258,7 @@ emitters:
   "@azure-tools/cadl-java": 
     outputPath: "./java-sdk"
     namespace: "com.azure.ai.language.authoring"
-    service-name: "Authoring"
+    serviceName: "Authoring"
 ```
 
 Pending for Cadl [side-car](https://github.com/microsoft/cadl/issues/218).
