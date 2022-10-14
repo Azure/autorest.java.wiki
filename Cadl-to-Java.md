@@ -250,9 +250,18 @@ And only those models having `convenience-method` in `usage` would be generated 
 
 ## Side-car (design changes expected)
 
-Before Cadl [side-car](https://github.com/microsoft/cadl/issues/218) materialize, we use a local "java.json" as extra configuration.
+Options to the cadl-java can be specified in `cadl-project.yaml`.
 
-Currently it supports "namespace" to override Cadl Namespace of the service, and "service-name" to override `@serviceTitle`.
+For instance:
+```yaml
+emitters:
+  "@azure-tools/cadl-java": 
+    outputPath: "./java-sdk"
+    namespace: "com.azure.ai.language.authoring"
+    service-name: "Authoring"
+```
+
+Pending for Cadl [side-car](https://github.com/microsoft/cadl/issues/218).
 
 ---
 
