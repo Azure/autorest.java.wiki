@@ -1,4 +1,4 @@
-Generated at 2022-11-02T19:42:17.621635
+Generated at 2022-11-03T19:06:17.012192
 
 ## Success (214)
 <details>
@@ -232,7 +232,7 @@ Generated at 2022-11-02T19:42:17.621635
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -275,7 +275,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -304,7 +304,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -413,15 +413,15 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 	at java.base/java.time.OffsetDateTime.parse(OffsetDateTime.java:402)
 	at com.azure.core.util.DateTimeRfc1123.parse(DateTimeRfc1123.java:92)
 	at com.azure.core.util.DateTimeRfc1123.<init>(DateTimeRfc1123.java:41)
-	at com.azure.autorest.util.ModelExampleUtil.convertLiteralToClientValue(ModelExampleUtil.java:184)
-	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:163)
+	at com.azure.autorest.util.ModelExampleUtil.convertLiteralToClientValue(ModelExampleUtil.java:192)
+	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:171)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:132)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromModelProperty(ExampleParser.java:544)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:436)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:383)
-	at com.azure.autorest.fluent.mapper.ExampleParser.lambda$parseResourceCollection$4(ExampleParser.java:115)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseNodeFromModelProperty(ExampleParser.java:535)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:427)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceUpdate(ExampleParser.java:382)
+	at com.azure.autorest.fluent.mapper.ExampleParser.lambda$parseResourceCollection$4(ExampleParser.java:114)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
-	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceCollection(ExampleParser.java:114)
+	at com.azure.autorest.fluent.mapper.ExampleParser.parseResourceCollection(ExampleParser.java:113)
 	at com.azure.autorest.fluent.mapper.FluentMapper.lambda$map$1(FluentMapper.java:64)
 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:271)
 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1655)
@@ -459,7 +459,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -666,8 +666,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.214 s
-[INFO] Finished at: 2022-11-02T18:49:22Z
+[INFO] Total time:  1.425 s
+[INFO] Finished at: 2022-11-03T18:32:34Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -692,7 +692,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -722,7 +722,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -756,7 +756,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.17.1]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.8.4.
@@ -901,12 +901,8 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
-warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
 warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
-warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -927,6 +923,10 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3206:9
+warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
+warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | SchemaNameNormalization | Override default name, from 'userName' to 'username'
@@ -939,7 +939,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [MachineGroup, Connection, Process, ClientGroupMembersCount, MapResponse, ClientGroupMember, MachinesSummary, Machine, Port, Liveness, ClientGroup]
+info    | FluentMapper | Add Inner to response types: [MachineGroup, ClientGroupMember, Connection, Port, MachinesSummary, Liveness, ClientGroup, MapResponse, Machine, Process, ClientGroupMembersCount]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -1014,8 +1014,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  14.665 s
-[INFO] Finished at: 2022-11-02T19:28:54Z
+[INFO] Total time:  9.870 s
+[INFO] Finished at: 2022-11-03T18:57:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
