@@ -1,4 +1,4 @@
-Generated at 2022-11-06T19:45:52.584583
+Generated at 2022-11-07T19:38:24.543742
 
 ## Success (205)
 <details>
@@ -331,35 +331,35 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | FluentNamer | Failed to successfully run fluentnamer plugin.
-Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@46383efc
+Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@4a6a36a1
  in 'string', line 1, column 1:
     info:
     ^
-Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@6632d1ab
+Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@7d262d51
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2e5b704f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1bbd5e80
  in 'string', line 3323, column 7:
         - &ref_382
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@67a2ce54
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6f6d2251
  in 'string', line 3344, column 11:
             - schema: &ref_29
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6419c8
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2642272b
  in 'string', line 3344, column 19:
             - schema: &ref_29
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -418,31 +418,31 @@ argument type mismatch
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
 	at java.base/java.lang.Thread.run(Thread.java:829)
-Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@6632d1ab
+Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@7d262d51
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2e5b704f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1bbd5e80
  in 'string', line 3323, column 7:
         - &ref_382
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@67a2ce54
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6f6d2251
  in 'string', line 3344, column 11:
             - schema: &ref_29
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6419c8
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2642272b
  in 'string', line 3344, column 19:
             - schema: &ref_29
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -483,27 +483,27 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 21 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2e5b704f
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1bbd5e80
  in 'string', line 3323, column 7:
         - &ref_382
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@67a2ce54
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6f6d2251
  in 'string', line 3344, column 11:
             - schema: &ref_29
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6419c8
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2642272b
  in 'string', line 3344, column 19:
             - schema: &ref_29
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -545,23 +545,23 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 27 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@67a2ce54
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6f6d2251
  in 'string', line 3344, column 11:
             - schema: &ref_29
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6419c8
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2642272b
  in 'string', line 3344, column 19:
             - schema: &ref_29
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -599,19 +599,19 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 38 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6419c8
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2642272b
  in 'string', line 3344, column 19:
             - schema: &ref_29
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -640,15 +640,15 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 49 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@a08552a
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@44d4453b
  in 'string', line 3349, column 17:
                   - schema: &ref_8
                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -678,11 +678,11 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 55 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@52e37a7d
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@ccf1d69
  in 'string', line 3349, column 25:
                   - schema: &ref_8
                             ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -702,7 +702,7 @@ argument type mismatch
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 66 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@5116d6f6
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@f18cfd5
  in 'string', line 3387, column 23:
                         - schema: *ref_11
                           ^
@@ -1493,8 +1493,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.131 s
-[INFO] Finished at: 2022-11-06T18:21:33Z
+[INFO] Total time:  4.749 s
+[INFO] Finished at: 2022-11-07T18:25:23Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-costmanagement: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[206,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
@@ -3335,51 +3335,51 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated'
 error   | FluentNamer | Failed to successfully run fluentnamer plugin.
-Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@afe6749
+Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@750ed985
  in 'string', line 1, column 1:
     info:
     ^
-Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@62af1040
+Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@5b3afbf6
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1f73112a
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@69fdb863
  in 'string', line 984, column 7:
         - &ref_3
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@1c3f8dfa
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3fa9691
  in 'string', line 1162, column 11:
             - schema: &ref_47
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5ada28e
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@12c78ba7
  in 'string', line 1162, column 19:
             - schema: &ref_47
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3446,47 +3446,47 @@ java.lang.ClassCastException@7649fd81
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
 	at java.base/java.lang.Thread.run(Thread.java:829)
-Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@62af1040
+Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@5b3afbf6
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1f73112a
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@69fdb863
  in 'string', line 984, column 7:
         - &ref_3
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@1c3f8dfa
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3fa9691
  in 'string', line 1162, column 11:
             - schema: &ref_47
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5ada28e
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@12c78ba7
  in 'string', line 1162, column 19:
             - schema: &ref_47
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3535,43 +3535,43 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 21 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1f73112a
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@69fdb863
  in 'string', line 984, column 7:
         - &ref_3
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@1c3f8dfa
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3fa9691
  in 'string', line 1162, column 11:
             - schema: &ref_47
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5ada28e
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@12c78ba7
  in 'string', line 1162, column 19:
             - schema: &ref_47
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3620,39 +3620,39 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 27 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@1c3f8dfa
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3fa9691
  in 'string', line 1162, column 11:
             - schema: &ref_47
               ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5ada28e
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@12c78ba7
  in 'string', line 1162, column 19:
             - schema: &ref_47
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3698,35 +3698,35 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 37 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5ada28e
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@12c78ba7
  in 'string', line 1162, column 19:
             - schema: &ref_47
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3763,31 +3763,31 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 48 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@3df80b37
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7b692381
  in 'string', line 1331, column 17:
                   - schema: &ref_93
                     ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3825,27 +3825,27 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 54 more
-Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@788f6807[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7773a3de[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 1331, column 25:
                   - schema: &ref_93
                             ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3874,23 +3874,23 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 65 more
-Caused by: Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@7dec9cf5
+Caused by: Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@23764b4d
  in 'string', line 1335, column 32:
                       elementType: &ref_29
                                    ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3914,19 +3914,19 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 71 more
-Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@23b37bd5
+Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c86a83b
  in 'string', line 1340, column 23:
                           all:
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3947,15 +3947,15 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 76 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4c81366f
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@36174039
  in 'string', line 1341, column 27:
                             - &ref_30
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3976,11 +3976,11 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 82 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@41889dc2
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@d3b2d50
  in 'string', line 1438, column 31:
                                 - schema: *ref_35
                                   ^
-java.lang.ClassCastException@7649fd81
+java.lang.ClassCastException@2d9eb14
  in 'string', line 932, column 7:
         - &ref_35
           ^
@@ -3998,7 +3998,7 @@ java.lang.ClassCastException@7649fd81
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 92 more
-Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@7649fd81
+Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@2d9eb14
 	at jdk.internal.reflect.GeneratedMethodAccessor11.invoke(Unknown Source)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
@@ -4045,8 +4045,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.646 s
-[INFO] Finished at: 2022-11-06T18:46:06Z
+[INFO] Total time:  2.187 s
+[INFO] Finished at: 2022-11-07T18:47:19Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -4180,8 +4180,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.225 s
-[INFO] Finished at: 2022-11-06T18:58:58Z
+[INFO] Total time:  3.616 s
+[INFO] Finished at: 2022-11-07T18:58:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-msi: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-msi/src/samples/java/com/azure/resourcemanager/msi/generated/FederatedIdentityCredentialsCreateOrUpdateSamples.java:[26,25] no suitable constructor found for URL(no arguments)
@@ -4798,51 +4798,51 @@ warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerBackendAddress' w
 warning | PreCheck/SchemaMissingType | The schema 'BackendAddressPoolPropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1761:5
 warning | PreCheck/SchemaMissingType | The schema 'BackendAddressPool' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1831:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1835:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancingRulePropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1860:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1864:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancingRule' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1937:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1941:5
 warning | PreCheck/SchemaMissingType | The schema 'ProbePropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1966:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:1970:5
 warning | PreCheck/SchemaMissingType | The schema 'Probe' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2025:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2029:5
 warning | PreCheck/SchemaMissingType | The schema 'InboundNatRulePropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2054:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2058:5
 warning | PreCheck/SchemaMissingType | The schema 'InboundNatRule' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2114:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2118:5
 warning | PreCheck/SchemaMissingType | The schema 'InboundNatPoolPropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2143:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2147:5
 warning | PreCheck/SchemaMissingType | The schema 'InboundNatPool' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2195:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2199:5
 warning | PreCheck/SchemaMissingType | The schema 'OutboundRulePropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2224:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2228:5
 warning | PreCheck/SchemaMissingType | The schema 'OutboundRule' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2276:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2280:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerPropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2305:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2309:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancer' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2369:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2373:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2397:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2401:5
 warning | PreCheck/SchemaMissingType | The schema 'InboundNatRuleListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2414:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2418:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerBackendAddressPoolListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2431:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2435:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerFrontendIPConfigurationListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2448:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2452:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerLoadBalancingRuleListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2465:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2469:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerOutboundRuleListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2482:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2486:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerProbeListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2499:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2503:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerVipSwapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2529:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2533:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerVipSwapRequestFrontendIPConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2541:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2545:5
 warning | PreCheck/SchemaMissingType | The schema 'LoadBalancerVipSwapRequestFrontendIPConfigurationProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2555:5
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/loadBalancer.json:2559:5
 warning | PreCheck/SchemaMissingType | The schema 'NatGatewaySku' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/network/resource-manager/Microsoft.Network/stable/2022-07-01/natGateway.json:363:5
 warning | PreCheck/SchemaMissingType | The schema 'NatGatewayPropertiesFormat' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -5930,76 +5930,76 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | FluentNamer | Failed to successfully run fluentnamer plugin.
-Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@69171d16
+Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@3c77c94f
  in 'string', line 1, column 1:
     info:
     ^
-Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@288fdaa0
+Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@4d425a42
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2a4b74a1
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@147f68e4
  in 'string', line 21670, column 7:
         - &ref_915
           ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2b26179e
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2693d612
  in 'string', line 21675, column 9:
             all:
             ^
-Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@62846bac
+Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4df7966b
  in 'string', line 21676, column 13:
               - &ref_15
                 ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6049,72 +6049,72 @@ java.lang.ClassCastException@9b35548
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
 	at java.base/java.lang.Thread.run(Thread.java:829)
-Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@288fdaa0
+Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@4d425a42
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2a4b74a1
+Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@147f68e4
  in 'string', line 21670, column 7:
         - &ref_915
           ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2b26179e
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2693d612
  in 'string', line 21675, column 9:
             all:
             ^
-Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@62846bac
+Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4df7966b
  in 'string', line 21676, column 13:
               - &ref_15
                 ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6146,68 +6146,68 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 21 more
-Caused by: Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2a4b74a1
+Caused by: Cannot create property=parents for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@147f68e4
  in 'string', line 21670, column 7:
         - &ref_915
           ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2b26179e
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2693d612
  in 'string', line 21675, column 9:
             all:
             ^
-Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@62846bac
+Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4df7966b
  in 'string', line 21676, column 13:
               - &ref_15
                 ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6239,64 +6239,64 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 27 more
-Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2b26179e
+Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@2693d612
  in 'string', line 21675, column 9:
             all:
             ^
-Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@62846bac
+Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4df7966b
  in 'string', line 21676, column 13:
               - &ref_15
                 ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6320,60 +6320,60 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 37 more
-Caused by: Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@62846bac
+Caused by: Cannot create property=children for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@4df7966b
  in 'string', line 21676, column 13:
               - &ref_15
                 ^
-Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6397,56 +6397,56 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 43 more
-Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@5c6bc5a5
+Caused by: Cannot create property=all for JavaBean=com.azure.autorest.extension.base.model.codemodel.Relations@40033cfd
  in 'string', line 21681, column 15:
                   all:
                   ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6462,52 +6462,52 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 53 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@557a92c1
- in 'string', line 43104, column 19:
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@71f874d0
+ in 'string', line 43111, column 19:
                     - &ref_1341
                       ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
- in 'string', line 43114, column 21:
+ in 'string', line 43121, column 21:
                         - schema: &ref_1913
                         ^
 
@@ -6524,44 +6524,44 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 59 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4ff0d379
- in 'string', line 43114, column 23:
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@35fbde91
+ in 'string', line 43121, column 23:
                         - schema: &ref_1913
                           ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
- in 'string', line 43114, column 31:
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
 
@@ -6578,36 +6578,36 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 70 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@2972e460
- in 'string', line 43114, column 31:
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e7a3dd
+ in 'string', line 43121, column 31:
                         - schema: &ref_1913
                                   ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
- in 'string', line 43119, column 27:
+ in 'string', line 43126, column 27:
                               - schema: &ref_1914
                               ^
 
@@ -6619,28 +6619,28 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 81 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@c30b50e
- in 'string', line 43381, column 29:
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@66aafc1e
+ in 'string', line 43388, column 29:
                               - schema: &ref_1917
                                 ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
- in 'string', line 43381, column 37:
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
 
@@ -6657,20 +6657,20 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 87 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@3bd4289e
- in 'string', line 43381, column 37:
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@1e5b5385
+ in 'string', line 43388, column 37:
                               - schema: &ref_1917
                                         ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
 
- in 'string', line 43386, column 33:
+ in 'string', line 43393, column 33:
                                     - schema: *ref_1103
                                     ^
 
@@ -6682,11 +6682,11 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 98 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@7813dee1
- in 'string', line 43386, column 35:
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@660c72b2
+ in 'string', line 43393, column 35:
                                     - schema: *ref_1103
                                       ^
-java.lang.ClassCastException@9b35548
+java.lang.ClassCastException@4e0261d6
  in 'string', line 21391, column 7:
         - &ref_1103
           ^
@@ -6704,7 +6704,7 @@ java.lang.ClassCastException@9b35548
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 104 more
-Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@9b35548
+Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@4e0261d6
 	at jdk.internal.reflect.GeneratedMethodAccessor20.invoke(Unknown Source)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
@@ -6812,8 +6812,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.190 s
-[INFO] Finished at: 2022-11-06T19:19:37Z
+[INFO] Total time:  9.280 s
+[INFO] Finished at: 2022-11-07T19:15:58Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-security: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/samples/java/com/azure/resourcemanager/security/generated/AutomationsCreateOrUpdateSamples.java:[59,38] no suitable constructor found for URL(no arguments)
@@ -6906,6 +6906,10 @@ info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/hom
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
 fatal   | [object Object]
 fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -7000,10 +7004,8 @@ warning | PreCheck/SchemaMissingType | The schema 'MachineGroupMapRequest' with 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3233:5
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | PreCheck/PropertyRedeclarationWarning | Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
+error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -7016,8 +7018,6 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -7033,6 +7033,8 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
@@ -7053,8 +7055,6 @@ error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -7201,55 +7201,55 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | FluentNamer | Failed to successfully run fluentnamer plugin.
-Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@25cd4dba
+Cannot create property=schemas for JavaBean=com.azure.autorest.extension.base.model.codemodel.CodeModel@2039cc41
  in 'string', line 1, column 1:
     info:
     ^
-Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@6ac6dd02
+Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@5e4feb87
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e82d72
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@19363510
  in 'string', line 6959, column 7:
         - &ref_534
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@24592113
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2755af43
  in 'string', line 6964, column 11:
             - schema: &ref_394
               ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7c901a9[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@35e97c2b[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 6964, column 19:
             - schema: &ref_394
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7320,51 +7320,51 @@ java.lang.ClassCastException@189a8d24
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
 	at java.base/java.lang.Thread.run(Thread.java:829)
-Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@6ac6dd02
+Caused by: Cannot create property=objects for JavaBean=com.azure.autorest.extension.base.model.codemodel.Schemas@5e4feb87
  in 'string', line 5, column 3:
       booleans:
       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e82d72
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@19363510
  in 'string', line 6959, column 7:
         - &ref_534
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@24592113
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2755af43
  in 'string', line 6964, column 11:
             - schema: &ref_394
               ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7c901a9[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@35e97c2b[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 6964, column 19:
             - schema: &ref_394
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7417,47 +7417,47 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 21 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@30e82d72
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@19363510
  in 'string', line 6959, column 7:
         - &ref_534
           ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@24592113
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2755af43
  in 'string', line 6964, column 11:
             - schema: &ref_394
               ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7c901a9[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@35e97c2b[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 6964, column 19:
             - schema: &ref_394
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7511,43 +7511,43 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 27 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@24592113
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2755af43
  in 'string', line 6964, column 11:
             - schema: &ref_394
               ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7c901a9[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@35e97c2b[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 6964, column 19:
             - schema: &ref_394
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7597,39 +7597,39 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 38 more
-Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@7c901a9[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@35e97c2b[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 6964, column 19:
             - schema: &ref_394
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7670,35 +7670,35 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 49 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@41236aff
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@64a47352
  in 'string', line 6968, column 26:
                 elementType: &ref_272
                              ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7734,31 +7734,31 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 55 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4c8b15c7
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@ec6137a
  in 'string', line 7043, column 19:
                     - schema: &ref_332
                       ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7796,27 +7796,27 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 60 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@6b290340
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@af30bae
  in 'string', line 7043, column 27:
                     - schema: &ref_332
                               ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7845,23 +7845,23 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 71 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@6b15a73d
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@4d638ff2
  in 'string', line 7543, column 25:
                           - schema: &ref_390
                             ^
-Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7891,19 +7891,19 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 77 more
-Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@5dba13ea[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
+Caused by: Cannot create property=elementType for JavaBean=com.azure.autorest.extension.base.model.codemodel.ArraySchema@4f04a199[elementType=<null>,maxItems=0.0,minItems=0.0,uniqueItems=false]
  in 'string', line 7543, column 33:
                           - schema: &ref_390
                                     ^
-Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7924,15 +7924,15 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 88 more
-Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@10f6ee6c
+Caused by: Cannot create property=properties for JavaBean=com.azure.autorest.extension.base.model.codemodel.ObjectSchema@5f02832
  in 'string', line 7547, column 40:
      ...                    elementType: &ref_339
                                          ^
-Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7949,11 +7949,11 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 94 more
-Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@2294450a
+Caused by: Cannot create property=schema for JavaBean=com.azure.autorest.extension.base.model.codemodel.Property@73068a2a
  in 'string', line 7577, column 33:
                                   - schema: *ref_312
                                     ^
-java.lang.ClassCastException@189a8d24
+java.lang.ClassCastException@55a79f6a
  in 'string', line 3175, column 7:
         - &ref_312
           ^
@@ -7971,7 +7971,7 @@ java.lang.ClassCastException@189a8d24
 	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:253)
 	at org.yaml.snakeyaml.constructor.Constructor$ConstructMapping.constructJavaBean2ndStep(Constructor.java:299)
 	... 100 more
-Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@189a8d24
+Caused by: java.lang.IllegalArgumentException: java.lang.ClassCastException@55a79f6a
 	at jdk.internal.reflect.GeneratedMethodAccessor14.invoke(Unknown Source)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
@@ -8019,8 +8019,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  16.494 s
-[INFO] Finished at: 2022-11-06T19:30:10Z
+[INFO] Total time:  14.485 s
+[INFO] Finished at: 2022-11-07T19:25:03Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
