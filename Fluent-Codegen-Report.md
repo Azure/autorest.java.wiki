@@ -1,8 +1,8 @@
-Generated at 2022-11-08T04:16:22.744365
+Generated at 2022-11-08T09:55:44.316817
 
-## Success (212)
+## Success (214)
 <details>
-<summary>RP count: 212</summary>
+<summary>RP count: 214</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -20,6 +20,7 @@ Generated at 2022-11-08T04:16:22.744365
 - attestation
 - authorization
 - automanage
+- automation
 - azure-kusto
 - azureactivedirectory
 - azurearcdata
@@ -48,6 +49,7 @@ Generated at 2022-11-08T04:16:22.744365
 - containerregistry
 - containerservice
 - cosmos-db
+- cost-management
 - cpim
 - customer-insights
 - customerlockbox
@@ -220,9 +222,7 @@ Generated at 2022-11-08T04:16:22.744365
 
 ## Failure at Codegen (0)
 
-## Failure at Build (4)
-- automation
-- cost-management
+## Failure at Build (2)
 - iotspaces
 - sql
 
@@ -264,145 +264,6 @@ fatal   | Error: 2 errors occured -- cannot continue.
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin pre-namer reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>automation</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-automation >-----
-[INFO] Building Microsoft Azure SDK for Automation Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-automation ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-automation ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 582 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/target/classes
-[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[466,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[498,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[815,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[847,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[INFO] 4 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.901 s
-[INFO] Finished at: 2022-11-08T03:04:30Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-automation: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[466,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[498,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[815,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/RunbookDraftsClientImpl.java:[847,17] incompatible types: reactor.core.publisher.Mono<com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>> cannot be converted to reactor.core.publisher.Mono<com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>>>
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>cost-management</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-costmanagement >---
-[INFO] Building Microsoft Azure SDK for CostManagement Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-costmanagement ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-costmanagement ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 279 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[206,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[256,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[407,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[466,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[625,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[674,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[819,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[877,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1023,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1063,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1101,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1141,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1179,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1219,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1257,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1297,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[135,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[194,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[363,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[403,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[INFO] 20 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.149 s
-[INFO] Finished at: 2022-11-08T03:15:08Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-costmanagement: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[206,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[256,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[407,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[466,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[625,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[674,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[819,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[877,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1023,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1063,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1101,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1141,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1179,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1219,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1257,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitUtilizationSummariesClientImpl.java:[1297,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[135,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[194,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[363,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/BenefitRecommendationsClientImpl.java:[403,21] cannot infer type arguments for com.azure.core.http.rest.PagedResponseBase<>
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -745,13 +606,13 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Device, FlaggedEnrolledApp, WipeDeviceOperationResult, AndroidMamPolicy, IOsmamPolicy, Location, FlaggedUser, OperationResult, Application, GroupItem]
+info    | FluentMapper | Add Inner to response types: [Application, AndroidMamPolicy, IOsmamPolicy, FlaggedUser, Location, WipeDeviceOperationResult, OperationResult, Device, FlaggedEnrolledApp, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
-	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:463)
-	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:166)
-	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:116)
-	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:106)
+	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:465)
+	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:168)
+	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:118)
+	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:108)
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:126)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:45)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:124)
@@ -807,8 +668,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.850 s
-[INFO] Finished at: 2022-11-08T03:33:24Z
+[INFO] Total time:  1.769 s
+[INFO] Finished at: 2022-11-08T09:13:28Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -914,6 +775,11 @@ info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/run
 info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
 fatal   | [object Object]
+fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -1008,14 +874,9 @@ warning | PreCheck/SchemaMissingType | The schema 'MachineGroupMapRequest' with 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3233:5
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | PreCheck/PropertyRedeclarationWarning | Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
-fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
-warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -1080,7 +941,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Process, ClientGroupMembersCount, ClientGroup, Port, Liveness, MachinesSummary, Connection, MachineGroup, Machine, ClientGroupMember, MapResponse]
+info    | FluentMapper | Add Inner to response types: [MachineGroup, MapResponse, Machine, Liveness, ClientGroupMembersCount, Port, MachinesSummary, ClientGroup, ClientGroupMember, Process, Connection]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -1155,8 +1016,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.912 s
-[INFO] Finished at: 2022-11-08T04:05:25Z
+[INFO] Total time:  11.527 s
+[INFO] Finished at: 2022-11-08T09:45:03Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
