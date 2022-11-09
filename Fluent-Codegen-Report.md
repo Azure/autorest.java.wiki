@@ -1,8 +1,8 @@
-Generated at 2022-11-08T19:49:19.281759
+Generated at 2022-11-09T19:25:55.297865
 
-## Success (213)
+## Success (214)
 <details>
-<summary>RP count: 213</summary>
+<summary>RP count: 214</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -161,6 +161,7 @@ Generated at 2022-11-08T19:49:19.281759
 - recommendationsservice
 - recoveryservices
 - recoveryservicesbackup
+- recoveryservicessiterecovery
 - redhatopenshift
 - redis
 - redisenterprise
@@ -385,7 +386,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [DomainService, OuContainer, OperationEntity]
+info    | FluentMapper | Add Inner to response types: [OuContainer, DomainService, OperationEntity]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'DomainService', method reference 'createOrUpdate', body parameter 'DomainServiceInner'
@@ -412,8 +413,8 @@ java.time.format.DateTimeParseException: Text '2021-05-05T12:00:23Z;' could not 
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
 	at java.base/java.time.OffsetDateTime.parse(OffsetDateTime.java:402)
-	at com.azure.core.util.DateTimeRfc1123.parse(DateTimeRfc1123.java:92)
-	at com.azure.core.util.DateTimeRfc1123.<init>(DateTimeRfc1123.java:41)
+	at com.azure.core.util.DateTimeRfc1123.parse(DateTimeRfc1123.java:95)
+	at com.azure.core.util.DateTimeRfc1123.<init>(DateTimeRfc1123.java:42)
 	at com.azure.autorest.util.ModelExampleUtil.convertLiteralToClientValue(ModelExampleUtil.java:192)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:171)
 	at com.azure.autorest.util.ModelExampleUtil.parseNode(ModelExampleUtil.java:132)
@@ -605,7 +606,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OperationResult, Application, Location, IOsmamPolicy, FlaggedEnrolledApp, Device, WipeDeviceOperationResult, GroupItem, AndroidMamPolicy, FlaggedUser]
+info    | FluentMapper | Add Inner to response types: [FlaggedUser, GroupItem, FlaggedEnrolledApp, WipeDeviceOperationResult, Application, OperationResult, Location, IOsmamPolicy, AndroidMamPolicy, Device]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:465)
@@ -667,8 +668,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.246 s
-[INFO] Finished at: 2022-11-08T18:52:44Z
+[INFO] Total time:  1.861 s
+[INFO] Finished at: 2022-11-09T18:41:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -753,26 +754,6 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
-<summary>recoveryservicessiterecovery</summary>
-
-**stdout**
-```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.9.3.
-info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.3/nodemodules/@autorest/core/dist' (3.9.3)
-error   |   Error: Unable to acquire exclusive lock on 'home_runner.autorest.busy-lock' before timeout 20000 msec.
-error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
 <summary>service-map</summary>
 
 **stdout**
@@ -799,8 +780,12 @@ warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined t
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1672:5
 warning | PreCheck/SchemaMissingType | The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -869,12 +854,8 @@ warning | PreCheck/SchemaMissingType | The schema 'AzureServiceFabricClusterConf
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2891:5
 warning | PreCheck/SchemaMissingType | The schema 'ImageConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2904:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PreCheck/SchemaMissingType | The schema 'ProcessUser' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2925:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'ProcessDetails' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2938:5
 warning | PreCheck/SchemaMissingType | The schema 'ProcessHostedService' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -960,7 +941,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ClientGroupMembersCount, Machine, Process, ClientGroup, Liveness, ClientGroupMember, Port, MachinesSummary, MapResponse, Connection, MachineGroup]
+info    | FluentMapper | Add Inner to response types: [ClientGroupMember, Machine, ClientGroupMembersCount, Port, MachineGroup, Process, ClientGroup, MapResponse, MachinesSummary, Connection, Liveness]
 info    | FluentGen | Java template for client model
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
@@ -1024,6 +1005,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-sql ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 1511 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/models/ManagementOperationState.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/models/ManagementOperationState.java: Recompile with -Xlint:deprecation for details.
 [INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
@@ -1035,8 +1018,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  17.357 s
-[INFO] Finished at: 2022-11-08T19:34:48Z
+[INFO] Total time:  12.489 s
+[INFO] Finished at: 2022-11-09T19:14:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
