@@ -143,24 +143,7 @@ Multiple `@server` is not supported.
 
 ## Pageable operation
 
-Decorator `@pagedResult`, `@items`, `@nextLink` is from `@azure-tools/cadl-azure-core`.
-
-Service is recommended to use `op ResourceList<>` from `@azure-tools/cadl-azure-core`.
-
-```typescript
-@pagedResult
-@friendlyName("Paged{name}", TResource)
-@doc("Paged collection of {name} items", TResource)
-model Page<TResource> {
-  @doc("The {name} items on this page", TResource)
-  @items
-  value: TResource[];
-
-  @doc("The link to the next page of items")
-  @nextLink
-  nextLink?: string;
-}
-```
+Service is recommended to use `op ResourceList<>` from [@azure-tools/cadl-azure-core](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-azure-core).
 
 Method signature:
 ```java
@@ -209,7 +192,7 @@ In design.
 
 ## Long-running operation (design changes expected)
 
-Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from `@azure-tools/cadl-azure-core`.
+Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from [@azure-tools/cadl-azure-core](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-azure-core).
 
 At present, emitter recognizes `@pollingOperation` decorator on operation (for now, also `@pollingLocation` decorator in response headers).
 
