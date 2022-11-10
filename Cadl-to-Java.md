@@ -227,17 +227,14 @@ SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `Clien
 Cadl does not yet able to specify that a particular status code as expected or not.
 Therefore, at present, any status code same or larger and 400 is treated as unexpected.
 
-## Models for convenience method (design changes expected)
+## Convenience API and models
 
-Cadl will support either [side-car](https://github.com/microsoft/cadl/issues/218) or decorator to designate an operation requires convenience method.
+Service uses decorator `@convenienceAPI` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
 
-At present, we use `@convenienceMethod` to unblock development.
-Alternatively, one can use `@extension("x-ms-convenient-api", true)` from `@cadl-lang/openapi` package.
-
-The operation would be annotated with extension.
+The operation would have.
 ```yaml
-extensions:
-  convenienceMethod: true
+convenienceApi:
+  name: <convenience-api-name>
 ```
 
 And all related models (object and enum) would be annotated with usage.
@@ -248,20 +245,33 @@ usage:
 
 And only those models having `convenience-method` in `usage` would be generated as Java file.
 
-## Side-car (design changes expected)
+## Emitter options
 
 Options to the cadl-java can be specified in `cadl-project.yaml`.
 
 For instance:
 ```yaml
 emitters:
-  "@azure-tools/cadl-java": 
-    outputPath: "./java-sdk"
-    namespace: "com.azure.ai.language.authoring"
-    serviceName: "Authoring"
+  "@azure-tools/cadl-java":
+    "output-dir": "./azure-ai-language-authoring"
+    "namespace": "com.azure.ai.language.authoring"
+    "service-name": "Authoring"
+    "partial-update": true
+    "service-versions":
+      - "2022-05-15-preview"
 ```
 
-Pending for Cadl [side-car](https://github.com/microsoft/cadl/issues/218).
+A few dev options are reserved for developer:
+```yaml
+    dev-options:
+      generate-code-model: true
+      generate-models: true
+      generate-convenience-apis: true
+```
+
+## Client and operation group
+
+Service uses decorator `@client` and `@operationGroup` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
 
 ---
 
