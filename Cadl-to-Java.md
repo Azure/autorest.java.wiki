@@ -236,11 +236,11 @@ For instance:
 ```yaml
 emitters:
   "@azure-tools/cadl-java":
-    "output-dir": "./azure-ai-language-authoring"
-    "namespace": "com.azure.ai.language.authoring"
-    "service-name": "Authoring"
-    "partial-update": true
-    "service-versions":
+    output-dir: "./azure-ai-language-authoring"
+    namespace: "com.azure.ai.language.authoring"
+    service-name: Authoring
+    partial-update: true
+    service-versions:
       - "2022-05-15-preview"
 ```
 
