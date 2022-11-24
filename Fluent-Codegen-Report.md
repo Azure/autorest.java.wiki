@@ -1,4 +1,4 @@
-Generated at 2022-11-23T19:34:32.164854
+Generated at 2022-11-24T19:56:41.848451
 
 ## Success (210)
 <details>
@@ -233,7 +233,7 @@ Generated at 2022-11-23T19:34:32.164854
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -278,7 +278,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -307,7 +307,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -514,8 +514,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.360 s
-[INFO] Finished at: 2022-11-23T18:45:42Z
+[INFO] Total time:  2.949 s
+[INFO] Finished at: 2022-11-24T18:55:58Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -694,8 +694,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.200 s
-[INFO] Finished at: 2022-11-23T18:46:06Z
+[INFO] Total time:  7.518 s
+[INFO] Finished at: 2022-11-24T18:56:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-keyvault: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-keyvault/src/test/java/com/azure/resourcemanager/keyvault/generated/SecretPatchPropertiesTests.java:[24,33] no suitable constructor found for Long(no arguments)
@@ -838,7 +838,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -868,7 +868,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -955,8 +955,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsGetByResourceGroupWithResponseMockTests.java:[71,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesGetWithResponseMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListWithResponseMockTests.java:[69,91] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsGetWithResponseMockTests.java:[71,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListByResourceGroupMockTests.java:[69,91] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesGetWithResponseMockTests.java:[68,84] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsDeleteByResourceGroupWithResponseMockTests.java:[65,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
@@ -1017,8 +1017,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  8.331 s
-[INFO] Finished at: 2022-11-23T18:55:43Z
+[INFO] Total time:  10.767 s
+[INFO] Finished at: 2022-11-24T19:08:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-monitor: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListMockTests.java:[67,93] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
@@ -1044,8 +1044,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsGetByResourceGroupWithResponseMockTests.java:[71,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesGetWithResponseMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListWithResponseMockTests.java:[69,91] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsGetWithResponseMockTests.java:[71,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListByResourceGroupMockTests.java:[69,91] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesGetWithResponseMockTests.java:[68,84] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsDeleteByResourceGroupWithResponseMockTests.java:[65,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
@@ -1183,8 +1183,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  22.000 s
-[INFO] Finished at: 2022-11-23T18:59:17Z
+[INFO] Total time:  27.879 s
+[INFO] Finished at: 2022-11-24T19:13:05Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1248,8 +1248,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-securityinsights ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 766 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertSeverity.java: Some input files use or override a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertSeverity.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java: Recompile with -Xlint:deprecation for details.
 [INFO] 
 [INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-securityinsights ---
 [INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/samples added.
@@ -1279,8 +1279,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.181 s
-[INFO] Finished at: 2022-11-23T19:15:23Z
+[INFO] Total time:  12.148 s
+[INFO] Finished at: 2022-11-24T19:33:05Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
@@ -1313,7 +1313,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
@@ -1335,12 +1335,8 @@ warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined t
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
-warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1672:5
 warning | PreCheck/SchemaMissingType | The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -1359,8 +1355,12 @@ warning | PreCheck/SchemaMissingType | The schema 'Port' with an undefined type 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1957:5
 warning | PreCheck/SchemaMissingType | The schema 'ClientGroup' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1996:5
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PreCheck/SchemaMissingType | The schema 'ClientGroupMember' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2021:5
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | PreCheck/SchemaMissingType | The schema 'MachineGroup' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2053:5
 warning | PreCheck/SchemaMissingType | The schema 'Summary' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -1458,12 +1458,12 @@ warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -1579,8 +1579,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.258 s
-[INFO] Finished at: 2022-11-23T19:22:21Z
+[INFO] Total time:  15.610 s
+[INFO] Finished at: 2022-11-24T19:41:35Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1698,8 +1698,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.164 s
-[INFO] Finished at: 2022-11-23T19:28:41Z
+[INFO] Total time:  7.573 s
+[INFO] Finished at: 2022-11-24T19:49:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackageUpdateParametersTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
@@ -1781,7 +1781,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.2; node: v16.18.0]
+AutoRest code generation utility [cli version: 3.6.2; node: v16.18.1]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.3.
