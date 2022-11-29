@@ -253,7 +253,6 @@ A few dev options are reserved for developer:
 ```yaml
     dev-options:
       generate-code-model: true
-      generate-models: true
       generate-convenience-apis: true
 ```
 
