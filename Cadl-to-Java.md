@@ -190,6 +190,8 @@ Project createOrUpdate(String projectName, Project project);
 
 In design.
 
+Convenience API is not generated for JSON Merge Patch.
+
 ## Long-running operation (design changes expected)
 
 Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from [@azure-tools/cadl-azure-core](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-azure-core).
@@ -202,6 +204,9 @@ PollerFlux<BinaryData, BinaryData> beginCreateOrUpdate(...)
 
 SyncPoller<BinaryData, BinaryData> beginCreateOrUpdate(...)
 ```
+
+Convenience API takes the response type of `@pollingOperation` API as poll response type, and the response type of `@finalOperation` API as final result type.
+If no `@finalOperation`, it would deduce the final result type as response type of this LRO API (actually the activation API), which could be incorrect.
 
 ## Exception (design changes expected)
 
