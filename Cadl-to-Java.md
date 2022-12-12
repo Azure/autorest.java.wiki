@@ -235,6 +235,8 @@ usage:
 
 And only those models having `convenience-method` in `usage` would be generated as Java file.
 
+Model used as response body of pageable operation is generated in `implementation/models` package, as the class does not need to be accessed by user.
+
 ## Emitter options
 
 Options to the cadl-java can be specified in `cadl-project.yaml`.
