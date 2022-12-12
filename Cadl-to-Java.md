@@ -104,7 +104,9 @@ Union (`UnionType`) of literal type maps to `Enum`.
 
 ## Enum
 
-Enum (`EnumType`) maps to `Enum`.
+Enum (`EnumType`) maps to `ExpandableStringEnum`.
+
+Enum with `@fixed` decorator maps to `Enum`.
 
 ## string with `@knownValues`
 
@@ -239,14 +241,17 @@ Options to the cadl-java can be specified in `cadl-project.yaml`.
 
 For instance:
 ```yaml
-emitters:
+emit:
+  - "@azure-tools/cadl-java"
+options:
   "@azure-tools/cadl-java":
-    output-dir: "./azure-ai-language-authoring"
+    emitter-output-dir: "{project-root}/azure-ai-language-authoring"
     namespace: "com.azure.ai.language.authoring"
-    service-name: Authoring
+    service-name: "Authoring"
     partial-update: true
     service-versions:
       - "2022-05-15-preview"
+    namer: true
 ```
 
 A few dev options are reserved for developer:
