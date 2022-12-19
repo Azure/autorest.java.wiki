@@ -1,4 +1,4 @@
-Generated at 2022-12-18T19:33:11.828304
+Generated at 2022-12-19T19:33:16.561003
 
 ## Success (211)
 <details>
@@ -325,8 +325,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.655 s
-[INFO] Finished at: 2022-12-18T18:14:18Z
+[INFO] Total time:  3.711 s
+[INFO] Finished at: 2022-12-19T18:13:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[533,11] cannot find symbol
@@ -545,7 +545,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [IOsmamPolicy, Device, Application, AndroidMamPolicy, FlaggedUser, GroupItem, Location, OperationResult, WipeDeviceOperationResult, FlaggedEnrolledApp]
+info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, IOsmamPolicy, Application, OperationResult, FlaggedUser, GroupItem, Device, WipeDeviceOperationResult, Location, FlaggedEnrolledApp]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:484)
@@ -607,8 +607,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.350 s
-[INFO] Finished at: 2022-12-18T18:45:01Z
+[INFO] Total time:  2.495 s
+[INFO] Finished at: 2022-12-19T18:44:54Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -787,8 +787,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.481 s
-[INFO] Finished at: 2022-12-18T18:45:23Z
+[INFO] Total time:  5.986 s
+[INFO] Finished at: 2022-12-19T18:45:17Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-keyvault: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-keyvault/src/test/java/com/azure/resourcemanager/keyvault/generated/SecretPatchPropertiesTests.java:[24,33] no suitable constructor found for Long(no arguments)
@@ -1110,8 +1110,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  8.599 s
-[INFO] Finished at: 2022-12-18T18:55:00Z
+[INFO] Total time:  8.296 s
+[INFO] Finished at: 2022-12-19T18:55:02Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-monitor: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListMockTests.java:[67,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
@@ -1276,8 +1276,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  20.780 s
-[INFO] Finished at: 2022-12-18T18:58:21Z
+[INFO] Total time:  20.847 s
+[INFO] Finished at: 2022-12-19T18:58:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1372,8 +1372,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.856 s
-[INFO] Finished at: 2022-12-18T19:14:10Z
+[INFO] Total time:  9.582 s
+[INFO] Finished at: 2022-12-19T19:14:21Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
@@ -1423,11 +1423,11 @@ info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/run
 info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
 fatal   | [object Object]
+fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
-fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
 warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
 warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -1549,14 +1549,12 @@ error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must b
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
-warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -1573,6 +1571,8 @@ error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
+warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -1589,7 +1589,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ClientGroupMembersCount, MachineGroup, Machine, Port, MapResponse, ClientGroupMember, Connection, Liveness, Process, ClientGroup, MachinesSummary]
+info    | FluentMapper | Add Inner to response types: [Process, ClientGroupMembersCount, Port, ClientGroupMember, Machine, MapResponse, MachinesSummary, MachineGroup, Liveness, Connection, ClientGroup]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
@@ -1672,8 +1672,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  11.525 s
-[INFO] Finished at: 2022-12-18T19:21:24Z
+[INFO] Total time:  11.355 s
+[INFO] Finished at: 2022-12-19T19:21:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1791,8 +1791,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.947 s
-[INFO] Finished at: 2022-12-18T19:27:33Z
+[INFO] Total time:  6.150 s
+[INFO] Finished at: 2022-12-19T19:27:37Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackageUpdateParametersTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
@@ -1967,7 +1967,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Profile, TrafficManagerGeographicHierarchy, HeatMapModel, Endpoint, TrafficManagerNameAvailability, DeleteOperationResult, UserMetricsModel]
+info    | FluentMapper | Add Inner to response types: [HeatMapModel, TrafficManagerGeographicHierarchy, Profile, TrafficManagerNameAvailability, Endpoint, UserMetricsModel, DeleteOperationResult]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProfileInner', caused by key 'expectedStatusCodeRanges'
 warning | JavaPackage | Skip unit test for model 'ProfileProperties', caused by key 'expectedStatusCodeRanges'
