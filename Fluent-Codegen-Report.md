@@ -1,8 +1,8 @@
-Generated at 2023-01-05T03:42:47.555529
+Generated at 2023-01-05T19:35:48.620486
 
-## Success (213)
+## Success (215)
 <details>
-<summary>RP count: 213</summary>
+<summary>RP count: 215</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -134,6 +134,7 @@ Generated at 2023-01-05T03:42:47.555529
 - migrate
 - mixedreality
 - mobilenetwork
+- monitor
 - msi
 - mysql
 - netapp
@@ -180,6 +181,7 @@ Generated at 2023-01-05T03:42:47.555529
 - security
 - securityandcompliance
 - securitydevops
+- securityinsights
 - serialconsole
 - servicebus
 - servicefabric
@@ -221,12 +223,10 @@ Generated at 2023-01-05T03:42:47.555529
 
 ## Failure at Codegen (0)
 
-## Failure at Build (7)
+## Failure at Build (5)
 - azurestackhci
 - iotspaces
-- monitor
 - network
-- securityinsights
 - sql
 - testbase
 
@@ -326,8 +326,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.447 s
-[INFO] Finished at: 2023-01-05T02:17:37Z
+[INFO] Total time:  3.561 s
+[INFO] Finished at: 2023-01-05T18:16:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[533,11] cannot find symbol
@@ -608,8 +608,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.458 s
-[INFO] Finished at: 2023-01-05T02:50:18Z
+[INFO] Total time:  2.126 s
+[INFO] Finished at: 2023-01-05T18:47:14Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -694,225 +694,6 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
-<summary>monitor</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-monitor >-------
-[INFO] Building Microsoft Azure SDK for Monitor Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-monitor ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-monitor ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 475 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/main/java/com/azure/resourcemanager/monitor/models/MetricClass.java: Some input files use or override a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/main/java/com/azure/resourcemanager/monitor/models/MetricClass.java: Recompile with -Xlint:deprecation for details.
-[INFO] 
-[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-monitor ---
-[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/samples added.
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-monitor ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 1 resource
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-monitor ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 413 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/target/test-classes
-[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListMockTests.java:[65,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitorsOperationsListMockTests.java:[64,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsDeleteByResourceGroupWithResponseMockTests.java:[63,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListByNameWithResponseMockTests.java:[67,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsListByResourceGroupMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsGetByResourceGroupWithResponseMockTests.java:[69,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricDefinitionsListMockTests.java:[74,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesGetByResourceGroupWithResponseMockTests.java:[70,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRuleIncidentsListByAlertRuleMockTests.java:[67,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsListMockTests.java:[66,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetByResourceGroupWithResponseMockTests.java:[67,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesGetByResourceGroupWithResponseMockTests.java:[70,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopeOperationStatusGetByResourceGroupWithResponseMockTests.java:[67,102] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsDeleteByResourceGroupWithResponseMockTests.java:[65,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesListMockTests.java:[65,110] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsGetByResourceGroupWithResponseMockTests.java:[70,90] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesDeleteWithResponseMockTests.java:[63,93] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/BaselinesListMockTests.java:[79,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsGetByResourceGroupWithResponseMockTests.java:[71,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesGetWithResponseMockTests.java:[70,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListWithResponseMockTests.java:[66,114] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsGetWithResponseMockTests.java:[71,80] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListByResourceGroupMockTests.java:[68,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesGetWithResponseMockTests.java:[66,112] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsDeleteByResourceGroupWithResponseMockTests.java:[63,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/VMInsightsGetOnboardingStatusWithResponseMockTests.java:[68,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesDeleteMockTests.java:[62,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesDeleteMockTests.java:[66,87] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesListByResourceGroupMockTests.java:[70,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsDeleteByResourceGroupWithResponseMockTests.java:[63,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsAtActionGroupResourceLevelWithResponseMockTests.java:[70,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByResourceMockTests.java:[68,102] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesGetByResourceGroupWithResponseMockTests.java:[67,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRuleIncidentsGetWithResponseMockTests.java:[69,84] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsListMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/TenantActivityLogsListMockTests.java:[66,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsListByPrivateLinkScopeWithResponseMockTests.java:[66,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesListMockTests.java:[72,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsListMockTests.java:[69,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsDeleteByResourceGroupWithResponseMockTests.java:[63,105] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsAtResourceGroupLevelWithResponseMockTests.java:[69,93] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByRuleMockTests.java:[67,109] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsListByResourceGroupMockTests.java:[70,98] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesDeleteByResourceGroupWithResponseMockTests.java:[65,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesListByPrivateLinkScopeMockTests.java:[68,97] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListByResourceGroupMockTests.java:[68,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/OperationsListWithResponseMockTests.java:[66,99] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesListMockTests.java:[68,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/EventCategoriesListMockTests.java:[66,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesGetWithResponseMockTests.java:[70,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsGetByResourceGroupWithResponseMockTests.java:[69,82] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesListMockTests.java:[66,96] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsListMockTests.java:[69,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsDeleteByResourceGroupWithResponseMockTests.java:[65,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsDeleteByResourceGroupWithResponseMockTests.java:[65,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesListByResourceGroupMockTests.java:[70,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsWithResponseMockTests.java:[67,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesListMockTests.java:[68,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsListByResourceGroupMockTests.java:[69,97] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PredictiveMetricsGetWithResponseMockTests.java:[75,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByDataCollectionEndpointMockTests.java:[70,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesGetWithResponseMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListByResourceGroupMockTests.java:[68,105] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsGetByResourceGroupWithResponseMockTests.java:[71,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsEnableReceiverWithResponseMockTests.java:[67,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesListByPrivateLinkScopeWithResponseMockTests.java:[66,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsGetWithResponseMockTests.java:[69,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsListByResourceGroupMockTests.java:[70,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogsListMockTests.java:[69,90] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesGetByResourceGroupWithResponseMockTests.java:[74,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricNamespacesListMockTests.java:[69,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsGetWithResponseMockTests.java:[67,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsDeleteMockTests.java:[66,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsListMockTests.java:[67,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesListByResourceGroupMockTests.java:[72,111] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[INFO] 80 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.678 s
-[INFO] Finished at: 2023-01-05T03:01:04Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-monitor: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListMockTests.java:[65,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitorsOperationsListMockTests.java:[64,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsDeleteByResourceGroupWithResponseMockTests.java:[63,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListByNameWithResponseMockTests.java:[67,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsListByResourceGroupMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsGetByResourceGroupWithResponseMockTests.java:[69,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricDefinitionsListMockTests.java:[74,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesGetByResourceGroupWithResponseMockTests.java:[70,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRuleIncidentsListByAlertRuleMockTests.java:[67,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsListMockTests.java:[66,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetByResourceGroupWithResponseMockTests.java:[67,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesGetByResourceGroupWithResponseMockTests.java:[70,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopeOperationStatusGetByResourceGroupWithResponseMockTests.java:[67,102] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsDeleteByResourceGroupWithResponseMockTests.java:[65,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesListMockTests.java:[65,110] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsGetByResourceGroupWithResponseMockTests.java:[70,90] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesDeleteWithResponseMockTests.java:[63,93] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/BaselinesListMockTests.java:[79,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsGetByResourceGroupWithResponseMockTests.java:[71,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesGetWithResponseMockTests.java:[70,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsStatusListWithResponseMockTests.java:[66,114] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsGetWithResponseMockTests.java:[71,80] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListMockTests.java:[67,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListByResourceGroupMockTests.java:[68,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesGetWithResponseMockTests.java:[66,112] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsDeleteByResourceGroupWithResponseMockTests.java:[63,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/VMInsightsGetOnboardingStatusWithResponseMockTests.java:[68,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesDeleteMockTests.java:[62,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesDeleteMockTests.java:[66,87] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesListByResourceGroupMockTests.java:[70,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsDeleteByResourceGroupWithResponseMockTests.java:[63,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsAtActionGroupResourceLevelWithResponseMockTests.java:[70,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByResourceMockTests.java:[68,102] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesGetByResourceGroupWithResponseMockTests.java:[67,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRuleIncidentsGetWithResponseMockTests.java:[69,84] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsListMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/TenantActivityLogsListMockTests.java:[66,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsListByPrivateLinkScopeWithResponseMockTests.java:[66,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesDeleteByResourceGroupWithResponseMockTests.java:[63,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesListMockTests.java:[72,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsListMockTests.java:[69,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsDeleteByResourceGroupWithResponseMockTests.java:[63,105] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsAtResourceGroupLevelWithResponseMockTests.java:[69,93] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByRuleMockTests.java:[67,109] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsListByResourceGroupMockTests.java:[70,98] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesDeleteByResourceGroupWithResponseMockTests.java:[65,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesListByPrivateLinkScopeMockTests.java:[68,97] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MonitoringAccountsListByResourceGroupMockTests.java:[68,104] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/OperationsListWithResponseMockTests.java:[66,99] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesListMockTests.java:[68,95] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/EventCategoriesListMockTests.java:[66,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopedResourcesGetWithResponseMockTests.java:[70,79] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsGetByResourceGroupWithResponseMockTests.java:[69,82] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsCategoriesListMockTests.java:[66,96] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsListMockTests.java:[69,83] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsDeleteByResourceGroupWithResponseMockTests.java:[65,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsDeleteByResourceGroupWithResponseMockTests.java:[65,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkScopesListByResourceGroupMockTests.java:[70,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsGetTestNotificationsWithResponseMockTests.java:[67,107] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRulesListMockTests.java:[68,81] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricAlertsListByResourceGroupMockTests.java:[69,97] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PredictiveMetricsGetWithResponseMockTests.java:[75,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsListByDataCollectionEndpointMockTests.java:[70,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AlertRulesListMockTests.java:[67,94] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/LogProfilesGetWithResponseMockTests.java:[67,103] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogAlertsListByResourceGroupMockTests.java:[68,105] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionEndpointsGetByResourceGroupWithResponseMockTests.java:[71,92] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsEnableReceiverWithResponseMockTests.java:[67,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateLinkResourcesListByPrivateLinkScopeWithResponseMockTests.java:[66,101] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DataCollectionRuleAssociationsGetWithResponseMockTests.java:[69,89] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/AutoscaleSettingsListByResourceGroupMockTests.java:[70,100] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActivityLogsListMockTests.java:[69,90] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesGetByResourceGroupWithResponseMockTests.java:[74,86] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/MetricNamespacesListMockTests.java:[69,113] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/DiagnosticSettingsOperationsGetWithResponseMockTests.java:[67,108] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/PrivateEndpointConnectionsDeleteMockTests.java:[66,85] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ActionGroupsListMockTests.java:[67,88] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/test/java/com/azure/resourcemanager/monitor/generated/ScheduledQueryRulesListByResourceGroupMockTests.java:[72,111] incompatible types: com.azure.resourcemanager.monitor.models.Context cannot be converted to com.azure.core.util.Context
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
 <summary>network</summary>
 
 **stdout**
@@ -946,27 +727,27 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[57,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[56,9] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[58,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[57,13] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[65,23] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[64,23] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[57,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[56,9] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[58,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[57,13] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[65,23] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[64,23] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[56,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[55,9] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[57,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[56,13] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[64,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[63,9] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[59,9] reference to NetworkManager is ambiguous
   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
@@ -979,31 +760,31 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  23.236 s
-[INFO] Finished at: 2023-01-05T03:04:50Z
+[INFO] Total time:  20.247 s
+[INFO] Finished at: 2023-01-05T19:00:39Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[18,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[57,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[56,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[58,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[57,13] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[65,23] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[64,23] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[57,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[56,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[58,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[57,13] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[65,23] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[64,23] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[56,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[55,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[57,13] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[56,13] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[64,9] reference to NetworkManager is ambiguous
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[63,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[59,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
@@ -1011,84 +792,6 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[67,9] reference to NetworkManager is ambiguous
 [ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>securityinsights</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-securityinsights >--
-[INFO] Building Microsoft Azure SDK for SecurityInsights Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-securityinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-securityinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 777 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java: Some input files use or override a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java: Recompile with -Xlint:deprecation for details.
-[INFO] 
-[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-securityinsights ---
-[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/samples added.
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-securityinsights ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 1 resource
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-securityinsights ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 617 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/test-classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[71,75] reference to Context is ambiguous
-  both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[82,33] reference to Context is ambiguous
-  both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[72,92] reference to Context is ambiguous
-  both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[88,33] reference to Context is ambiguous
-  both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[INFO] 6 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.938 s
-[INFO] Finished at: 2023-01-05T03:21:54Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.core.util.Context
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[71,75] reference to Context is ambiguous
-[ERROR]   both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetRecommendationsListWithResponseMockTests.java:[82,33] reference to Context is ambiguous
-[ERROR]   both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[72,92] reference to Context is ambiguous
-[ERROR]   both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/test/java/com/azure/resourcemanager/securityinsights/generated/GetsSingleRecommendationWithResponseMockTests.java:[88,33] reference to Context is ambiguous
-[ERROR]   both class com.azure.core.util.Context in com.azure.core.util and class com.azure.resourcemanager.securityinsights.models.Context in com.azure.resourcemanager.securityinsights.models match
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -1225,15 +928,9 @@ warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
-warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -1250,8 +947,14 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
 warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
@@ -1292,7 +995,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Connection, MachineGroup, Machine, ClientGroupMember, Liveness, Process, MapResponse, MachinesSummary, Port, ClientGroup, ClientGroupMembersCount]
+info    | FluentMapper | Add Inner to response types: [MachinesSummary, Liveness, MapResponse, ClientGroupMembersCount, Port, MachineGroup, ClientGroupMember, ClientGroup, Connection, Machine, Process]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
@@ -1375,8 +1078,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  13.333 s
-[INFO] Finished at: 2023-01-05T03:29:36Z
+[INFO] Total time:  11.814 s
+[INFO] Finished at: 2023-01-05T19:23:36Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1494,8 +1197,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.706 s
-[INFO] Finished at: 2023-01-05T03:36:17Z
+[INFO] Total time:  6.094 s
+[INFO] Finished at: 2023-01-05T19:29:47Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackageUpdateParametersTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
@@ -1733,7 +1436,7 @@ java.lang.NumberFormatException: For input string: "shwankixzbinje"
 	at java.base/java.lang.Double.parseDouble(Double.java:543)
 	at com.azure.autorest.model.clientmodel.PrimitiveType.lambda$static$2(PrimitiveType.java:34)
 	at com.azure.autorest.model.clientmodel.PrimitiveType.defaultValueExpression(PrimitiveType.java:142)
-	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:192)
+	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:194)
 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:195)
 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1655)
 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
@@ -1741,7 +1444,7 @@ java.lang.NumberFormatException: For input string: "shwankixzbinje"
 	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
 	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
-	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:229)
+	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:231)
 	at com.azure.autorest.fluent.template.FluentExampleTemplate.lambda$generateExampleMethod$6(FluentExampleTemplate.java:102)
 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:195)
 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1655)
