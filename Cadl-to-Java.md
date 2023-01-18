@@ -127,6 +127,29 @@ Nullable could be handled differently in Patch model for "application/merge-patc
 
 The default value is for service (when the parameter or property is not provided, service takes that value), SDK does not use it.
 
+## Union
+
+Union is supported as input.
+
+`input: string | string[]` maps to classes
+```java
+public abstract class InputModelBase {
+    protected InputModelBase()
+}
+
+@Immutable
+public final class StringInputModel extends InputModelBase {
+    public StringInputModel(String value)
+    @JsonValue public String getValue()
+}
+
+@Immutable
+public final class StringListInputModel extends InputModelBase {
+    public StringListInputModel(List<String> value)
+    @JsonValue public List<String> getValue()
+}
+```
+
 ## `@visibility`
 
 If a property has `@visibility` decorator but without `write` in it, it is read-only.
