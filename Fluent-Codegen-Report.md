@@ -1,4 +1,4 @@
-Generated at 2023-01-24T19:55:10.255037
+Generated at 2023-01-25T19:53:51.005055
 
 ## Success (216)
 <details>
@@ -325,8 +325,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.357 s
-[INFO] Finished at: 2023-01-24T18:16:34Z
+[INFO] Total time:  4.400 s
+[INFO] Finished at: 2023-01-25T18:16:16Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[533,11] cannot find symbol
@@ -516,7 +516,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [WipeDeviceOperationResult, FlaggedUser, OperationResult, AndroidMamPolicy, Device, IOsmamPolicy, Application, GroupItem, Location, FlaggedEnrolledApp]
+info    | FluentMapper | Add Inner to response types: [IOsmamPolicy, WipeDeviceOperationResult, FlaggedUser, Device, Application, OperationResult, Location, AndroidMamPolicy, GroupItem, FlaggedEnrolledApp]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:539)
@@ -578,8 +578,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.802 s
-[INFO] Finished at: 2023-01-24T18:55:04Z
+[INFO] Total time:  2.660 s
+[INFO] Finished at: 2023-01-25T18:54:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -728,8 +728,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  25.633 s
-[INFO] Finished at: 2023-01-24T19:11:56Z
+[INFO] Total time:  26.698 s
+[INFO] Finished at: 2023-01-25T19:10:35Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -815,8 +815,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.518 s
-[INFO] Finished at: 2023-01-24T19:25:02Z
+[INFO] Total time:  5.116 s
+[INFO] Finished at: 2023-01-25T19:23:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-reservations: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-reservations/src/samples/java/com/azure/resourcemanager/reservations/generated/ReturnPostSamples.java:[23,23] <identifier> expected
@@ -852,22 +852,223 @@ info    |    Loading local AutoRest extension '@autorest/java' (/home/runner/wor
 info    |    Installing AutoRest extension '@microsoft.azure/classic-openapi-validator' (~1.1.5 -> 1.1.13)
 info    |    Installed AutoRest extension '@microsoft.azure/classic-openapi-validator' (~1.1.5->1.1.13)
 info    |    Installing AutoRest extension '@microsoft.azure/openapi-validator' (~1.7.0 -> 1.7.0)
-error   |   Error: Package '@microsoft.azure/openapi-validator' - '1.7.0' failed to install:
-  Failed to install package 'https://registry.npmjs.org/@microsoft.azure/openapi-validator/-/openapi-validator-1.7.0.tgz' -- Error: Process Failed.
-
-Installation logs: 
-
-  | warning: package.json: No license field
-  | info: No lockfile found.
-  | info:  Step: Resolving packages
-  | warning: https://registry.npmjs.org/ > json-refs > path-loader > superagent@7.1.6: Please downgrade to v7.1.5 if you need IE/ActiveXObject support OR upgrade to v8.0.0 as we no longer support IE and published an incorrect patch version (see https://github.com/visionmedia/superagent/issues/1731)
-  | info:  Step: Fetching packages
-  | error: @apidevtools/json-schema-ref-parser@9.1.1: The engine "node" is incompatible with this module. Expected version ">= 17". Got "16.19.0"
-  | error: Found incompatible module.
-  | info: Visit https://yarnpkg.com/en/docs/cli/add for documentation about this command.
-
+info    |    Installed AutoRest extension '@microsoft.azure/openapi-validator' (~1.7.0->1.7.0)
+info    |    Installing AutoRest extension 'oav' (~0.4.20 -> 0.4.70)
+info    |    Installed AutoRest extension 'oav' (~0.4.20->0.4.70)
+info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
+info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
+fatal   | [object Object]
+fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
+warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
+warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
+warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1672:5
+warning | PreCheck/SchemaMissingType | The schema 'PortReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1695:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineReferenceWithHints' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1728:5
+warning | PreCheck/SchemaMissingType | The schema 'ClientGroupReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1756:5
+warning | PreCheck/SchemaMissingType | The schema 'CoreResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1765:5
+warning | PreCheck/SchemaMissingType | The schema 'Machine' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1794:5
+warning | PreCheck/SchemaMissingType | The schema 'Process' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1874:5
+warning | PreCheck/SchemaMissingType | The schema 'Port' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1957:5
+warning | PreCheck/SchemaMissingType | The schema 'ClientGroup' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1996:5
+warning | PreCheck/SchemaMissingType | The schema 'ClientGroupMember' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2021:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineGroup' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2053:5
+warning | PreCheck/SchemaMissingType | The schema 'Summary' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2111:5
+warning | PreCheck/SchemaMissingType | The schema 'MachinesSummary' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2119:5
+warning | PreCheck/SchemaMissingType | The schema 'Relationship' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2133:5
+warning | PreCheck/SchemaMissingType | The schema 'Connection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2155:5
+warning | PreCheck/SchemaMissingType | The schema 'Acceptor' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2170:5
+warning | PreCheck/SchemaMissingType | The schema 'RelationshipProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2477:5
+warning | PreCheck/SchemaMissingType | The schema 'ConnectionProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2504:5
+warning | PreCheck/SchemaMissingType | The schema 'AcceptorProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2522:5
+warning | PreCheck/SchemaMissingType | The schema 'Ipv4NetworkInterface' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2549:5
+warning | PreCheck/SchemaMissingType | The schema 'Ipv6NetworkInterface' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2566:5
+warning | PreCheck/SchemaMissingType | The schema 'NetworkConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2578:5
+warning | PreCheck/SchemaMissingType | The schema 'AgentConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2628:5
+warning | PreCheck/SchemaMissingType | The schema 'Timezone' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2661:5
+warning | PreCheck/SchemaMissingType | The schema 'OperatingSystemConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2670:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineResourcesConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2692:5
+warning | PreCheck/SchemaMissingType | The schema 'VirtualMachineConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2716:5
+warning | PreCheck/SchemaMissingType | The schema 'HypervisorConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2737:5
+warning | PreCheck/SchemaMissingType | The schema 'HostingConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2750:5
+warning | PreCheck/SchemaMissingType | The schema 'AzureHostingConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2773:5
+warning | PreCheck/SchemaMissingType | The schema 'AzureCloudServiceConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2836:5
+warning | PreCheck/SchemaMissingType | The schema 'AzureVmScaleSetConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2870:5
+warning | PreCheck/SchemaMissingType | The schema 'AzureServiceFabricClusterConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2891:5
+warning | PreCheck/SchemaMissingType | The schema 'ImageConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2904:5
+warning | PreCheck/SchemaMissingType | The schema 'ProcessUser' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2925:5
+warning | PreCheck/SchemaMissingType | The schema 'ProcessDetails' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2938:5
+warning | PreCheck/SchemaMissingType | The schema 'ProcessHostedService' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3005:5
+warning | PreCheck/SchemaMissingType | The schema 'ProcessHostingConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3018:5
+warning | PreCheck/SchemaMissingType | The schema 'AzureProcessHostingConfiguration' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3041:5
+warning | PreCheck/SchemaMissingType | The schema 'SingleMachineDependencyMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3180:5
+warning | PreCheck/SchemaMissingType | The schema 'MultipleMachinesMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3198:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineListMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3212:5
+warning | PreCheck/SchemaMissingType | The schema 'MachineGroupMapRequest' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3233:5
+warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+warning | PreCheck/PropertyRedeclarationWarning | Schema 'MachineGroup' has a property 'etag' that is already declared the parent schema 'CoreResource' but isn't significantly different. The property has been removed from MachineGroup
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'generatemap' in:'Maps_Generate'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
+warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
+error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
+error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
+warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:332:13
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention for Operation Ids, the noun 'Machines' should not appear after the underscore. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
+warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1778:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2142:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: provider
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2754:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:2761:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: provider
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3022:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
+error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
+warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
+warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3206:9
+info    | FluentNamer | Load fluent settings
+info    | FluentNamer | Transform code model
+info    | SchemaNameNormalization | Override default name, from 'userName' to 'username'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'CoreResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'Relationship'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ClientGroupMember'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'Summary'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponse' to 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'Resource'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | FluentGen | Read YAML
+info    | FluentGen | Map code model to client model
+info    | FluentMapper | Add Inner to response types: [Port, ClientGroupMember, Liveness, MachinesSummary, MapResponse, Process, ClientGroup, ClientGroupMembersCount, Connection, Machine, MachineGroup]
+info    | FluentGen | Java template for client model
+warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
+warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
+warning | JavaPackage | Skip unit test for model 'ProcessDetails', caused by key 'persistentKey'
+info    | FluentGen | Process for Fluent Lite, SDK integration disabled
+info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesGetGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesGetLivenessGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesListConnectionsGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesListProcessesGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesListPortsGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesListMachineGroupMembershipGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesProcessesGetGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesProcessesGetLivenessGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesProcessesListAcceptingPortsGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesProcessesListConnectionsGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesPortsGetGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesPortsGetLivenessGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesPortsListAcceptingProcessesGet'
+info    | ExampleParser | Parse collection method example 'SMMachinesPortsListConnectionsGet'
+info    | ExampleParser | Parse collection method example 'SMClientGroupsGetGet'
+info    | ExampleParser | Parse collection method example 'SMClientGroupsGetMembersCountGet'
+info    | ExampleParser | Parse collection method example 'SMClientGroupsListMembersGet'
+info    | ExampleParser | Parse collection method example 'SMMapsGenerateMachineGroupDependencyPost'
+info    | ExampleParser | Parse collection method example 'SMMapsGenerateMachineListDependencyPost'
+info    | ExampleParser | Parse collection method example 'SMMapsGenerateSingleMachineDependencyPost'
+info    | ExampleParser | Parse collection method example 'SMSummariesGetMachinesGet'
+info    | ExampleParser | Parse collection method example 'SMMachineGroupsListByWorkspaceGet'
+info    | ExampleParser | Parse collection method example 'SMMachineGroupsCreatePost'
+info    | ExampleParser | Parse collection method example 'SMMachineGroupsGetGet'
+info    | ExampleParser | Parse collection method example 'SMMachineGroupsUpdatePut'
+info    | ExampleParser | Parse collection method example 'SMMachineGroupsDeleteDelete'
+warning | MockUnitTestParser | Skip unit test for method 'listProcesses', caused by key 'persistentKey'
+warning | MockUnitTestParser | Skip unit test for method 'getWithResponse', caused by key 'persistentKey'
+warning | MockUnitTestParser | Skip unit test for method 'listAcceptingProcesses', caused by key 'persistentKey'
+info    | FluentGen | Write Java
+info    | JavaFormatter | Java version: 11.0.18
+info    | JavaFormatter | Java formatter enabled
+info    | FluentGen | Write Xml
+info    | FluentGen | Write Text
+fatal   | Process() cancelled due to failure 
+error   |   Error: Plugin model-validator reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-fatal   | Failed to install extension '@microsoft.azure/openapi-validator' (~1.7.0)
 
 ```
 **stderr**
@@ -905,8 +1106,8 @@ fatal   | Failed to install extension '@microsoft.azure/openapi-validator' (~1.7
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  15.377 s
-[INFO] Finished at: 2023-01-24T19:39:52Z
+[INFO] Total time:  14.676 s
+[INFO] Finished at: 2023-01-25T19:38:42Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1024,7 +1225,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [HeatMapModel, UserMetricsModel, TrafficManagerNameAvailability, Profile, Endpoint, DeleteOperationResult, TrafficManagerGeographicHierarchy]
+info    | FluentMapper | Add Inner to response types: [DeleteOperationResult, TrafficManagerNameAvailability, Profile, HeatMapModel, Endpoint, UserMetricsModel, TrafficManagerGeographicHierarchy]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProfileInner', caused by key 'expectedStatusCodeRanges'
 warning | JavaPackage | Skip unit test for model 'ProfileProperties', caused by key 'expectedStatusCodeRanges'
