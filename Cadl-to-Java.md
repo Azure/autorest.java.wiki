@@ -242,7 +242,7 @@ Therefore, at present, any status code same or larger and 400 is treated as unex
 
 ## Convenience API and models
 
-Service uses decorator `@convenienceAPI` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
+Service uses decorator `@convenientAPI` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
 
 The operation would have.
 ```yaml
@@ -255,10 +255,10 @@ convenienceApi:
 And all related models (object and enum) would be annotated with usage.
 ```yaml
 usage:
-  - convenience-method
+  - convenience-api
 ```
 
-And only those models having `convenience-method` in `usage` would be generated as Java file.
+And only those models having `convenience-api` in `usage` would be generated as Java file.
 
 Model used as response body of pageable operation is generated in `implementation/models` package, as the class does not need to be accessed by user.
 
@@ -275,17 +275,18 @@ options:
     emitter-output-dir: "{project-root}/azure-ai-language-authoring"
     namespace: "com.azure.ai.language.authoring"
     service-name: "Authoring"
-    partial-update: true
+    partial-update: false
     service-versions:
       - "2022-05-15-preview"
-    namer: true
+    namer: false
+    generate-samples: true
+    generate-tests: true
 ```
 
 A few dev options are reserved for developer:
 ```yaml
     dev-options:
       generate-code-model: true
-      generate-convenience-apis: true
 ```
 
 ## Client and operation group
