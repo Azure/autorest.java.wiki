@@ -247,7 +247,9 @@ Service uses decorator `@convenienceAPI` from [@azure-tools/cadl-dpg](https://gi
 The operation would have.
 ```yaml
 convenienceApi:
-  name: <convenience-api-name>
+  language:
+    default:
+      name: <convenience-api-name>
 ```
 
 And all related models (object and enum) would be annotated with usage.
