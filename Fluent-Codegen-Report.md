@@ -1,8 +1,8 @@
-Generated at 2023-02-19T19:39:39.986185
+Generated at 2023-02-20T19:35:35.936464
 
-## Success (216)
+## Success (217)
 <details>
-<summary>RP count: 216</summary>
+<summary>RP count: 217</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -129,6 +129,7 @@ Generated at 2023-02-19T19:39:39.986185
 - marketplacecatalog
 - marketplacenotifications
 - marketplaceordering
+- mediaservices
 - migrate
 - mixedreality
 - mobilenetwork
@@ -224,11 +225,10 @@ Generated at 2023-02-19T19:39:39.986185
 
 ## Failure at Codegen (0)
 
-## Failure at Build (7)
+## Failure at Build (6)
 - automation
 - azurestackhci
 - iotspaces
-- mediaservices
 - network
 - portalservices
 - sql
@@ -308,8 +308,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.127 s
-[INFO] Finished at: 2023-02-19T18:12:43Z
+[INFO] Total time:  6.548 s
+[INFO] Finished at: 2023-02-20T18:12:04Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-automation: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/DscConfigurationsClientImpl.java:[1410,19] incompatible types: com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>> cannot be converted to com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>
@@ -378,8 +378,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.754 s
-[INFO] Finished at: 2023-02-19T18:14:47Z
+[INFO] Total time:  3.726 s
+[INFO] Finished at: 2023-02-20T18:14:04Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[533,11] cannot find symbol
@@ -569,7 +569,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [WipeDeviceOperationResult, Location, Device, FlaggedEnrolledApp, GroupItem, IOsmamPolicy, AndroidMamPolicy, FlaggedUser, OperationResult, Application]
+info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, IOsmamPolicy, FlaggedEnrolledApp, Location, Application, GroupItem, WipeDeviceOperationResult, FlaggedUser, OperationResult, Device]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:539)
@@ -632,7 +632,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
 [INFO] Total time:  2.342 s
-[INFO] Finished at: 2023-02-19T18:46:40Z
+[INFO] Finished at: 2023-02-20T18:44:48Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -674,267 +674,6 @@ error   |   Error: [Exception] No input files provided.
 
 Use --help to get help information or see https://aka.ms/autorest/cli for additional documentation
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>mediaservices</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-mediaservices >----
-[INFO] Building Microsoft Azure SDK for MediaServices Management 1.0.0-beta.1
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-mediaservices ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-mediaservices ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 471 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/target/classes
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2891,37] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2892,37] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2888,35] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2888,61] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2900,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2901,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2902,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2903,28] cannot find symbol
-  symbol:   method getT2()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2972,25] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2973,25] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2969,23] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2969,49] cannot find symbol
-  symbol:   class LiveEventGetStatusResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3131,37] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3132,37] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3128,35] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3128,67] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3140,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3141,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3142,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3143,28] cannot find symbol
-  symbol:   method getT2()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3212,25] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3213,25] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3209,23] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3209,55] cannot find symbol
-  symbol:   class LiveEventGetStreamEventsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3372,41] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3373,41] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3368,35] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3368,76] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3381,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3382,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3383,28] cannot find symbol
-  symbol:   method getT1()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3384,28] cannot find symbol
-  symbol:   method getT2()
-  location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3453,25] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3454,25] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3450,23] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3450,64] cannot find symbol
-  symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-  location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[INFO] 36 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.311 s
-[INFO] Finished at: 2023-02-19T18:55:17Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-mediaservices: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2891,37] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2892,37] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2888,35] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2888,61] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2900,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2901,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2902,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2903,28] cannot find symbol
-[ERROR]   symbol:   method getT2()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2972,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2973,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2969,23] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[2969,49] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStatusResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3131,37] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3132,37] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3128,35] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3128,67] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3140,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3141,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3142,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3143,28] cannot find symbol
-[ERROR]   symbol:   method getT2()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3212,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3213,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3209,23] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3209,55] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetStreamEventsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3372,41] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3373,41] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3368,35] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3368,76] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3381,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3382,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3383,28] cannot find symbol
-[ERROR]   symbol:   method getT1()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3384,28] cannot find symbol
-[ERROR]   symbol:   method getT2()
-[ERROR]   location: variable res of type java.lang.Object
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3453,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3454,25] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3450,23] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-mediaservices/src/main/java/com/azure/resourcemanager/mediaservices/implementation/LiveEventsClientImpl.java:[3450,64] cannot find symbol
-[ERROR]   symbol:   class LiveEventGetTrackIngestHeartbeatsResult
-[ERROR]   location: class com.azure.resourcemanager.mediaservices.implementation.LiveEventsClientImpl
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -1005,7 +744,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-network ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1852 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
+[INFO] Compiling 1849 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
@@ -1042,8 +781,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  21.958 s
-[INFO] Finished at: 2023-02-19T19:00:57Z
+[INFO] Total time:  20.497 s
+[INFO] Finished at: 2023-02-20T18:58:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1116,8 +855,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.543 s
-[INFO] Finished at: 2023-02-19T19:05:38Z
+[INFO] Total time:  2.496 s
+[INFO] Finished at: 2023-02-20T19:03:09Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-portalservices: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-portalservices/src/main/java/module-info.java:[10,60] package is empty or does not exist: com.azure.resourcemanager.portalservices.fluent.models
@@ -1159,11 +898,11 @@ info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/run
 info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
 info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
 fatal   | [object Object]
-fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
 warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1606:5
 warning | PreCheck/SchemaMissingType | The schema 'ResourceReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1627:5
+fatal   | Failed validating: 'file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json', error encountered: TypeError: Cannot read properties of undefined (reading 'properties')
 warning | PreCheck/SchemaMissingType | The schema 'MachineReference' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1663:5
 warning | PreCheck/SchemaMissingType | The schema 'ProcessReference' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
@@ -1259,28 +998,28 @@ warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should
 warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
@@ -1291,8 +1030,6 @@ warning | OperationIdNounVerb/R1001/SDKViolation | Per the Noun_Verb convention 
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:971:9
 warning | PutInOperationName/R1006/SDKViolation | 'PUT' operation 'MachineGroups_Update' should use method name 'Create'. Note: If you have already shipped an SDK on top of this spec, fixing this warning may introduce a breaking change.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1515:9
-warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1645:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
@@ -1309,6 +1046,8 @@ error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3029:9
 error   | XmsEnumValidation/R2018/SDKViolation | The enum types should have x-ms-enum type extension set with appropriate options. Property name: kind
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3166:9
+warning | PreviewVersionOverOneYear/R4024/SDKViolation | The API version:2015-11-01-preview having been in a preview state over one year , please move it to GA or retire.
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:6:5
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:3140:9
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: filterProcesses
@@ -1325,7 +1064,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Liveness, MachineGroup, ClientGroupMembersCount, ClientGroup, ClientGroupMember, Machine, Process, Port, MachinesSummary, MapResponse, Connection]
+info    | FluentMapper | Add Inner to response types: [Machine, ClientGroup, ClientGroupMembersCount, ClientGroupMember, MachinesSummary, Process, Connection, MapResponse, MachineGroup, Liveness, Port]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
@@ -1358,9 +1097,9 @@ info    | ExampleParser | Parse collection method example 'SMMachineGroupsCreate
 info    | ExampleParser | Parse collection method example 'SMMachineGroupsGetGet'
 info    | ExampleParser | Parse collection method example 'SMMachineGroupsUpdatePut'
 info    | ExampleParser | Parse collection method example 'SMMachineGroupsDeleteDelete'
-warning | MockUnitTestParser | Skip unit test for method 'listProcesses', caused by key 'persistentKey'
-warning | MockUnitTestParser | Skip unit test for method 'getWithResponse', caused by key 'persistentKey'
-warning | MockUnitTestParser | Skip unit test for method 'listAcceptingProcesses', caused by key 'persistentKey'
+warning | MockTestParser | Skip unit test for method 'listProcesses', caused by key 'persistentKey'
+warning | MockTestParser | Skip unit test for method 'getWithResponse', caused by key 'persistentKey'
+warning | MockTestParser | Skip unit test for method 'listAcceptingProcesses', caused by key 'persistentKey'
 info    | FluentGen | Write Java
 info    | JavaFormatter | Java version: 11.0.18
 info    | JavaFormatter | Java formatter enabled
@@ -1406,8 +1145,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  13.712 s
-[INFO] Finished at: 2023-02-19T19:26:35Z
+[INFO] Total time:  11.619 s
+[INFO] Finished at: 2023-02-20T19:23:09Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1525,7 +1264,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [TrafficManagerNameAvailability, Endpoint, HeatMapModel, UserMetricsModel, Profile, DeleteOperationResult, TrafficManagerGeographicHierarchy]
+info    | FluentMapper | Add Inner to response types: [Endpoint, HeatMapModel, UserMetricsModel, Profile, DeleteOperationResult, TrafficManagerGeographicHierarchy, TrafficManagerNameAvailability]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProfileInner', caused by key 'expectedStatusCodeRanges'
 warning | JavaPackage | Skip unit test for model 'ProfileProperties', caused by key 'expectedStatusCodeRanges'
@@ -1574,13 +1313,13 @@ info    | ExampleParser | Parse collection method example 'HeatMap-GET-With-Null
 info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-GET'
 info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-PUT'
 info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-DELETE'
-warning | MockUnitTestParser | Skip unit test for method 'listByResourceGroup', caused by key 'expectedStatusCodeRanges'
-warning | MockUnitTestParser | Skip unit test for method 'list', caused by key 'expectedStatusCodeRanges'
-warning | MockUnitTestParser | Skip unit test for method 'getByResourceGroupWithResponse', caused by key 'expectedStatusCodeRanges'
-warning | MockUnitTestParser | Skip unit test for resource 'ProfileInner', caused by key 'expectedStatusCodeRanges'
-warning | MockUnitTestParser | Skip unit test for method 'getDefaultWithResponse', caused by key 'code'
-warning | MockUnitTestParser | Skip unit test for method 'getWithResponse', caused by key 'key'
-warning | MockUnitTestParser | Skip unit test for method 'createOrUpdateWithResponse', caused by key 'key'
+warning | MockTestParser | Skip unit test for method 'listByResourceGroup', caused by key 'expectedStatusCodeRanges'
+warning | MockTestParser | Skip unit test for method 'list', caused by key 'expectedStatusCodeRanges'
+warning | MockTestParser | Skip unit test for method 'getByResourceGroupWithResponse', caused by key 'expectedStatusCodeRanges'
+warning | MockTestParser | Skip unit test for resource 'ProfileInner', caused by key 'expectedStatusCodeRanges'
+warning | MockTestParser | Skip unit test for method 'getDefaultWithResponse', caused by key 'code'
+warning | MockTestParser | Skip unit test for method 'getWithResponse', caused by key 'key'
+warning | MockTestParser | Skip unit test for method 'createOrUpdateWithResponse', caused by key 'key'
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.NumberFormatException: For input string: "shwankixzbinje"
 java.lang.NumberFormatException: For input string: "shwankixzbinje"
 	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
