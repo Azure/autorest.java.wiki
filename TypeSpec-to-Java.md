@@ -1,35 +1,35 @@
 # Requirement
 
-DPG 1.1 requires Cadl as input, if service would like to generate models.
+DPG 2.0 requires TypeSpec as input, if service would like to generate models.
 
-Part of the reason is that Cadl supports [versioning](https://github.com/microsoft/cadl/blob/main/packages/versioning/src/versioning.ts).
-It is hard to support from OpenAPI, or from OpenAPI generated from CADL.
+Part of the reason is that TypeSpec supports [versioning](https://github.com/microsoft/typespec/blob/main/packages/versioning/src/versioning.ts).
+It is hard to support from OpenAPI, or from OpenAPI generated from TypeSpec.
 
-# Cadl
+# TypeSpec
 
-[GitHub](https://github.com/microsoft/cadl/)
+[GitHub](https://github.com/microsoft/typespec)
 
 Resources:
 - [DevOps page](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/718/Cadl)
-- [Data-plane in CADL](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-samples/data-plane)
+- [Data-plane in TypeSpec](https://github.com/Azure/typespec-azure/tree/main/packages/typespec-samples/data-plane)
 
-The Data-plane in Cadl would be used for validation during development, until we had knowledge of the first real Cadl for SDK release.
+The Data-plane in TypeSpec would be used for validation during development, until we had knowledge of the first real TypeSpec for SDK release.
 
-# Pipeline from Cadl to Java code
+# Pipeline from TypeSpec to Java code
 
-AutoRest CLI currently does not support the pipeline from Cadl to code generator.
+AutoRest CLI currently does not support the pipeline from TypeSpec to code generator.
 
-Cadl Java is integrated as plugin to Cadl compiler.
+TypeSpec Java is integrated as plugin to TypeSpec  compiler.
 
 ---
 
 # Plan (2022/07/08)
 
-## Pipeline for Cadl-Java
+## Pipeline for TypeSpec-Java
 
 The Java.emitter and the JAR of the code generator is packed into a single NPM package.
 
-1. Java.emitter first communicates with Cadl compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
+1. Java.emitter first communicates with TypeSpec compiler/rest/versioning, to generate a `code-model.yaml` for code generator.
 2. Java.emitter then executes the JAR, with necessary information.
 3. JAR of the code generator parses the `code-model.yaml` and generates Java code.
 
@@ -45,10 +45,10 @@ flowchart LR
   androidgen-->Android.SDK
 ```
 
-Cadl 
+TypeSpec 
 ```mermaid
 flowchart LR
-  Cadl-->Java.emitter-- yaml -->preprocessor
+  TypeSpec-->Java.emitter-- yaml -->preprocessor
   subgraph JAR
   preprocessor-->javagen
   end
@@ -57,12 +57,12 @@ flowchart LR
 
 Source:
 - [code](https://github.com/Azure/autorest.java/tree/main/cadl-extension/src)
-- [npm package](https://github.com/Azure/autorest.java/releases/tag/%40azure-tools%2Fcadl-java_0.1.0-dev.7)
+- [npm package](https://www.npmjs.com/package/@azure-tools/cadl-java)
 
 ## IPC
 
 The `code-model.yaml` is compatible with output of current Modeler Four.
-It will be enhanced for Cadl features.
+It will be enhanced for TypeSpec features.
 
 Candidates of enhancement:
 - Summary on each type, operation, property
@@ -152,7 +152,7 @@ public final class StringListInputModel extends InputModelBase {
 
 ## `@visibility`
 
-If a property has `@visibility` decorator but without `write` in it, it is read-only.
+If a property has `@visibility` decorator but without [input context](https://microsoft.github.io/typespec/standard-library/built-in-decorators#visibility) in it, it is read-only.
 
 ## `@server`
 
@@ -168,7 +168,7 @@ Multiple `@server` is not supported.
 
 ## Pageable operation
 
-Service is recommended to use `op ResourceList<>` from [@azure-tools/cadl-azure-core](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-azure-core).
+Service is recommended to use `op ResourceList<>` from [@azure-tools/typespec-azure-core](https://github.com/Azure/typespec-azure/tree/main/packages/typespec-azure-core).
 
 Method signature:
 ```java
@@ -219,7 +219,7 @@ Convenience API is not generated for JSON Merge Patch.
 
 ## Long-running operation (design changes expected)
 
-Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from [@azure-tools/cadl-azure-core](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-azure-core).
+Service is recommended to use `op LongRunningResourceCreateOrReplace<>` etc. from [@azure-tools/typespec-azure-core](https://github.com/Azure/typespec-azure/tree/main/packages/typespec-azure-core).
 
 At present, emitter recognizes `@pollingOperation` decorator on operation (for now, also `@pollingLocation` decorator in response headers).
 
@@ -237,12 +237,12 @@ If no `@finalOperation`, it would deduce the final result type as response type 
 
 SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
 
-Cadl does not yet able to specify that a particular status code as expected or not.
+TypeSpec does not yet able to specify that a particular status code as expected or not.
 Therefore, at present, any status code same or larger and 400 is treated as unexpected.
 
 ## Convenience API and models
 
-Service uses decorator `@convenientAPI` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
+Service uses decorator `@convenientAPI` from [@azure-tools/typespec-client-generator-core](https://github.com/Azure/typespec-azure/tree/main/packages/typespec-client-generator-core).
 
 The operation would have.
 ```yaml
@@ -264,7 +264,7 @@ Model used as response body of pageable operation is generated in `implementatio
 
 ## Emitter options
 
-Options to the cadl-java can be specified in `cadl-project.yaml`.
+Options to the cadl-java can be specified in `tspconfig.yaml`.
 
 For instance:
 ```yaml
@@ -291,7 +291,7 @@ A few dev options are reserved for developer:
 
 ## Client and operation group
 
-Service uses decorator `@client` and `@operationGroup` from [@azure-tools/cadl-dpg](https://github.com/Azure/cadl-azure/tree/main/packages/cadl-dpg).
+Service uses decorator `@client` and `@operationGroup` from [@azure-tools/typespec-client-generator-core](https://github.com/Azure/typespec-azure/tree/main/packages/typespec-client-generator-core).
 
 ---
 
