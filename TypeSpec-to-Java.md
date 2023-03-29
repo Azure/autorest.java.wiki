@@ -56,8 +56,8 @@ flowchart LR
 ```
 
 Source:
-- [code](https://github.com/Azure/autorest.java/tree/main/cadl-extension/src)
-- [npm package](https://www.npmjs.com/package/@azure-tools/cadl-java)
+- [code](https://github.com/Azure/autorest.java/tree/main/typespec-extension/src)
+- [npm package](https://www.npmjs.com/package/@azure-tools/typespec-java)
 
 ## IPC
 
