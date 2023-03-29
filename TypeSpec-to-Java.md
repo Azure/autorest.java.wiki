@@ -164,7 +164,20 @@ If there is no `@server`, SDK fallback to takes a single `{endpoint}` parameter 
 
 All these parameters are treated as client parameters.
 
-Multiple `@server` is not supported.
+Multiple `@server` (to namespace) is supported. Different server would have to be on different client.
+
+## `@versioned`
+
+Multiple versions map to multiple versions in `ServiceVersion` class. Last version is treated as `latest`.
+
+```java
+public enum FooServiceVersion implements ServiceVersion {
+    V2022_06_01_PREVIEW("2022-06-01-preview"),
+    V2022_12_01_PREVIEW("2022-12-01-preview");
+}
+```
+
+Different versions for different client is supported as preview.
 
 ## Pageable operation
 
