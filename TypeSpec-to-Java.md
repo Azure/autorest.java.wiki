@@ -168,7 +168,7 @@ Multiple `@server` (to namespace) is supported. Different server would have to b
 
 ## `@versioned`
 
-Multiple versions map to multiple versions in `ServiceVersion` class. Last version is treated as `latest`.
+Multiple api-versions map to multiple enum value in `ServiceVersion` class. Last api-version is treated as `latest`.
 
 ```java
 public enum FooServiceVersion implements ServiceVersion {
@@ -177,7 +177,9 @@ public enum FooServiceVersion implements ServiceVersion {
 }
 ```
 
-Different versions for different client is supported as preview.
+One can use `service-name` emitter option to change the name of the class.
+
+Different versions for different client is supported as preview feature. It would result in one `ServiceVersion` per client.
 
 ## Pageable operation
 
