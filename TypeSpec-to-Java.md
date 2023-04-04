@@ -248,7 +248,7 @@ SyncPoller<BinaryData, BinaryData> beginCreateOrUpdate(...)
 Convenience API takes the response type of `@pollingOperation` API as poll response type, and the response type of `@finalOperation` API as final result type.
 If no `@finalOperation`, it would deduce the final result type as response type of this LRO API (actually the activation API), which could be incorrect.
 
-## Exception (design changes expected)
+## Exception
 
 SDK uses exception classes from azure-core, e.g. `HttpResponseException`, `ClientAuthenticationException`, `ResourceNotFoundException`, `ResourceModifiedException`.
 
