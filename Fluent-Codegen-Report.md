@@ -1,4 +1,4 @@
-Generated at 2023-05-09T19:42:58.076056
+Generated at 2023-05-10T19:42:07.339434
 
 ## Success (224)
 <details>
@@ -318,8 +318,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.328 s
-[INFO] Finished at: 2023-05-09T18:13:16Z
+[INFO] Total time:  6.511 s
+[INFO] Finished at: 2023-05-10T18:12:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-automation: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/DscConfigurationsClientImpl.java:[1402,19] incompatible types: com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>> cannot be converted to com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>
@@ -391,8 +391,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.997 s
-[INFO] Finished at: 2023-05-09T18:15:24Z
+[INFO] Total time:  3.594 s
+[INFO] Finished at: 2023-05-10T18:14:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[550,11] cannot find symbol
@@ -496,7 +496,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent fou
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:126)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:45)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:90)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:164)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:167)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:190)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:112)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:214)
@@ -680,7 +680,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:126)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:45)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:90)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:164)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:167)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:190)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:112)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:214)
@@ -735,8 +735,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.363 s
-[INFO] Finished at: 2023-05-09T18:48:05Z
+[INFO] Total time:  2.500 s
+[INFO] Finished at: 2023-05-10T18:47:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -888,8 +888,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  23.506 s
-[INFO] Finished at: 2023-05-09T19:03:02Z
+[INFO] Total time:  22.945 s
+[INFO] Finished at: 2023-05-10T19:02:28Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -965,8 +965,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.447 s
-[INFO] Finished at: 2023-05-09T19:08:09Z
+[INFO] Total time:  2.456 s
+[INFO] Finished at: 2023-05-10T19:07:33Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-portalservices: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-portalservices/src/main/java/module-info.java:[10,60] package is empty or does not exist: com.azure.resourcemanager.portalservices.fluent.models
@@ -1105,8 +1105,6 @@ warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1231:9
 warning | PostOperationIdContainsUrlVerb/R2066/SDKViolation | OperationId should contain the verb: 'machinegroups' in:'MachineGroups_Create'. Consider updating the operationId
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1405:9
-error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
@@ -1126,6 +1124,8 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+error   | DeleteOperationResponses/R4011/ARMViolation | The delete operation is defined without a 200 or 204 error response implementation,please add it.'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:1591:9
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
@@ -1172,7 +1172,7 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Liveness, Port, Process, ClientGroup, MapResponse, MachineGroup, Machine, ClientGroupMember, MachinesSummary, Connection, ClientGroupMembersCount]
+info    | FluentMapper | Add Inner to response types: [Liveness, Port, MapResponse, MachinesSummary, MachineGroup, ClientGroupMembersCount, Connection, ClientGroupMember, Machine, Process, ClientGroup]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
@@ -1256,8 +1256,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  13.284 s
-[INFO] Finished at: 2023-05-09T19:29:58Z
+[INFO] Total time:  13.180 s
+[INFO] Finished at: 2023-05-10T19:29:08Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentNameAutoGenerated
@@ -1376,7 +1376,7 @@ info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [DeleteOperationResult, TrafficManagerNameAvailability, UserMetricsModel, Endpoint, Profile, HeatMapModel, TrafficManagerGeographicHierarchy]
+info    | FluentMapper | Add Inner to response types: [UserMetricsModel, Endpoint, DeleteOperationResult, TrafficManagerNameAvailability, HeatMapModel, Profile, TrafficManagerGeographicHierarchy]
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ProfileInner', caused by key 'expectedStatusCodeRanges'
 warning | JavaPackage | Skip unit test for model 'ProfileProperties', caused by key 'expectedStatusCodeRanges'
