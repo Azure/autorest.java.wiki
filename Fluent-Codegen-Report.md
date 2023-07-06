@@ -1,8 +1,8 @@
-Generated at 2023-07-04T19:42:32.733311
+Generated at 2023-07-06T19:41:40.029730
 
-## Success (224)
+## Success (223)
 <details>
-<summary>RP count: 224</summary>
+<summary>RP count: 223</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -116,7 +116,6 @@ Generated at 2023-07-04T19:42:32.733311
 - labservices
 - liftrqumulo
 - loadtestservice
-- logic
 - logz
 - m365securityandcompliance
 - machinelearningcompute
@@ -214,8 +213,8 @@ Generated at 2023-07-04T19:42:32.733311
 - support
 - synapse
 - syntex
-- testbase
 - timeseriesinsights
+- trafficmanager
 - vi
 - videoanalyzer
 - visualstudio
@@ -232,14 +231,16 @@ Generated at 2023-07-04T19:42:32.733311
 
 ## Failure at Codegen (0)
 
-## Failure at Build (7)
+## Failure at Build (9)
 - automation
 - azurestackhci
 - iotspaces
 - kubernetesconfiguration
+- logic
 - network
 - portalservices
 - sql
+- testbase
 
 ## Logs
 <details>
@@ -319,8 +320,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.489 s
-[INFO] Finished at: 2023-07-04T18:13:06Z
+[INFO] Total time:  6.554 s
+[INFO] Finished at: 2023-07-06T18:13:43Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-automation: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-automation/src/main/java/com/azure/resourcemanager/automation/implementation/DscConfigurationsClientImpl.java:[1402,19] incompatible types: com.azure.core.http.rest.Response<reactor.core.publisher.Flux<java.nio.ByteBuffer>> cannot be converted to com.azure.core.http.rest.Response<com.azure.core.util.BinaryData>
@@ -392,8 +393,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.980 s
-[INFO] Finished at: 2023-07-04T18:15:12Z
+[INFO] Total time:  4.009 s
+[INFO] Finished at: 2023-07-06T18:15:47Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[550,11] cannot find symbol
@@ -671,7 +672,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Device, OperationResult, AndroidMamPolicy, Application, FlaggedUser, GroupItem, FlaggedEnrolledApp, Location, WipeDeviceOperationResult, IOsmamPolicy]
+info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, OperationResult, GroupItem, Device, Location, IOsmamPolicy, FlaggedEnrolledApp, WipeDeviceOperationResult, Application, FlaggedUser]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:540)
@@ -736,8 +737,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.467 s
-[INFO] Finished at: 2023-07-04T18:48:45Z
+[INFO] Total time:  2.396 s
+[INFO] Finished at: 2023-07-06T18:48:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -790,14 +791,77 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.565 s
-[INFO] Finished at: 2023-07-04T18:49:30Z
+[INFO] Total time:  3.512 s
+[INFO] Finished at: 2023-07-06T18:49:21Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-kubernetesconfiguration: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-kubernetesconfiguration/src/main/java/com/azure/resourcemanager/kubernetesconfiguration/models/KustomizationPatchDefinition.java:[226,20] wait() in com.azure.resourcemanager.kubernetesconfiguration.models.KustomizationPatchDefinition cannot override wait() in java.lang.Object
 [ERROR]   overridden method is final
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-kubernetesconfiguration/src/main/java/com/azure/resourcemanager/kubernetesconfiguration/models/KustomizationDefinition.java:[241,20] wait() in com.azure.resourcemanager.kubernetesconfiguration.models.KustomizationDefinition cannot override wait() in java.lang.Object
 [ERROR]   overridden method is final
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>logic</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------< com.azure.resourcemanager:azure-resourcemanager-logic >--------
+[INFO] Building Microsoft Azure SDK for Logic Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-logic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-logic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 420 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/main/java/com/azure/resourcemanager/logic/implementation/LogicManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/main/java/com/azure/resourcemanager/logic/implementation/LogicManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/main/java/com/azure/resourcemanager/logic/implementation/LogicManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-logic ---
+[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/samples added.
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-logic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-logic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 288 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/target/test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[1502,17] code too large
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.655 s
+[INFO] Finished at: 2023-07-06T18:50:58Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[1502,17] code too large
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -908,7 +972,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-network ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1870 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
+[INFO] Compiling 1829 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
@@ -945,8 +1009,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  21.730 s
-[INFO] Finished at: 2023-07-04T19:03:44Z
+[INFO] Total time:  23.561 s
+[INFO] Finished at: 2023-07-06T19:03:38Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1022,8 +1086,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.743 s
-[INFO] Finished at: 2023-07-04T19:08:51Z
+[INFO] Total time:  2.382 s
+[INFO] Finished at: 2023-07-06T19:08:39Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-portalservices: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-portalservices/src/main/java/module-info.java:[10,60] package is empty or does not exist: com.azure.resourcemanager.portalservices.fluent.models
@@ -1209,9 +1273,9 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 error   | OperationsAPIImplementation/R3023/ARMViolation | Operations API must be implemented for '/providers/Microsoft.OperationalInsights/operations'.
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:36:3
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
     - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/service-map/resource-manager/Microsoft.OperationalInsights/preview/2015-11-01-preview/arm-service-map.json:63:13
 warning | EnumInsteadOfBoolean/R3018/ARMViolation | Booleans are not descriptive and make them hard to use. Consider using string enums with allowed set of values defined. Property: live
@@ -1254,11 +1318,14 @@ info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Liveness, MachinesSummary, MapResponse, Process, Port, Machine, ClientGroup, MachineGroup, ClientGroupMember, ClientGroupMembersCount, Connection]
+info    | FluentMapper | Add Inner to response types: [Liveness, Process, MachineGroup, Port, ClientGroup, MachinesSummary, Connection, ClientGroupMember, Machine, MapResponse, ClientGroupMembersCount]
 info    | FluentGen | Java template for client model
+warning | JavaPackage | Skip unit test for model 'ProcessCollection', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessInner', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessProperties', caused by key 'persistentKey'
 warning | JavaPackage | Skip unit test for model 'ProcessDetails', caused by key 'persistentKey'
+warning | JavaPackage | Skip unit test for model 'Map', caused by key 'persistentKey'
+warning | JavaPackage | Skip unit test for model 'MapNodes', caused by key 'persistentKey'
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ExampleParser | Parse collection method example 'SMMachinesListByWorkspaceGet'
 info    | ExampleParser | Parse collection method example 'SMMachinesGetGet'
@@ -1338,8 +1405,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.518 s
-[INFO] Finished at: 2023-07-04T19:29:43Z
+[INFO] Total time:  12.173 s
+[INFO] Finished at: 2023-07-06T19:29:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -1360,204 +1427,82 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
-<summary>trafficmanager</summary>
+<summary>testbase</summary>
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.6.3; node: v16.20.1]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.9.3.
-info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.3/nodemodules/@autorest/core/dist' (3.9.3)
-warning | DeprecatedConfig | Using directive.0.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.1.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.2.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.3.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.4.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.5.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.0.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.1.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.2.suppress which is deprecated and will be removed in the future.
-warning | DeprecatedConfig | Using directive.3.suppress which is deprecated and will be removed in the future.
-info    |    Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
-info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
-info    |    Loading local AutoRest extension '@autorest/java.fluentnamer' (/home/runner/work/autorest.java/autorest.java/fluentnamer)
-info    |    Loading AutoRest extension '@autorest/modelerfour' (4.25.0->4.25.0)
-warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Resource > properties > systemData)
-  keys: [ [32m'type'[39m ]
-warning | PreCheck/SchemaMissingType | The schema 'DeleteOperationResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:968:5
-warning | PreCheck/SchemaMissingType | The schema 'EndpointProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:979:5
-warning | PreCheck/SchemaMissingType | The schema 'HeatMapModel' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1109:5
-warning | PreCheck/SchemaMissingType | The schema 'UserMetricsModel' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1124:5
-warning | PreCheck/SchemaMissingType | The schema 'QueryExperience' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1139:5
-warning | PreCheck/SchemaMissingType | The schema 'TrafficFlow' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1161:5
-warning | PreCheck/SchemaMissingType | The schema 'HeatMapProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1187:5
-warning | PreCheck/SchemaMissingType | The schema 'HeatMapEndpoint' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1216:5
-warning | PreCheck/SchemaMissingType | The schema 'Endpoint' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1229:5
-warning | PreCheck/SchemaMissingType | The schema 'CheckTrafficManagerRelativeDnsNameAvailabilityParameters' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1244:5
-warning | PreCheck/SchemaMissingType | The schema 'DnsConfig' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1257:5
-warning | PreCheck/SchemaMissingType | The schema 'MonitorConfig' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1276:5
-warning | PreCheck/SchemaMissingType | The schema 'ProfileProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1369:5
-warning | PreCheck/SchemaMissingType | The schema 'Profile' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1455:5
-warning | PreCheck/SchemaMissingType | The schema 'ProfileListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1470:5
-warning | PreCheck/SchemaMissingType | The schema 'TrafficManagerNameAvailability' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1482:5
-warning | PreCheck/SchemaMissingType | The schema 'Region' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1507:5
-warning | PreCheck/SchemaMissingType | The schema 'GeographicHierarchyProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1527:5
-warning | PreCheck/SchemaMissingType | The schema 'TrafficManagerGeographicHierarchy' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1536:5
-warning | PreCheck/SchemaMissingType | The schema 'UserMetricsProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1551:5
-warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1560:5
-warning | PreCheck/SchemaMissingType | The schema 'TrackedResource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1578:5
-warning | PreCheck/SchemaMissingType | The schema 'ProxyResource' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/trafficmanager/resource-manager/Microsoft.Network/stable/2022-04-01/trafficmanager.json:1608:5
-warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
-warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
-info    | FluentNamer | Load fluent settings
-info    | FluentNamer | Transform code model
-info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'Profiles'
-info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'Profiles'
-info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
-info    | ResourceTypeNormalization | Rename schema from 'ProxyResource' to 'ProxyResource'
-info    | ResourceTypeNormalization | Change parent from 'TrackedResource' to 'Resource', for 'Profile'
-info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'TrackedResource'
-info    | ErrorTypeNormalization | Rename error from 'CloudError' to 'ManagementError'
-info    | SchemaCleanup | Remove unused object schema 'Resource'
-info    | SchemaCleanup | Remove unused object schema 'ManagementError'
-info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
-info    | FluentGen | Read YAML
-info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [HeatMapModel, UserMetricsModel, Profile, TrafficManagerNameAvailability, TrafficManagerGeographicHierarchy, Endpoint, DeleteOperationResult]
-info    | FluentGen | Java template for client model
-warning | JavaPackage | Skip unit test for model 'ProfileInner', caused by key 'expectedStatusCodeRanges'
-warning | JavaPackage | Skip unit test for model 'ProfileProperties', caused by key 'expectedStatusCodeRanges'
-warning | JavaPackage | Skip unit test for model 'MonitorConfig', caused by key 'expectedStatusCodeRanges'
-warning | JavaPackage | Skip unit test for model 'TrafficManagerGeographicHierarchyInner', caused by key 'code'
-warning | JavaPackage | Skip unit test for model 'GeographicHierarchyProperties', caused by key 'code'
-warning | JavaPackage | Skip unit test for model 'Region', caused by key 'code'
-warning | JavaPackage | Skip unit test for model 'UserMetricsModelInner', caused by key 'key'
-warning | JavaPackage | Skip unit test for model 'UserMetricsProperties', caused by key 'key'
-info    | FluentGen | Process for Fluent Lite, SDK integration disabled
-info    | ResourceCreate | ResourceCreate: Fluent model 'Profile', method reference 'createOrUpdate', body parameter 'ProfileInner'
-info    | ResourceParser | Fluent model 'Profile' as category RESOURCEGROUP_ASPARENT
-info    | ResourceUpdate | ResourceUpdate: Fluent model 'Profile', method reference 'update', body parameter 'ProfileInner'
-info    | ResourceRefresh | ResourceRefresh: Fluent model 'Profile', method reference 'getByResourceGroup'
-info    | ResourceDelete | ResourceDelete: Fluent model 'Profile', method reference 'deleteWithResponse'
-info    | ExampleParser | Parse collection method example 'Endpoint-PATCH-External-Target'
-info    | ExampleParser | Parse collection method example 'Endpoint-GET-External-WithGeoMapping'
-info    | ExampleParser | Parse collection method example 'Endpoint-GET-External-WithSubnetMapping'
-info    | ExampleParser | Parse collection method example 'Endpoint-GET-External-WithLocation'
-info    | ExampleParser | Parse collection method example 'Endpoint-PUT-External-WithAlwaysServe'
-info    | ExampleParser | Parse collection method example 'Endpoint-PUT-External-WithSubnetMapping'
-info    | ExampleParser | Parse collection method example 'Endpoint-PUT-External-WithCustomHeaders'
-info    | ExampleParser | Parse collection method example 'Endpoint-PUT-External-WithLocation'
-info    | ExampleParser | Parse collection method example 'Endpoint-PUT-External-WithGeoMapping'
-info    | ExampleParser | Parse collection method example 'Endpoint-DELETE-External'
-info    | ExampleParser | Parse collection method example 'NameAvailabilityTest_NameNotAvailablePOST23'
-info    | ExampleParser | Parse collection method example 'NameAvailabilityTest_NameAvailablePOST21'
-info    | ExampleParser | Parse collection method example 'NameAvailabilityV2Test_NameNotAvailablePOST23'
-info    | ExampleParser | Parse collection method example 'NameAvailabilityV2Test_NameAvailablePOST21'
-info    | ExampleParser | Parse collection method example 'ListProfilesByResourceGroup'
-info    | ExampleParser | Parse collection method example 'ListBySubscription'
-info    | ExampleParser | Parse collection method example 'Profile-GET-WithTrafficViewEnabled'
-info    | ExampleParser | Parse collection method example 'Profile-GET-WithTrafficViewDisabled'
-info    | ExampleParser | Parse collection method example 'Profile-GET-WithEndpoints'
-info    | ExampleParser | Parse collection method example 'Profile-DELETE'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-MultiValue'
-info    | ResourceCreate | ResourceCreate: Fluent model 'Profile', resource define method 'define'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-WithCustomHeaders'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-NoEndpoints'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-WithAliasing'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-WithEndpoints'
-info    | ExampleParser | Parse resource create example 'Profile-PUT-WithNestedEndpoints'
-info    | ExampleParser | Parse resource update example 'Profile-PATCH-MonitorConfig'
-info    | ExampleParser | Parse collection method example 'GeographicHierarchy-GET-default'
-info    | ExampleParser | Parse collection method example 'HeatMap-GET-With-TopLeft-BotRight'
-info    | ExampleParser | Parse collection method example 'HeatMap-GET'
-info    | ExampleParser | Parse collection method example 'HeatMap-GET-With-Null-Values'
-info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-GET'
-info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-PUT'
-info    | ExampleParser | Parse collection method example 'TrafficManagerUserMetricsKeys-DELETE'
-warning | MockTestParser | Skip unit test for method 'listByResourceGroup', caused by key 'expectedStatusCodeRanges'
-warning | MockTestParser | Skip unit test for method 'list', caused by key 'expectedStatusCodeRanges'
-warning | MockTestParser | Skip unit test for method 'getByResourceGroupWithResponse', caused by key 'expectedStatusCodeRanges'
-warning | MockTestParser | Skip unit test for resource 'ProfileInner', caused by key 'expectedStatusCodeRanges'
-warning | MockTestParser | Skip unit test for method 'getDefaultWithResponse', caused by key 'code'
-warning | MockTestParser | Skip unit test for method 'getWithResponse', caused by key 'key'
-warning | MockTestParser | Skip unit test for method 'createOrUpdateWithResponse', caused by key 'key'
-error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.NumberFormatException: For input string: "sjttgzfbish"
-java.lang.NumberFormatException: For input string: "sjttgzfbish"
-	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
-	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
-	at java.base/java.lang.Double.parseDouble(Double.java:543)
-	at com.azure.autorest.model.clientmodel.PrimitiveType$Builder.lambda$prototypeAsDouble$1(PrimitiveType.java:340)
-	at com.azure.autorest.model.clientmodel.PrimitiveType.defaultValueExpression(PrimitiveType.java:189)
-	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:194)
-	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:195)
-	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1655)
-	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
-	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
-	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
-	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
-	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
-	at com.azure.autorest.template.example.ModelExampleWriter$ExampleNodeModelInitializationVisitor.accept(ModelExampleWriter.java:231)
-	at com.azure.autorest.fluent.template.FluentExampleTemplate.lambda$generateExampleMethod$6(FluentExampleTemplate.java:102)
-	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:195)
-	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1655)
-	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
-	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
-	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
-	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
-	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
-	at com.azure.autorest.fluent.template.FluentExampleTemplate.generateExampleMethod(FluentExampleTemplate.java:103)
-	at com.azure.autorest.fluent.template.FluentMethodMockTestTemplate.write(FluentMethodMockTestTemplate.java:94)
-	at com.azure.autorest.fluent.model.javamodel.FluentJavaPackage.addOperationUnitTest(FluentJavaPackage.java:121)
-	at com.azure.autorest.fluent.FluentGen.handleFluentLite(FluentGen.java:365)
-	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:118)
-	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:214)
-	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
-	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:141)
-	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$process$3(Connection.java:245)
-	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
-	at java.base/java.lang.Thread.run(Thread.java:829)
-
-fatal   | Process() cancelled due to failure 
-error   |   Error: Plugin fluentgen reported failure.
-error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-testbase >------
+[INFO] Building Microsoft Azure SDK for TestBase Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-testbase ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-testbase ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 233 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-testbase ---
+[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/samples added.
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-testbase ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-testbase ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 186 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesGetWithResponseMockTests.java:[24,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesListByTestBaseAccountMockTests.java:[25,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[36,6] reference to Test is ambiguous
+  both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesGetWithResponseMockTests.java:[31,6] reference to Test is ambiguous
+  both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesListByTestBaseAccountMockTests.java:[32,6] reference to Test is ambiguous
+  both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[100,33] reference to Test is ambiguous
+  both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[126,33] reference to Test is ambiguous
+  both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[INFO] 8 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.365 s
+[INFO] Finished at: 2023-07-06T19:35:20Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesGetWithResponseMockTests.java:[24,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesListByTestBaseAccountMockTests.java:[25,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[36,6] reference to Test is ambiguous
+[ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesGetWithResponseMockTests.java:[31,6] reference to Test is ambiguous
+[ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesListByTestBaseAccountMockTests.java:[32,6] reference to Test is ambiguous
+[ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[100,33] reference to Test is ambiguous
+[ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[126,33] reference to Test is ambiguous
+[ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
