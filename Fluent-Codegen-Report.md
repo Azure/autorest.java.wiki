@@ -1,8 +1,8 @@
-Generated at 2023-07-20T19:45:10.483316
+Generated at 2023-07-21T20:29:47.468596
 
-## Success (225)
+## Success (226)
 <details>
-<summary>RP count: 225</summary>
+<summary>RP count: 226</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -27,6 +27,7 @@ Generated at 2023-07-20T19:45:10.483316
 - azurearcdata
 - azuredata
 - azurestack
+- azurestackhci
 - baremetalinfrastructure
 - batch
 - billing
@@ -233,8 +234,7 @@ Generated at 2023-07-20T19:45:10.483316
 
 ## Failure at Codegen (0)
 
-## Failure at Build (8)
-- azurestackhci
+## Failure at Build (7)
 - iotspaces
 - kubernetesconfiguration
 - logic
@@ -281,98 +281,6 @@ fatal   | Error: 2 errors occured -- cannot continue.
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin pre-namer reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>azurestackhci</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-azurestackhci >----
-[INFO] Building Microsoft Azure SDK for AzureStackHci Management 1.0.0-beta.1
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-azurestackhci ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-azurestackhci ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 164 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/AzureStackHciClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/AzureStackHciClientImpl.java uses or overrides a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/AzureStackHciClientImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[550,11] cannot find symbol
-  symbol:   class Update
-  location: interface com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[553,5] interface com.azure.resourcemanager.azurestackhci.models.Update is already defined in package com.azure.resourcemanager.azurestackhci.models
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Severity.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.Severity
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PackageVersionInfo.java:[13,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PackageVersionInfo
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/State.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.State
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/HealthState.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.HealthState
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/UpdatePrerequisite.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.UpdatePrerequisite
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateStateProperties.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateStateProperties
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PrecheckResultTags.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PrecheckResultTags
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/ProvisioningState.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.ProvisioningState
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateProperties.java:[22,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateProperties
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Status.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.Status
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateInner.java:[23,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PrecheckResult.java:[13,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PrecheckResult
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/AvailabilityType.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.AvailabilityType
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[23,14] com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl is not abstract and does not override abstract method refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[243,19] refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl cannot implement refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.models.Update
-  return type com.azure.resourcemanager.azurestackhci.models.Update.Update is not compatible with com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[233,19] refresh() in com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl cannot implement refresh() in com.azure.resourcemanager.azurestackhci.models.Update
-  return type com.azure.resourcemanager.azurestackhci.models.Update.Update is not compatible with com.azure.resourcemanager.azurestackhci.models.Update
-[INFO] 18 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.078 s
-[INFO] Finished at: 2023-07-20T18:16:06Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestackhci: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[550,11] cannot find symbol
-[ERROR]   symbol:   class Update
-[ERROR]   location: interface com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Update.java:[553,5] interface com.azure.resourcemanager.azurestackhci.models.Update is already defined in package com.azure.resourcemanager.azurestackhci.models
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Severity.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.Severity
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PackageVersionInfo.java:[13,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PackageVersionInfo
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/State.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.State
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/HealthState.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.HealthState
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/UpdatePrerequisite.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.UpdatePrerequisite
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateStateProperties.java:[15,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateStateProperties
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PrecheckResultTags.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PrecheckResultTags
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/ProvisioningState.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.ProvisioningState
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateProperties.java:[22,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateProperties
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/Status.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.Status
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/fluent/models/UpdateInner.java:[23,14] duplicate class: com.azure.resourcemanager.azurestackhci.fluent.models.UpdateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/PrecheckResult.java:[13,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.PrecheckResult
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/models/AvailabilityType.java:[12,14] duplicate class: com.azure.resourcemanager.azurestackhci.models.AvailabilityType
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[23,14] com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl is not abstract and does not override abstract method refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[243,19] refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl cannot implement refresh(com.azure.core.util.Context) in com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR]   return type com.azure.resourcemanager.azurestackhci.models.Update.Update is not compatible with com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestackhci/src/main/java/com/azure/resourcemanager/azurestackhci/implementation/UpdateImpl.java:[233,19] refresh() in com.azure.resourcemanager.azurestackhci.implementation.UpdateImpl cannot implement refresh() in com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR]   return type com.azure.resourcemanager.azurestackhci.models.Update.Update is not compatible with com.azure.resourcemanager.azurestackhci.models.Update
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -619,7 +527,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Application, WipeDeviceOperationResult, GroupItem, IOsmamPolicy, FlaggedUser, AndroidMamPolicy, OperationResult, Location, FlaggedEnrolledApp, Device]
+info    | FluentMapper | Add Inner to response types: [IOsmamPolicy, Device, Location, OperationResult, FlaggedEnrolledApp, AndroidMamPolicy, GroupItem, WipeDeviceOperationResult, FlaggedUser, Application]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:540)
@@ -684,8 +592,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.429 s
-[INFO] Finished at: 2023-07-20T18:49:53Z
+[INFO] Total time:  3.418 s
+[INFO] Finished at: 2023-07-21T19:12:06Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -738,8 +646,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.472 s
-[INFO] Finished at: 2023-07-20T18:50:38Z
+[INFO] Total time:  4.851 s
+[INFO] Finished at: 2023-07-21T19:13:09Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-kubernetesconfiguration: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-kubernetesconfiguration/src/main/java/com/azure/resourcemanager/kubernetesconfiguration/models/KustomizationPatchDefinition.java:[226,20] wait() in com.azure.resourcemanager.kubernetesconfiguration.models.KustomizationPatchDefinition cannot override wait() in java.lang.Object
@@ -803,8 +711,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.013 s
-[INFO] Finished at: 2023-07-20T18:52:19Z
+[INFO] Total time:  16.965 s
+[INFO] Finished at: 2023-07-21T19:15:31Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
@@ -906,7 +814,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-network ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 2007 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/classes
+[INFO] Compiling 2012 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/classes
 [INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java uses or overrides a deprecated API.
 [INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
 [INFO] 
@@ -919,7 +827,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-network ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1829 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
+[INFO] Compiling 1833 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
@@ -956,8 +864,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  25.152 s
-[INFO] Finished at: 2023-07-20T19:05:41Z
+[INFO] Total time:  37.451 s
+[INFO] Finished at: 2023-07-21T19:34:13Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1033,8 +941,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.437 s
-[INFO] Finished at: 2023-07-20T19:10:53Z
+[INFO] Total time:  3.488 s
+[INFO] Finished at: 2023-07-21T19:41:37Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-portalservices: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-portalservices/src/main/java/module-info.java:[10,60] package is empty or does not exist: com.azure.resourcemanager.portalservices.fluent.models
@@ -1111,8 +1019,8 @@ error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error:
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.794 s
-[INFO] Finished at: 2023-07-20T19:31:51Z
+[INFO] Total time:  19.967 s
+[INFO] Finished at: 2023-07-21T20:11:07Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -1185,8 +1093,8 @@ error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error:
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.014 s
-[INFO] Finished at: 2023-07-20T19:38:28Z
+[INFO] Total time:  9.634 s
+[INFO] Finished at: 2023-07-21T20:20:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
