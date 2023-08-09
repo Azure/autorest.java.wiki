@@ -1,8 +1,8 @@
-Generated at 2023-08-08T19:56:35.988610
+Generated at 2023-08-09T19:42:37.458609
 
-## Success (227)
+## Success (228)
 <details>
-<summary>RP count: 227</summary>
+<summary>RP count: 228</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -187,6 +187,7 @@ Generated at 2023-08-08T19:56:35.988610
 - scheduler
 - scvmm
 - search
+- security
 - securityandcompliance
 - securitydevops
 - securityinsights
@@ -345,7 +346,7 @@ info    | ErrorTypeNormalization | Rename error from 'ManagementError' to 'Manag
 info    | SchemaCleanup | Remove unused object schema 'RateCardQueryParameters'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [UsageAggregation, ResourceRateCardInfo]
+info    | FluentMapper | Add Inner to response types: [ResourceRateCardInfo, UsageAggregation]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:540)
@@ -409,8 +410,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.093 s
-[INFO] Finished at: 2023-08-08T18:31:48Z
+[INFO] Total time:  3.333 s
+[INFO] Finished at: 2023-08-09T18:27:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[25,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
@@ -645,8 +646,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.699 s
-[INFO] Finished at: 2023-08-08T18:55:03Z
+[INFO] Total time:  2.445 s
+[INFO] Finished at: 2023-08-09T18:48:13Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -699,8 +700,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.802 s
-[INFO] Finished at: 2023-08-08T18:55:50Z
+[INFO] Total time:  3.662 s
+[INFO] Finished at: 2023-08-09T18:48:55Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-kubernetesconfiguration: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-kubernetesconfiguration/src/main/java/com/azure/resourcemanager/kubernetesconfiguration/models/KustomizationPatchDefinition.java:[226,20] wait() in com.azure.resourcemanager.kubernetesconfiguration.models.KustomizationPatchDefinition cannot override wait() in java.lang.Object
@@ -764,8 +765,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.304 s
-[INFO] Finished at: 2023-08-08T18:57:36Z
+[INFO] Total time:  10.953 s
+[INFO] Finished at: 2023-08-09T18:50:31Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
@@ -917,8 +918,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  28.705 s
-[INFO] Finished at: 2023-08-08T19:12:33Z
+[INFO] Total time:  23.880 s
+[INFO] Finished at: 2023-08-09T19:03:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -994,8 +995,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.884 s
-[INFO] Finished at: 2023-08-08T19:18:26Z
+[INFO] Total time:  2.362 s
+[INFO] Finished at: 2023-08-09T19:08:27Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-portalservices: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-portalservices/src/main/java/module-info.java:[10,60] package is empty or does not exist: com.azure.resourcemanager.portalservices.fluent.models
@@ -1007,31 +1008,6 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>security</summary>
-
-**stdout**
-```
-AutoRest code generation utility [cli version: 3.6.3; node: v16.20.1]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.9.7.
-info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
-error   | [OperationAbortedException] Error occurred. Exiting.
-error   |   Error: [OperationAbortedException] Error occurred. Exiting.
-error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error: end of the stream or a document separator is expected
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/security/resource-manager/readme.md:922:1
-error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error: expected a single document in the stream, but found more
-    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/security/resource-manager/readme.md:912:1
 
 ```
 **stderr**
@@ -1072,8 +1048,8 @@ error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error:
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  15.696 s
-[INFO] Finished at: 2023-08-08T19:41:28Z
+[INFO] Total time:  12.256 s
+[INFO] Finished at: 2023-08-09T19:29:41Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -1146,8 +1122,8 @@ error   | literate/yaml-parsing-error | Syntax Error Encountered:  Syntax error:
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.223 s
-[INFO] Finished at: 2023-08-08T19:49:21Z
+[INFO] Total time:  6.678 s
+[INFO] Finished at: 2023-08-09T19:36:16Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
