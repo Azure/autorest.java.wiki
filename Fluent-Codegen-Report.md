@@ -1,8 +1,8 @@
-Generated at 2023-09-27T20:22:46.254761
+Generated at 2023-09-28T19:50:34.907491
 
-## Success (229)
+## Success (230)
 <details>
-<summary>RP count: 229</summary>
+<summary>RP count: 230</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -39,6 +39,7 @@ Generated at 2023-09-27T20:22:46.254761
 - changeanalysis
 - chaos
 - cloudshell
+- cognitiveservices
 - communication
 - compute
 - confidentialledger
@@ -294,26 +295,6 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
-<summary>cognitiveservices</summary>
-
-**stdout**
-```
-AutoRest code generation utility [cli version: 3.6.3; node: v16.20.2]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.9.7.
-info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
-error   |   Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
-error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
 <summary>commerce</summary>
 
 **stdout**
@@ -377,7 +358,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent fou
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:126)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:45)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:92)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:169)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:171)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:190)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:112)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:214)
@@ -415,7 +396,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-databox ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-databox ---
 [INFO] Changes detected - recompiling the module!
@@ -431,8 +412,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.937 s
-[INFO] Finished at: 2023-09-27T18:37:22Z
+[INFO] Total time:  3.635 s
+[INFO] Finished at: 2023-09-28T18:29:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[25,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
@@ -602,7 +583,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OperationResult, AndroidMamPolicy, IOsmamPolicy, WipeDeviceOperationResult, Application, Location, GroupItem, Device, FlaggedUser, FlaggedEnrolledApp]
+info    | FluentMapper | Add Inner to response types: [Device, Application, WipeDeviceOperationResult, FlaggedEnrolledApp, FlaggedUser, OperationResult, IOsmamPolicy, AndroidMamPolicy, Location, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:563)
@@ -612,7 +593,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:126)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:45)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:92)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:169)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:171)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:190)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:112)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:214)
@@ -650,7 +631,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-iotspaces ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-iotspaces ---
 [INFO] Changes detected - recompiling the module!
@@ -667,8 +648,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.254 s
-[INFO] Finished at: 2023-09-27T19:05:41Z
+[INFO] Total time:  2.593 s
+[INFO] Finished at: 2023-09-28T18:50:43Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -702,7 +683,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-logic ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-logic ---
 [INFO] Changes detected - recompiling the module!
@@ -730,8 +711,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  15.496 s
-[INFO] Finished at: 2023-09-27T19:08:53Z
+[INFO] Total time:  11.593 s
+[INFO] Finished at: 2023-09-28T18:53:12Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
@@ -829,7 +810,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-network ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-network ---
 [INFO] Changes detected - recompiling the module!
@@ -883,8 +864,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  36.457 s
-[INFO] Finished at: 2023-09-27T19:27:02Z
+[INFO] Total time:  25.813 s
+[INFO] Finished at: 2023-09-28T19:07:20Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -944,7 +925,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-quota ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-quota/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-quota ---
 [INFO] Changes detected - recompiling the module!
@@ -966,8 +947,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.824 s
-[INFO] Finished at: 2023-09-27T19:39:37Z
+[INFO] Total time:  3.596 s
+[INFO] Finished at: 2023-09-28T19:17:00Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-quota: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-quota/src/main/java/com/azure/resourcemanager/quota/implementation/AzureQuotaExtensionApiBuilder.java:[55,20] variable endpoint is already defined in class com.azure.resourcemanager.quota.implementation.AzureQuotaExtensionApiBuilder
@@ -1006,7 +987,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-resourcegraph ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-resourcegraph ---
 [INFO] Changes detected - recompiling the module!
@@ -1028,8 +1009,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.832 s
-[INFO] Finished at: 2023-09-27T19:46:23Z
+[INFO] Total time:  2.878 s
+[INFO] Finished at: 2023-09-28T19:22:14Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[24,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -1068,7 +1049,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-sql ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-sql ---
 [INFO] Changes detected - recompiling the module!
@@ -1086,8 +1067,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  18.871 s
-[INFO] Finished at: 2023-09-27T20:04:43Z
+[INFO] Total time:  13.779 s
+[INFO] Finished at: 2023-09-28T19:36:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -1121,7 +1102,7 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-testbase ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] skip non existing resourceDirectory /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/resources
+[INFO] Copying 2 resources
 [INFO] 
 [INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-testbase ---
 [INFO] Changes detected - recompiling the module!
@@ -1160,8 +1141,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.564 s
-[INFO] Finished at: 2023-09-27T20:13:58Z
+[INFO] Total time:  6.465 s
+[INFO] Finished at: 2023-09-28T19:43:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
