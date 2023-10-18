@@ -1,8 +1,8 @@
-Generated at 2023-10-18T08:07:52.386180
+Generated at 2023-10-18T15:25:19.643413
 
-## Success (227)
+## Success (231)
 <details>
-<summary>RP count: 227</summary>
+<summary>RP count: 231</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -67,6 +67,7 @@ Generated at 2023-10-18T08:07:52.386180
 - dataprotection
 - datashare
 - deploymentmanager
+- desktopvirtualization
 - devcenter
 - developerhub
 - deviceupdate
@@ -120,6 +121,7 @@ Generated at 2023-10-18T08:07:52.386180
 - machinelearningcompute
 - machinelearningexperimentation
 - machinelearningservices
+- maintenance
 - managednetwork
 - managednetworkfabric
 - managedservices
@@ -188,6 +190,7 @@ Generated at 2023-10-18T08:07:52.386180
 - scom
 - scvmm
 - search
+- security
 - securityandcompliance
 - securitydevops
 - securityinsights
@@ -226,6 +229,7 @@ Generated at 2023-10-18T08:07:52.386180
 - vmware
 - vmwarecloudsimple
 - voiceservices
+- web
 - webpubsub
 - windowsesu
 - windowsiot
@@ -235,19 +239,16 @@ Generated at 2023-10-18T08:07:52.386180
 
 ## Failure at Codegen (0)
 
-## Failure at Build (12)
+## Failure at Build (9)
 - databox
-- desktopvirtualization
 - deviceprovisioningservices
 - iotspaces
 - logic
 - network
 - quota
 - resourcegraph
-- security
 - sql
 - testbase
-- web
 
 ## Logs
 <details>
@@ -413,72 +414,12 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.625 s
-[INFO] Finished at: 2023-10-18T06:46:35Z
+[INFO] Total time:  3.487 s
+[INFO] Finished at: 2023-10-18T14:04:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[25,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
 [ERROR] 
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>desktopvirtualization</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --< com.azure.resourcemanager:azure-resourcemanager-desktopvirtualization >--
-[INFO] Building Microsoft Azure SDK for DesktopVirtualization Management 1.0.0-beta.1
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-desktopvirtualization ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 2 resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-desktopvirtualization ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 235 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/implementation/DesktopVirtualizationApiClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/implementation/DesktopVirtualizationApiClientImpl.java uses or overrides a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/implementation/DesktopVirtualizationApiClientImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/fluent/models/DesktopInner.java:[119,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.desktopvirtualization.fluent.models.DesktopInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/fluent/models/ApplicationInner.java:[333,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.desktopvirtualization.fluent.models.ApplicationInner
-[INFO] 2 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.954 s
-[INFO] Finished at: 2023-10-18T06:52:27Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-desktopvirtualization: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/fluent/models/DesktopInner.java:[119,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.desktopvirtualization.fluent.models.DesktopInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-desktopvirtualization/src/main/java/com/azure/resourcemanager/desktopvirtualization/fluent/models/ApplicationInner.java:[333,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.desktopvirtualization.fluent.models.ApplicationInner
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -541,8 +482,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.783 s
-[INFO] Finished at: 2023-10-18T06:53:32Z
+[INFO] Total time:  3.950 s
+[INFO] Finished at: 2023-10-18T14:11:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-deviceprovisioningservices: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[803,44] cannot find symbol
@@ -728,7 +669,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, OperationResult, GroupItem, Location, Device, FlaggedUser, WipeDeviceOperationResult, IOsmamPolicy, FlaggedEnrolledApp, Application]
+info    | FluentMapper | Add Inner to response types: [FlaggedUser, AndroidMamPolicy, FlaggedEnrolledApp, Application, OperationResult, GroupItem, Location, IOsmamPolicy, Device, WipeDeviceOperationResult]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:563)
@@ -793,8 +734,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.518 s
-[INFO] Finished at: 2023-10-18T07:08:11Z
+[INFO] Total time:  2.517 s
+[INFO] Finished at: 2023-10-18T14:25:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -856,8 +797,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  11.370 s
-[INFO] Finished at: 2023-10-18T07:10:40Z
+[INFO] Total time:  11.661 s
+[INFO] Finished at: 2023-10-18T14:28:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[36,21] constant string too long
@@ -898,26 +839,6 @@ Use --help to get help information or see https://aka.ms/autorest/cli for additi
 error   |   Error: [Exception] No input files provided.
 
 Use --help to get help information or see https://aka.ms/autorest/cli for additional documentation
-error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>maintenance</summary>
-
-**stdout**
-```
-AutoRest code generation utility [cli version: 3.6.3; node: v16.20.2]
-(C) 2018 Microsoft Corporation.
-https://aka.ms/autorest
-info    | AutoRest core version selected from configuration: 3.9.7.
-info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
-error   |   Error: Unable to acquire shared lock on '/home/runner/.autorest' before timeout 20000 msec.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
 
 ```
@@ -1029,8 +950,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  25.329 s
-[INFO] Finished at: 2023-10-18T07:24:38Z
+[INFO] Total time:  25.704 s
+[INFO] Finished at: 2023-10-18T14:42:23Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1112,8 +1033,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.523 s
-[INFO] Finished at: 2023-10-18T07:34:46Z
+[INFO] Total time:  3.564 s
+[INFO] Finished at: 2023-10-18T14:52:28Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-quota: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-quota/src/main/java/com/azure/resourcemanager/quota/implementation/AzureQuotaExtensionApiBuilder.java:[55,20] variable endpoint is already defined in class com.azure.resourcemanager.quota.implementation.AzureQuotaExtensionApiBuilder
@@ -1174,8 +1095,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.917 s
-[INFO] Finished at: 2023-10-18T07:39:55Z
+[INFO] Total time:  2.761 s
+[INFO] Finished at: 2023-10-18T14:57:34Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[24,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -1185,66 +1106,6 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/implementation/ResourceGraphClientBuilder.java:[39,20] variable endpoint is already defined in class com.azure.resourcemanager.resourcegraph.implementation.ResourceGraphClientBuilder
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/implementation/ResourceGraphClientBuilder.java:[47,39] method endpoint(java.lang.String) is already defined in class com.azure.resourcemanager.resourcegraph.implementation.ResourceGraphClientBuilder
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/implementation/ResourceGraphClientBuilder.java:[123,16] variable localEndpoint is already defined in method buildClient()
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>security</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-security >------
-[INFO] Building Microsoft Azure SDK for Security Management 1.0.0-beta.1
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-security ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 2 resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-security ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1024 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/implementation/SecurityCenterImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/implementation/SecurityCenterImpl.java uses or overrides a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/implementation/SecurityCenterImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/fluent/models/MdeOnboardingDataInner.java:[41,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.security.fluent.models.MdeOnboardingDataInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/fluent/models/MdeOnboardingDataInner.java:[66,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.security.fluent.models.MdeOnboardingDataInner
-[INFO] 2 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.658 s
-[INFO] Finished at: 2023-10-18T07:44:11Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-security: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/fluent/models/MdeOnboardingDataInner.java:[41,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.security.fluent.models.MdeOnboardingDataInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-security/src/main/java/com/azure/resourcemanager/security/fluent/models/MdeOnboardingDataInner.java:[66,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.security.fluent.models.MdeOnboardingDataInner
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -1292,8 +1153,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  13.201 s
-[INFO] Finished at: 2023-10-18T07:54:06Z
+[INFO] Total time:  12.996 s
+[INFO] Finished at: 2023-10-18T15:11:37Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[135,65] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -1366,8 +1227,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.845 s
-[INFO] Finished at: 2023-10-18T08:01:13Z
+[INFO] Total time:  6.867 s
+[INFO] Finished at: 2023-10-18T15:18:42Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
@@ -1383,84 +1244,6 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[126,33] reference to Test is ambiguous
 [ERROR]   both class com.azure.resourcemanager.testbase.models.Test in com.azure.resourcemanager.testbase.models and class org.junit.jupiter.api.Test in org.junit.jupiter.api match
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-
-```
-**stderr**
-```
-
-```
-</details>
-
-<details>
-<summary>web</summary>
-
-**stdout**
-```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --------< com.azure.resourcemanager:azure-resourcemanager-web >---------
-[INFO] Building Microsoft Azure SDK for AppService Management 1.0.0-beta.1
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-web ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 2 resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-web ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1157 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/implementation/WebSiteManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/implementation/WebSiteManagementClientImpl.java uses or overrides a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/implementation/WebSiteManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/PublicCertificateInner.java:[47,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.web.fluent.models.PublicCertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/CertificateInner.java:[148,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.web.fluent.models.CertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/CertificateInner.java:[234,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.web.fluent.models.CertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/models/CertificatePatchResource.java:[112,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.web.models.CertificatePatchResource
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/models/CertificatePatchResource.java:[198,49] cannot find symbol
-  symbol:   variable EMPTY_BYTE_ARRAY
-  location: class com.azure.resourcemanager.web.models.CertificatePatchResource
-[INFO] 5 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  14.473 s
-[INFO] Finished at: 2023-10-18T08:06:09Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-web: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/PublicCertificateInner.java:[47,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.web.fluent.models.PublicCertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/CertificateInner.java:[148,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.web.fluent.models.CertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/fluent/models/CertificateInner.java:[234,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.web.fluent.models.CertificateInner
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/models/CertificatePatchResource.java:[112,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.web.models.CertificatePatchResource
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-web/src/main/java/com/azure/resourcemanager/web/models/CertificatePatchResource.java:[198,49] cannot find symbol
-[ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
-[ERROR]   location: class com.azure.resourcemanager.web.models.CertificatePatchResource
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
