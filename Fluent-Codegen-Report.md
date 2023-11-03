@@ -1,4 +1,4 @@
-Generated at 2023-11-02T20:32:20.885231
+Generated at 2023-11-03T20:12:44.588793
 
 ## Success (239)
 <details>
@@ -421,8 +421,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.090 s
-[INFO] Finished at: 2023-11-02T18:39:20Z
+[INFO] Total time:  3.649 s
+[INFO] Finished at: 2023-11-03T18:34:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[35,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
@@ -489,8 +489,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.401 s
-[INFO] Finished at: 2023-11-02T18:48:47Z
+[INFO] Total time:  3.913 s
+[INFO] Finished at: 2023-11-03T18:42:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-deviceprovisioningservices: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[627,44] cannot find symbol
@@ -559,8 +559,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.745 s
-[INFO] Finished at: 2023-11-02T19:07:35Z
+[INFO] Total time:  4.938 s
+[INFO] Finished at: 2023-11-03T18:59:12Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-hybridnetwork: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/models/HelmUpgradeOptions.java:[64,19] wait() in com.azure.resourcemanager.hybridnetwork.models.HelmUpgradeOptions cannot override wait() in java.lang.Object
@@ -732,7 +732,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Application, Location, Device, AndroidMamPolicy, FlaggedUser, IOsmamPolicy, GroupItem, OperationResult, WipeDeviceOperationResult, FlaggedEnrolledApp]
+info    | FluentMapper | Add Inner to response types: [FlaggedEnrolledApp, FlaggedUser, IOsmamPolicy, Location, Device, Application, AndroidMamPolicy, OperationResult, WipeDeviceOperationResult, GroupItem]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:568)
@@ -797,8 +797,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.892 s
-[INFO] Finished at: 2023-11-02T19:11:00Z
+[INFO] Total time:  2.576 s
+[INFO] Finished at: 2023-11-03T19:02:16Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
@@ -860,8 +860,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  14.176 s
-[INFO] Finished at: 2023-11-02T19:15:22Z
+[INFO] Total time:  11.608 s
+[INFO] Finished at: 2023-11-03T19:06:02Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[34,13] constant string too long
@@ -2819,39 +2819,39 @@ info    | SchemaCleanup | Remove unused choice schema 'HubVirtualNetworkConnecti
 info    | SchemaCleanup | Remove unused choice schema 'NetworkOperationStatus'
 info    | FluentGen | Read YAML
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ExpressRouteCircuitConnection, Subnet, IpPrefixesList, BgpServiceCommunity, ApplicationSecurityGroup, AzureReachabilityReport, ConnectionResetSharedKey, AvailablePrivateEndpointType, VirtualNetworkGatewayConnectionListEntity, ExpressRouteGateway, P2SVpnConnectionHealth, ExpressRouteCrossConnectionPeering, NetworkVirtualApplianceConnection, MigratedPools, EndpointServiceResult, ExpressRouteGatewayList, ConnectivityConfiguration, BastionShareableLink, PublicIpAddress, SecurityPartnerProvider, DdosProtectionPlan, CustomIpPrefix, Probe, NetworkManagerDeploymentStatusListResult, PrivateDnsZoneGroup, RouteMap, AvailableProvidersList, NetworkConfigurationDiagnosticResponse, SignaturesOverridesList, RoutingIntent, InboundNatRule, Operation, Topology, BastionHost, NetworkProfile, NetworkInterface, BackendAddressPool, SecurityAdminConfiguration, ExpressRouteCircuitStats, DscpConfiguration, ExpressRouteCircuitAuthorization, VirtualNetwork, ServiceTagInformation, VpnSiteLink, LoadBalancingRule, ConnectionMonitorResult, ApplicationGatewayPrivateLinkResource, LoadBalancer, HubVirtualNetworkConnection, HubRouteTable, AzureFirewallFqdnTag, VpnServerConfigurationsResponse, ExpressRoutePort, ExpressRouteCircuitsRoutesTableSummaryListResult, AzureWebCategory, VpnConnection, ApplicationGatewayBackendHealthOnDemand, SignatureOverridesFilterValuesResponse, NetworkInterfaceTapConfiguration, ApplicationGatewayBackendHealth, QueryResults, FrontendIpConfiguration, PacketCaptureQueryStatusResult, P2SVpnGateway, VirtualNetworkPeering, ExpressRouteCircuit, SignaturesOverrides, NetworkManagerConnection, InboundSecurityRule, ApplicationGatewaySslPredefinedPolicy, VirtualRouter, ExpressRouteCrossConnection, VirtualNetworkTap, VpnSiteLinkConnection, NetworkManager, Usage, PeerExpressRouteCircuitConnection, NetworkManagerEffectiveSecurityAdminRulesListResult, VpnServerConfiguration, PrivateEndpoint, VpnSite, ApplicationGatewayPrivateEndpointConnection, AdminRuleCollection, VpnClientIPsecParameters, BgpConnection, BastionActiveSession, AvailableDelegation, ExpressRouteCrossConnectionsRoutesTableSummaryListResult, VirtualWanSecurityProviders, ExpressRouteCircuitsRoutesTableListResult, VirtualRouterPeering, ExpressRouteConnection, ApplicationGatewayAvailableWafRuleSetsResult, FlowLogInformation, BackendAddressInboundNatRulePortMappings, ExpressRoutePortsLocation, ServiceTagsListResult, ExpressRouteLink, ConnectionMonitorQueryResult, PrivateLinkServiceVisibility, RouteFilter, EffectiveRouteListResult, NetworkManagerCommit, PrivateLinkService, ExpressRoutePortAuthorization, AzureFirewall, SecurityGroupViewResult, ServiceEndpointPolicyDefinition, BgpPeerStatusListResult, ApplicationGatewayAvailableSslOptions, ConnectivityInformation, PacketCaptureResult, ActiveConnectivityConfigurationsListResult, NetworkVirtualAppliance, ServiceEndpointPolicy, IpAllocation, SwapResourceListResult, OutboundRule, BaseAdminRule, ActiveSecurityAdminRulesListResult, VirtualNetworkGatewayNatRule, BastionSessionState, AutoApprovedPrivateLinkService, VpnServerConfigurationPolicyGroup, FlowLog, IpGroup, ApplicationGatewayWafDynamicManifestResult, VirtualHubRouteTableV2, NetworkVirtualApplianceSku, VirtualHubEffectiveRouteList, NetworkInterfaceIpConfiguration, IpAddressAvailabilityResult, GenerateExpressRoutePortsLoaResult, FirewallPolicy, VpnGatewayNatRule, ExpressRouteCircuitsArpTableListResult, EffectiveRouteMapRouteList, ScopeConnection, FirewallPolicyRuleCollectionGroup, VirtualHub, AvailableServiceAlias, EffectiveNetworkSecurityGroupListResult, ExpressRouteProviderPortListResult, DnsNameAvailabilityResult, VirtualNetworkGateway, ApplicationGateway, NextHopResult, PublicIpPrefix, Route, ExpressRouteCircuitPeering, PrivateEndpointConnection, HubIpConfiguration, WebApplicationFirewallPolicy, VpnProfileResponse, StaticMember, ExpressRouteProviderPort, DdosCustomPolicy, RouteFilterRule, VirtualNetworkGatewayConnection, NatGateway, VerificationIpFlowResult, ExpressRouteServiceProvider, TroubleshootingResult, ResourceNavigationLinksListResult, VirtualApplianceSite, RouteTable, LocalNetworkGateway, VpnGateway, ConnectionSharedKey, VirtualWan, ExpressRouteConnectionList, NetworkGroup, SecurityRule, SwapResource, NetworkSecurityGroup, ServiceAssociationLinksListResult, VirtualNetworkUsage, NetworkManagerEffectiveConnectivityConfigurationListResult, GatewayRouteListResult, PublicIpDdosProtectionStatusResult, VpnClientConnectionHealthDetailListResult, NetworkWatcher]
-info    | FluentMapper | Add Inner for type 'Subnet': [HubIpConfigurationPropertiesFormat, PrivateEndpointProperties, IpConfigurationPropertiesFormat, IpConfigurationProfilePropertiesFormat, NetworkInterfaceIpConfigurationPropertiesFormat, FrontendIpConfigurationPropertiesFormat, PrivateLinkServiceIpConfigurationProperties]
-info    | FluentMapper | Add Inner for type 'HubIpConfigurationPropertiesFormat': []
+info    | FluentMapper | Add Inner to response types: [Subnet, DscpConfiguration, FrontendIpConfiguration, RouteTable, ServiceEndpointPolicyDefinition, HubRouteTable, BastionSessionState, VpnProfileResponse, ExpressRouteProviderPortListResult, VerificationIpFlowResult, ConnectivityInformation, P2SVpnConnectionHealth, VpnClientIPsecParameters, BgpServiceCommunity, VpnGateway, MigratedPools, PrivateDnsZoneGroup, AvailableDelegation, ExpressRouteCircuitsArpTableListResult, GenerateExpressRoutePortsLoaResult, Usage, ExpressRouteCircuitAuthorization, NetworkVirtualApplianceSku, BgpPeerStatusListResult, VirtualRouterPeering, RoutingIntent, ExpressRoutePort, NetworkVirtualApplianceConnection, NetworkGroup, VpnSite, PacketCaptureResult, ServiceAssociationLinksListResult, ExpressRoutePortsLocation, VpnClientConnectionHealthDetailListResult, ConnectionSharedKey, VirtualHub, AzureFirewall, ConnectionMonitorResult, VpnSiteLink, BastionShareableLink, DnsNameAvailabilityResult, NetworkSecurityGroup, ServiceTagsListResult, ScopeConnection, WebApplicationFirewallPolicy, Topology, ServiceEndpointPolicy, ExpressRouteCircuitPeering, ExpressRouteCircuit, VpnServerConfigurationsResponse, VirtualApplianceSite, NetworkManagerCommit, AzureFirewallFqdnTag, TroubleshootingResult, FlowLogInformation, FirewallPolicy, GatewayRouteListResult, PrivateLinkService, DdosProtectionPlan, ExpressRoutePortAuthorization, ApplicationGatewayBackendHealthOnDemand, NetworkManagerConnection, SwapResourceListResult, NetworkManager, VirtualWan, HubIpConfiguration, AzureWebCategory, NetworkVirtualAppliance, Route, ExpressRouteLink, Operation, ExpressRouteCircuitsRoutesTableListResult, NetworkManagerEffectiveSecurityAdminRulesListResult, InboundSecurityRule, SecurityAdminConfiguration, ExpressRouteProviderPort, ApplicationGatewayWafDynamicManifestResult, ServiceTagInformation, ApplicationGatewaySslPredefinedPolicy, ApplicationGatewayBackendHealth, SignatureOverridesFilterValuesResponse, VpnGatewayNatRule, PublicIpDdosProtectionStatusResult, NextHopResult, PrivateLinkServiceVisibility, IpPrefixesList, NetworkInterfaceIpConfiguration, EffectiveRouteMapRouteList, VirtualNetwork, ConnectionResetSharedKey, RouteMap, SwapResource, FlowLog, PacketCaptureQueryStatusResult, VirtualHubRouteTableV2, VirtualNetworkGatewayConnectionListEntity, ConnectionMonitorQueryResult, ApplicationGatewayAvailableWafRuleSetsResult, EffectiveNetworkSecurityGroupListResult, LocalNetworkGateway, ExpressRouteCircuitsRoutesTableSummaryListResult, ActiveSecurityAdminRulesListResult, CustomIpPrefix, RouteFilterRule, VirtualWanSecurityProviders, InboundNatRule, VpnServerConfigurationPolicyGroup, BgpConnection, EndpointServiceResult, LoadBalancer, VirtualHubEffectiveRouteList, AvailablePrivateEndpointType, FirewallPolicyRuleCollectionGroup, NetworkManagerDeploymentStatusListResult, VpnServerConfiguration, VirtualNetworkUsage, IpAllocation, AzureReachabilityReport, ConnectivityConfiguration, PeerExpressRouteCircuitConnection, Probe, BastionActiveSession, VirtualNetworkGatewayNatRule, VpnSiteLinkConnection, ExpressRouteCrossConnectionPeering, BackendAddressInboundNatRulePortMappings, OutboundRule, ApplicationGatewayPrivateLinkResource, ExpressRouteGatewayList, NetworkProfile, ExpressRouteGateway, NetworkManagerEffectiveConnectivityConfigurationListResult, AvailableServiceAlias, SecurityPartnerProvider, ApplicationSecurityGroup, VirtualNetworkGatewayConnection, NetworkInterfaceTapConfiguration, PrivateEndpoint, ExpressRouteCircuitStats, ExpressRouteConnectionList, StaticMember, BackendAddressPool, VirtualNetworkGateway, ActiveConnectivityConfigurationsListResult, SignaturesOverridesList, ExpressRouteCrossConnection, RouteFilter, P2SVpnGateway, VirtualNetworkPeering, VirtualNetworkTap, SecurityGroupViewResult, ExpressRouteCrossConnectionsRoutesTableSummaryListResult, BastionHost, IpGroup, NatGateway, NetworkInterface, VpnConnection, NetworkConfigurationDiagnosticResponse, ExpressRouteCircuitConnection, SecurityRule, LoadBalancingRule, AvailableProvidersList, ApplicationGatewayAvailableSslOptions, ApplicationGatewayPrivateEndpointConnection, NetworkWatcher, ApplicationGateway, AdminRuleCollection, QueryResults, SignaturesOverrides, ExpressRouteConnection, DdosCustomPolicy, VirtualRouter, PublicIpAddress, PrivateEndpointConnection, HubVirtualNetworkConnection, PublicIpPrefix, IpAddressAvailabilityResult, BaseAdminRule, EffectiveRouteListResult, AutoApprovedPrivateLinkService, ResourceNavigationLinksListResult, ExpressRouteServiceProvider]
+info    | FluentMapper | Add Inner for type 'Subnet': [NetworkInterfaceIpConfigurationPropertiesFormat, FrontendIpConfigurationPropertiesFormat, IpConfigurationProfilePropertiesFormat, PrivateLinkServiceIpConfigurationProperties, PrivateEndpointProperties, IpConfigurationPropertiesFormat, HubIpConfigurationPropertiesFormat]
+info    | FluentMapper | Add Inner for type 'NetworkInterfaceIpConfigurationPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'FrontendIpConfigurationPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'IpConfigurationProfilePropertiesFormat': [IpConfigurationProfile]
+info    | FluentMapper | Add Inner for type 'PrivateLinkServiceIpConfigurationProperties': [PrivateLinkServiceIpConfiguration]
 info    | FluentMapper | Add Inner for type 'PrivateEndpointProperties': []
 info    | FluentMapper | Add Inner for type 'IpConfigurationPropertiesFormat': [IpConfiguration]
 info    | FluentMapper | Add Inner for type 'IpConfiguration': [PublicIpAddressPropertiesFormat]
 info    | FluentMapper | Add Inner for type 'PublicIpAddressPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'IpConfigurationProfilePropertiesFormat': [IpConfigurationProfile]
-info    | FluentMapper | Add Inner for type 'NetworkInterfaceIpConfigurationPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'FrontendIpConfigurationPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'PrivateLinkServiceIpConfigurationProperties': [PrivateLinkServiceIpConfiguration]
-info    | FluentMapper | Add Inner for type 'PublicIpAddress': []
-info    | FluentMapper | Add Inner for type 'ExpressRouteCircuitStats': [ExpressRouteCircuitPeeringPropertiesFormat]
-info    | FluentMapper | Add Inner for type 'ExpressRouteCircuitPeeringPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'HubIpConfigurationPropertiesFormat': []
 info    | FluentMapper | Add Inner for type 'FrontendIpConfiguration': [VirtualNetworkTapPropertiesFormat]
 info    | FluentMapper | Add Inner for type 'VirtualNetworkTapPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'VirtualNetworkTap': [NetworkInterfaceTapConfigurationPropertiesFormat]
-info    | FluentMapper | Add Inner for type 'NetworkInterfaceTapConfigurationPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'PrivateEndpoint': [NetworkInterfacePropertiesFormat, ApplicationGatewayPrivateEndpointConnectionProperties, PrivateEndpointConnectionProperties]
-info    | FluentMapper | Add Inner for type 'NetworkInterfacePropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'ApplicationGatewayPrivateEndpointConnectionProperties': []
-info    | FluentMapper | Add Inner for type 'PrivateEndpointConnectionProperties': []
-info    | FluentMapper | Add Inner for type 'PrivateLinkService': []
-info    | FluentMapper | Add Inner for type 'NetworkInterfaceIpConfiguration': [ApplicationGatewayBackendHealthServer, InboundNatRulePropertiesFormat]
-info    | FluentMapper | Add Inner for type 'InboundNatRulePropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'VirtualNetworkGateway': [VirtualNetworkGatewayConnectionPropertiesFormat]
-info    | FluentMapper | Add Inner for type 'VirtualNetworkGatewayConnectionPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'NatGateway': [PublicIpPrefixPropertiesFormat]
-info    | FluentMapper | Add Inner for type 'PublicIpPrefixPropertiesFormat': []
 info    | FluentMapper | Add Inner for type 'RouteTable': [SubnetPropertiesFormat]
 info    | FluentMapper | Add Inner for type 'SubnetPropertiesFormat': []
-info    | FluentMapper | Add Inner for type 'LocalNetworkGateway': []
-info    | FluentMapper | Add Inner for type 'NetworkSecurityGroup': []
+info    | FluentMapper | Add Inner for type 'NetworkSecurityGroup': [NetworkInterfacePropertiesFormat]
+info    | FluentMapper | Add Inner for type 'NetworkInterfacePropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'PrivateLinkService': []
+info    | FluentMapper | Add Inner for type 'NetworkInterfaceIpConfiguration': [InboundNatRulePropertiesFormat, ApplicationGatewayBackendHealthServer]
+info    | FluentMapper | Add Inner for type 'InboundNatRulePropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'LocalNetworkGateway': [VirtualNetworkGatewayConnectionPropertiesFormat]
+info    | FluentMapper | Add Inner for type 'VirtualNetworkGatewayConnectionPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'PrivateEndpoint': [PrivateEndpointConnectionProperties, ApplicationGatewayPrivateEndpointConnectionProperties]
+info    | FluentMapper | Add Inner for type 'PrivateEndpointConnectionProperties': []
+info    | FluentMapper | Add Inner for type 'ApplicationGatewayPrivateEndpointConnectionProperties': []
+info    | FluentMapper | Add Inner for type 'ExpressRouteCircuitStats': [ExpressRouteCircuitPeeringPropertiesFormat]
+info    | FluentMapper | Add Inner for type 'ExpressRouteCircuitPeeringPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'VirtualNetworkGateway': []
+info    | FluentMapper | Add Inner for type 'VirtualNetworkTap': [NetworkInterfaceTapConfigurationPropertiesFormat]
+info    | FluentMapper | Add Inner for type 'NetworkInterfaceTapConfigurationPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'NatGateway': [PublicIpPrefixPropertiesFormat]
+info    | FluentMapper | Add Inner for type 'PublicIpPrefixPropertiesFormat': []
+info    | FluentMapper | Add Inner for type 'PublicIpAddress': []
 info    | FluentGen | Java template for client model
 warning | JavaPackage | Skip unit test for model 'ApplicationGatewayInner', caused by key 'keyVaultSecretId'
 warning | JavaPackage | Skip unit test for model 'ApplicationGatewayPropertiesFormat', caused by key 'keyVaultSecretId'
@@ -4290,323 +4290,1009 @@ WARNING: Illegal reflective access by com.google.googlejavaformat.java.RemoveUnu
 WARNING: Please consider reporting this to the maintainers of com.google.googlejavaformat.java.RemoveUnusedImports
 WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
 WARNING: All illegal access operations will be denied in a future release
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsStartPacketCaptureSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesGetStatusSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesGetVirtualMachineScaleSetPublicIpAddressSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListUsageSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsSetSharedKeySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PeerExpressRouteCircuitConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListAutoApprovedPrivateLinkServicesByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetVpnclientIpsecParametersSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksCheckIpAddressAvailabilitySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysVpnDeviceConfigurationScriptSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteLinksListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderExpressRouteProviderPortSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsStartPacketCaptureSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListCloudServiceRoleInstanceNetworkInterfacesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesListByRouteFilterSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerOutboundRulesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteLinksGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsResetConnectionSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceLoadBalancersListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableSslPredefinedPoliciesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerFrontendIpConfigurationsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailableServiceAliasesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesCheckPrivateLinkServiceVisibilityByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnSiteLinkConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetStatsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceNavigationLinksListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateEndpointConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsListLearnedRoutesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetEffectiveVirtualHubRoutesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ScopeConnectionsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSitesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsListByVpnGatewaySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListRoutesTableSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsListLearnedPrefixesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkPeeringsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderListActiveConnectivityConfigurationsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetPeeringStatsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersVerifyIpFlowSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysStartSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetAdvertisedRoutesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysDisconnectVirtualNetworkGatewayVpnConnectionsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DefaultSecurityRulesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerLoadBalancingRulesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesOverridesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListPrivateEndpointConnectionsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesCheckPrivateLinkServiceVisibilitySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsGetIkeSasSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailableResourceGroupDelegationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRouterPeeringsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysBackendHealthSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGenerateVpnProfileSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderCheckDnsNameAvailabilitySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysSetVpnclientIpsecParametersSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListCloudServiceRoleInstancePublicIpAddressesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderDisconnectActiveSessionsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysResetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayWafDynamicManifestsDefaultGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetTopologySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsListByVpnConnectionSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysGetSslPredefinedPolicySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsAssociatedWithVirtualWanListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableRequestHeadersSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsLocationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DefaultSecurityRulesGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/WebCategoriesGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysGetP2SVpnConnectionHealthSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceAssociationLinksListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionPeeringsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListArpTableSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersMigrateToIpBasedSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListVirtualMachineScaleSetVMPublicIpAddressesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteProviderPortsLocationListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetNetworkConfigurationDiagnosticSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailablePrivateEndpointTypesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayNatRulesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetTroubleshootingSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerNetworkInterfacesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesGetCloudServicePublicIpAddressSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteServiceProvidersListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailableEndpointServicesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosCustomPoliciesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetVirtualMachineScaleSetNetworkInterfaceSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersSetFlowLogConfigurationSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersSwapPublicIpAddressesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/InboundNatRulesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderDeleteBastionShareableLinkSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListAutoApprovedPrivateLinkServicesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetFlowLogStatusSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/HubRouteTablesGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceIpConfigurationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsResetConnectionSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailableServiceAliasesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetInboundRoutesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableWafRuleSetsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceTagsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListVirtualMachineScaleSetIpConfigurationsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/WebCategoriesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysListBySubscriptionSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesUpdatePrivateEndpointConnectionSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListEffectiveNetworkSecurityGroupsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsPacketCaptureSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetBgpPeerStatusSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableResponseHeadersSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderGetBastionShareableLinkSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsQuerySamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetEffectiveRouteTableSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubIpConfigurationDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteMapsCreateOrUpdateSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysSupportedVpnDevicesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/AvailablePrivateEndpointTypesListByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceIpConfigurationsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersUpdateTagsSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VipSwapGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesListSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansDeleteSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetByResourceGroupSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsGetSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f79313312703588135137131/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsListAdvertisedRoutesSamples.java
-[INFO] Writing clean file: /tmp/spotlessce78457c-cdf5-41e9-b9e3-fc67b8d8f7931331
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsStartPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesGetStatusSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesGetVirtualMachineScaleSetPublicIpAddressSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListUsageSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsSetSharedKeySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PeerExpressRouteCircuitConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListAutoApprovedPrivateLinkServicesByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetVpnclientIpsecParametersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksCheckIpAddressAvailabilitySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysVpnDeviceConfigurationScriptSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteLinksListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderExpressRouteProviderPortSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsStartPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListCloudServiceRoleInstanceNetworkInterfacesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesListByRouteFilterSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerOutboundRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteLinksGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsResetConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceLoadBalancersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableSslPredefinedPoliciesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerFrontendIpConfigurationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailableServiceAliasesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesCheckPrivateLinkServiceVisibilityByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSiteLinkConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetStatsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceNavigationLinksListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateEndpointConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsListLearnedRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetEffectiveVirtualHubRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ScopeConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSitesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsListByVpnGatewaySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListRoutesTableSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsListLearnedPrefixesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkPeeringsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderListActiveConnectivityConfigurationsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetPeeringStatsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersVerifyIpFlowSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysStartSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetAdvertisedRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysDisconnectVirtualNetworkGatewayVpnConnectionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DefaultSecurityRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerLoadBalancingRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesOverridesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListPrivateEndpointConnectionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesCheckPrivateLinkServiceVisibilitySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsGetIkeSasSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailableResourceGroupDelegationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRouterPeeringsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysBackendHealthSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGenerateVpnProfileSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderCheckDnsNameAvailabilitySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysSetVpnclientIpsecParametersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListCloudServiceRoleInstancePublicIpAddressesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderDisconnectActiveSessionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysResetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayWafDynamicManifestsDefaultGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetTopologySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsListByVpnConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysGetSslPredefinedPolicySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsAssociatedWithVirtualWanListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableRequestHeadersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsLocationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DefaultSecurityRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebCategoriesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysGetP2SVpnConnectionHealthSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceAssociationLinksListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionPeeringsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListArpTableSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersMigrateToIpBasedSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListVirtualMachineScaleSetVMPublicIpAddressesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteProviderPortsLocationListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetNetworkConfigurationDiagnosticSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubVirtualNetworkConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailablePrivateEndpointTypesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayNatRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetTroubleshootingSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerNetworkInterfacesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesGetCloudServicePublicIpAddressSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteServiceProvidersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailableEndpointServicesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosCustomPoliciesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetVirtualMachineScaleSetNetworkInterfaceSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersSetFlowLogConfigurationSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersSwapPublicIpAddressesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/InboundNatRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderDeleteBastionShareableLinkSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesListAutoApprovedPrivateLinkServicesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetFlowLogStatusSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubRouteTablesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceIpConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnLinkConnectionsResetConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailableServiceAliasesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetInboundRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnServerConfigurationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableWafRuleSetsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceTagsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListVirtualMachineScaleSetIpConfigurationsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitPeeringsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebCategoriesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysListBySubscriptionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesUpdatePrivateEndpointConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListEffectiveNetworkSecurityGroupsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetBgpPeerStatusSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableResponseHeadersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderGetBastionShareableLinkSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsQuerySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetEffectiveRouteTableSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubIpConfigurationDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteMapsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysSupportedVpnDevicesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailablePrivateEndpointTypesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceIpConfigurationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VipSwapGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsListAdvertisedRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysStartPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesOverridesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VipSwapListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysStopSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityAdminConfigurationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListCloudServicePublicIpAddressesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateEndpointConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateDnsZoneGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListArpTableSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubscriptionNetworkManagerConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRouterPeeringsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ManagementGroupNetworkManagerConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayNatRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesStopSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubIpConfigurationGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteMapsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsGetSharedKeySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubRouteTablesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSitesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsStartSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesListByVpnGatewaySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BgpServiceCommunitiesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerProbesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteMapsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysStopPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderSupportedSecurityProvidersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListCloudServiceNetworkInterfacesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsLocationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/OperationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerBackendAddressPoolsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayNatRulesListByVirtualNetworkGatewaySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateLinkResourcesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteMapsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderPutBastionShareableLinkSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerFrontendIpConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysListConnectionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerOutboundRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubRouteTablesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesOverridesPatchSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetTroubleshootingResultSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetVpnProfilePackageUrlSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersListInboundNatRulePortMappingsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListRoutesTableSummarySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualAppliancesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityPartnerProvidersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSkusGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsUnprepareNetworkPoliciesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysStopPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSiteLinksGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetNextHopSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/HubRouteTablesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/InboundNatRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRouterPeeringsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPolicyDefinitionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VipSwapCreateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LocalNetworkGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayWafDynamicManifestsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesDdosProtectionStatusSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/InboundSecurityRuleOperationCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFilterRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetAzureReachabilityReportSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesFilterValuesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosCustomPoliciesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPoliciesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityAdminConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyRuleCollectionGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationSecurityGroupsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysResetVpnClientSharedKeySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesGetPrivateEndpointConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderListActiveSecurityAdminRulesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysResetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableSslOptionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectivityConfigurationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsResetSharedKeySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfaceTapConfigurationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateEndpointsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/InboundNatRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkSecurityGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListAvailableServerVariablesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ScopeConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/InboundNatRulesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderGeneratevirtualwanvpnserverconfigurationvpnprofileSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSiteLinksListByVpnSiteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsUpdateGroupsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagerDeploymentStatusOperationListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersListAvailableProvidersSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityAdminConfigurationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsPrepareNetworkPoliciesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkPeeringsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SubnetsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkVirtualApplianceConnectionsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSitesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysDisconnectP2SVpnConnectionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpAddressesListVirtualMachineScaleSetPublicIpAddressesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosCustomPoliciesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListVirtualMachineScaleSetNetworkInterfacesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ScopeConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagersPatchSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PrivateLinkServicesDeletePrivateEndpointConnectionSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsStopSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallFqdnTagsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetLearnedRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubIpConfigurationCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PeerExpressRouteCircuitConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysGenerateVpnProfileSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ScopeConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubRouteTableV2SGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubIpConfigurationListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkProfilesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConfigurationPolicyGroupsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionPeeringsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PublicIpPrefixesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsStopPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkManagerCommitsPostSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetCloudServiceNetworkInterfaceSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosCustomPoliciesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/BastionHostsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysGetP2SVpnConnectionHealthDetailedSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionPeeringsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnGatewaysStartPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderListNetworkManagerEffectiveSecurityAdminRulesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsStopPacketCaptureSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysResetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/WebApplicationFirewallPoliciesListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DdosProtectionPlansGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkPeeringsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRoutersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConnectionMonitorsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersGetVMSecurityRulesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateEndpointConnectionsUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpGroupsListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSkusListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConfigurationPolicyGroupsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubBgpConnectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysBackendHealthOnDemandSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGetVpnclientConnectionHealthSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerLoadBalancingRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/SecurityAdminConfigurationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AzureFirewallsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/PacketCapturesCreateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListDdosProtectionStatusSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysGeneratevpnclientpackageSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualApplianceSitesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderListNetworkManagerEffectiveConnectivityConfigurationsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkWatchersCheckConnectivitySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteFiltersListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkTapsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RoutingIntentCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FirewallPolicyIdpsSignaturesOverridesPutSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortAuthorizationsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionsListRoutesTableSummarySamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkPeeringsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworksListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/LoadBalancerProbesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/DscpConfigurationListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRoutePortsGenerateLoaSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConfigurationPolicyGroupsListByVpnServerConfigurationSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/FlowLogsUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/UsagesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/CustomIpPrefixesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/StaticMembersCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/IpAllocationsGetByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualHubsGetOutboundRoutesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayNatRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewaysListByResourceGroupSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRuleCollectionsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCrossConnectionPeeringsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ResourceProviderGetActiveSessionsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NatRulesCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitAuthorizationsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ApplicationGatewayPrivateEndpointConnectionsGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AdminRulesGetSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewayConnectionsGetIkeSasSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualRouterPeeringsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesGetVirtualMachineScaleSetIpConfigurationSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceEndpointPoliciesUpdateTagsSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteCircuitsListRoutesTableSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualNetworkGatewaysDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/P2SVpnGatewaysListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/AvailableDelegationsListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VirtualWansListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/VpnSitesConfigurationDownloadSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ExpressRouteConnectionsCreateOrUpdateSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/NetworkInterfacesListVirtualMachineScaleSetVMNetworkInterfacesSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ServiceTagInformationListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/ConfigurationPolicyGroupsDeleteSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/samples/java/com/azure/resourcemanager/network/generated/RouteTablesListSamples.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnGatewayIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignaturesOverrides.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayBackendHealthOnDemand.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayPolicyGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnServerConfigurationsAssociatedWithVirtualWans.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConfigurationGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AdminRuleCollectionListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignatures.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitReference.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Subnet.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitPeeringListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FlowLogListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateLinkServiceConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIntrusionDetectionProtocol.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RouteTable.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayCustomErrorStatusCode.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationSecurityGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/HubRouteTables.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnServerConfigVpnClientRevokedCertificate.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/P2SConnectionConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkEncryptionEnforcement.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceIpConfigurationPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RouteMapActionType.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/StaticMember.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallFqdnTags.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BastionActiveSession.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualRouter.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DeviceProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkVirtualApplianceListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkVirtualApplianceSkuInstances.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayPolicyGroupMember.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ManagedServiceIdentity.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListVpnGatewayNatRulesResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteServiceProviderBandwidthsOffered.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerConnectionListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DdosCustomPolicy.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnLinkConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DefaultSecurityRules.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorEndpointFilter.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkWatchers.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/UsagesListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayWafDynamicManifests.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VipSwaps.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PublicIpAddressListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitConnectionListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/P2SVpnConnectionHealthRequest.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayNatRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayHeaderConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorEndpointScope.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityPartnerProvider.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/TopologyAssociation.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DdosCustomPolicies.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkPeerings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceIpConfigurationPrivateLinkConnectionProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/QueryTroubleshootingParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateEndpoints.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RouteTables.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualHubRouteTableV2S.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/StaticRoute.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PublicIpDdosProtectionStatusResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitsArpTableListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureReachabilityReportItem.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Action.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateLinkService.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationSecurityGroupListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnDeviceScriptParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AdminState.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundSecurityRules.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AdminRuleCollections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/StaticRoutesConfig.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DscpConfigurations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListHubRouteTablesResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIntrusionDetectionSignatureSpecification.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceTagInformationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnSiteLinkConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicySku.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectivityParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceEndpointPolicyListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PacketCaptureResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpConfigurationBgpPeeringAddress.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PublicIpPrefixPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NatRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ManagedServiceIdentityUserAssignedIdentities.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitRoutesTable.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayClientRevocationOptions.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerDeploymentStatusOperations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualRouterListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ContainerNetworkInterface.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BastionHostIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpAllocations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PublicIpPrefixListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/OperationDisplay.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnLinkProviderProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkTapListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGateway.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteServiceProviders.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/HopLink.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListRouteMapsResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ResourceIdentityType.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteGateway.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayCustomError.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayLoadDistributionTarget.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/TrafficSelectorPolicy.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/GroupByUserSession.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityPartnerProviderConnectionStatus.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuit.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallNetworkRuleCollection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityRuleAssociations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/OwaspCrsExclusionEntrySelectorMatchOperator.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BgpServiceCommunities.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewaySku.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PeerExpressRouteCircuitConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkConfigurationDiagnosticParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AddressSpace.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DscpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayRedirectConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleCollection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/TunnelConnectionHealth.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ChildResource.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundNatRuleListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SubnetPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LoadBalancerFrontendIpConfigurationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallIpGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceEndpointPolicyDefinition.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCrossConnections.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkSecurityGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkListUsageResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/OperationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerEffectiveSecurityAdminRulesListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BackendAddressInboundNatRulePortMappings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationSecurityGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkConfigurationDiagnosticResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceIpConfigurations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AvailableResourceGroupDelegations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityGroupViewParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateLinkServiceIpConfigurationProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PolicySettingsLogScrubbing.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallSku.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SignatureOverridesFilterValuesQuery.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RoutingConfigurationNfv.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/CustomDnsConfigPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleCollectionType.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnSiteLinkConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateEndpointProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PublicIpAddressDnsSettingsDomainNameLabelScope.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/EffectiveNetworkSecurityGroupListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/GatewayLoadBalancerTunnelInterface.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ManagedRuleOverride.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebApplicationFirewallPolicies.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebApplicationFirewallPolicyResourceState.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Sku.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ContainerNetworkInterfaceIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIntrusionDetectionConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnPacketCaptureStartParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Hub.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnClientConnectionHealthDetailListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RadiusServer.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagers.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AvailableDelegationsResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BgpSettings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/CrossTenantScopes.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebApplicationFirewallScrubbingState.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyLogAnalyticsResources.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceIpConfigurationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewaySslCipherSuite.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SignatureOverridesFilterValuesResponse.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IdpsQueryObject.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Parameter.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LoadBalancerVipSwapRequest.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewalls.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ActiveConnectivityConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PacketCaptureQueryStatusResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerPropertiesNetworkManagerScopes.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnClientRootCertificate.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnSitesConfigurations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkVirtualApplianceSkuListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallRCAction.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayRuleSetStatusOptions.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayBackendHealthServer.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DdosSettings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VnetRoute.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCrossConnectionListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateDnsZoneConfig.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyLogAnalyticsWorkspace.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleApplicationProtocolType.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallNatRCAction.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceTapConfigurationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitPeering.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewall.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BgpServiceCommunityListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/EffectiveNetworkSecurityGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/HttpHeader.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorEndpointFilterItem.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BreakOutCategoryPolicies.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallApplicationRuleCollection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkConfigurationDiagnosticResponse.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleCollectionGroupListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorEndpointScopeItem.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/QosIpRange.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleCollectionGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ManagedRuleGroupOverride.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityPartnerProviders.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorOutput.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePortsLocation.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NatGatewaySku.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceAssociationLink.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnClientConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkBgpCommunities.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePortsLocations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/UsageName.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteProviderPortsLocations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayBackendHealthServerHealth.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualWanSecurityProvider.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitsRoutesTableSummaryListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayProbe.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureReachabilityReport.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/GatewayCustomBgpIpAddressIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RoutingIntents.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundNatRulePropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/QosPortRange.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Criterion.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnClientIPsecParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundSecurityRuleOperations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DefaultAdminRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PeerRoute.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/HttpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayAutoScaleConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGateways.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureReachabilityReportLocation.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityPartnerProviderListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/P2SVpnGateways.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/DdosProtectionPlans.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RoutingPolicy.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateEndpointIpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/TroubleshootingParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/P2SVpnProfileParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundNatRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Operations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayFirewallExclusion.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityRuleListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkDdosProtectionStatusResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitPeeringConfig.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateLinkServiceListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyFilterRuleCollectionActionType.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListVpnServerConfigurationsResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayAutoscaleConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayUrlConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpAllocationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayRewriteRuleCondition.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualHubRouteTableV2.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePort.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnSiteLinks.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayWebApplicationFirewallConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebApplicationFirewallPolicyListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ScopeConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SecurityAdminConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualApplianceSkus.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/TopologyResource.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Routes.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnGateway.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayAvailableSslPredefinedPolicies.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RouteMapRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebCategories.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkSecurityGroupResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ActiveDefaultSecurityAdminRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PropagatedRouteTableNfv.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateLinkServiceConnectionState.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePortAuthorizations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectivityGroupItem.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayFirewallRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkVirtualAppliance.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Ipv6CircuitConnectionConfig.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BastionHostListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RetentionPolicyParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/StaticMembers.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCrossConnectionPeering.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/OperationPropertiesFormatServiceSpecification.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayBackendHttpSettings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LocalNetworkGateways.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceTagInformations.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/PrivateEndpointConnectionListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExclusionManagedRuleGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LocalNetworkGatewayListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AadAuthenticationParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewaySslPolicy.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGateways.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FilterItems.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/StaticMemberListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/RouteFilter.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorTestConfigurationProtocol.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/CheckPrivateLinkServiceVisibilityRequest.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundNatPool.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AvailableProvidersListCity.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListVirtualHubIpConfigurationResults.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCrossConnectionPeeringList.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LoadBalancerBackendAddress.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayNatRules.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Dimension.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualWan.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/GetOutboundRoutesParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorQueryResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/IpConfigurationProfile.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePortListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkInterfaceTapConfigurationPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerDeploymentStatusListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuitRoutesTableSummary.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyIdpsSignaturesFilterValues.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallPacketCaptureRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorEndpoint.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRoutePortAuthorization.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/Ipv6ExpressRouteCircuitPeeringConfig.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnConnectionPacketCaptureStartParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayAutoScaleBounds.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayRewriteRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionStateSnapshot.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListVpnSiteLinkConnectionsResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteServiceProviderListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AvailablePrivateEndpointTypes.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkTaps.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkTapPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/O365PolicyProperties.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayFirewallRuleSet.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/MatchCondition.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/WebApplicationFirewallMatchVariable.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceEndpointPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/EffectiveRouteMapRoute.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnServerConfigRadiusClientRootCertificate.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayConnectionStatus.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnLinkBgpSettings.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnServerConfigurationPolicyGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnServerConfigRadiusServerRootCertificate.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualApplianceSites.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ExpressRouteCircuits.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AzureFirewallPacketCaptureFlags.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LogSpecification.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerCommit.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyRuleCollectionGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualHubRouteV2.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/InboundSecurityRule.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SingleQueryResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayFirewallDisabledRuleGroup.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnConnection.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/LoadBalancerLoadBalancingRules.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/BastionSessionDeleteResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorTcpConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/EffectiveRoutesParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/HubPublicIpAddresses.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/AvailablePrivateEndpointTypesResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayPrivateLinkConfiguration.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectivityConfigurationListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SignaturesOverrides.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VpnGatewayPacketCaptureStopParameters.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorSource.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkGatewayConnectionListEntity.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkSecurityGroupListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/FirewallPolicyFilterRuleCollectionAction.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/NetworkManagerCommits.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayBackendAddress.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ApplicationGatewayWafDynamicManifestResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/OwaspCrsExclusionEntryMatchVariable.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SubnetListResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/SessionIds.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConnectionMonitorDestination.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualNetworkTap.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/EffectiveNetworkSecurityGroupAssociation.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/VirtualHub.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ServiceTagInformationPropertiesFormat.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ConfigurationPolicyGroups.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/main/java/com/azure/resourcemanager/network/models/ListVpnServerConfigurationPolicyGroupsResult.java
+[INFO] Writing clean file: /tmp/spotless2f098291-c1f3-4f82-9426-e0d43691409e9347540599177484648/src/ma
 ```
 **stderr**
 ```
@@ -4650,8 +5336,8 @@ WARNING: All illegal access operations will be denied in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.402 s
-[INFO] Finished at: 2023-11-02T19:54:56Z
+[INFO] Total time:  2.920 s
+[INFO] Finished at: 2023-11-03T19:40:32Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -4708,8 +5394,8 @@ WARNING: All illegal access operations will be denied in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  16.764 s
-[INFO] Finished at: 2023-11-02T20:13:47Z
+[INFO] Total time:  13.427 s
+[INFO] Finished at: 2023-11-03T19:56:49Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[115,61] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -4782,8 +5468,8 @@ WARNING: All illegal access operations will be denied in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.771 s
-[INFO] Finished at: 2023-11-02T20:23:20Z
+[INFO] Total time:  7.025 s
+[INFO] Finished at: 2023-11-03T20:04:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-testbase: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/test/java/com/azure/resourcemanager/testbase/generated/PackagesCreateMockTests.java:[29,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.testbase.models.Test
