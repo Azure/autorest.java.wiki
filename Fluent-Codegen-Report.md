@@ -1,8 +1,8 @@
-Generated at 2024-02-23T19:25:41.023296
+Generated at 2024-02-24T19:24:35.142487
 
-## Success (245)
+## Success (227)
 <details>
-<summary>RP count: 245</summary>
+<summary>RP count: 227</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -19,10 +19,8 @@ Generated at 2024-02-23T19:25:41.023296
 - applicationinsights
 - appplatform
 - attestation
-- authorization
 - automanage
 - automation
-- azure-kusto
 - azureactivedirectory
 - azurearcdata
 - azuredata
@@ -36,7 +34,6 @@ Generated at 2024-02-23T19:25:41.023296
 - billing
 - billingbenefits
 - blockchain
-- blueprint
 - botservice
 - cdn
 - changeanalysis
@@ -49,27 +46,21 @@ Generated at 2024-02-23T19:25:41.023296
 - confidentialledger
 - confluent
 - connectedvmware
-- consumption
 - containerinstance
 - containerregistry
 - containerstorage
-- cost-management
 - cpim
 - customer-insights
 - customerlockbox
 - customproviders
 - dashboard
 - databasewatcher
-- databoxedge
 - databricks
 - datacatalog
 - datadog
 - datafactory
 - datalake-analytics
 - datalake-store
-- datamigration
-- dataprotection
-- datashare
 - desktopvirtualization
 - devcenter
 - developerhub
@@ -113,7 +104,6 @@ Generated at 2024-02-23T19:25:41.023296
 - hybridconnectivity
 - hybriddatamanager
 - hybridkubernetes
-- hybridnetwork
 - imagebuilder
 - iotcentral
 - iothub
@@ -130,7 +120,6 @@ Generated at 2024-02-23T19:25:41.023296
 - m365securityandcompliance
 - machinelearningcompute
 - machinelearningexperimentation
-- machinelearningservices
 - maintenance
 - managednetwork
 - managednetworkfabric
@@ -185,7 +174,6 @@ Generated at 2024-02-23T19:25:41.023296
 - quota
 - recommendationsservice
 - recoveryservices
-- recoveryservicesbackup
 - recoveryservicesdatareplication
 - recoveryservicessiterecovery
 - redhatopenshift
@@ -205,9 +193,7 @@ Generated at 2024-02-23T19:25:41.023296
 - search
 - securityandcompliance
 - securitydevops
-- securityinsights
 - serialconsole
-- service-map
 - servicebus
 - servicefabric
 - servicefabricmanagedclusters
@@ -232,10 +218,7 @@ Generated at 2024-02-23T19:25:41.023296
 - streamanalytics
 - subscription
 - support
-- synapse
 - syntex
-- testbase
-- timeseriesinsights
 - trafficmanager
 - vi
 - videoanalyzer
@@ -248,20 +231,36 @@ Generated at 2024-02-23T19:25:41.023296
 - windowsesu
 - windowsiot
 - workloadmonitor
-- workloads
 </details>
 
 ## Failure at Codegen (0)
 
-## Failure at Build (8)
+## Failure at Build (25)
+- authorization
+- azure-kusto
+- blueprint
+- consumption
 - cosmos-db
+- cost-management
 - databox
+- databoxedge
+- datamigration
+- dataprotection
+- datashare
 - deviceprovisioningservices
-- iotspaces
+- hybridnetwork
 - logic
+- machinelearningservices
 - network
+- recoveryservicesbackup
 - resourcegraph
+- securityinsights
+- service-map
 - sql
+- synapse
+- testbase
+- timeseriesinsights
+- workloads
 
 ## Logs
 <details>
@@ -300,6 +299,228 @@ fatal   | Error: 2 errors occured -- cannot continue.
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin pre-namer reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>authorization</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-authorization >----
+[INFO] Building Microsoft Azure SDK for Authorization Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-authorization ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-authorization ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 422 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/implementation/AuthorizationManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/implementation/AuthorizationManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/implementation/AuthorizationManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/AzureRolesAssignedOutsidePimAlertConfigurationProperties.java:[27,9] cannot find symbol
+  symbol:   method withAlertConfigurationType(java.lang.String)
+  location: class com.azure.resourcemanager.authorization.models.AzureRolesAssignedOutsidePimAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/TooManyPermanentOwnersAssignedToResourceAlertConfigurationProperties.java:[41,9] cannot find symbol
+  symbol:   method withAlertConfigurationType(java.lang.String)
+  location: class com.azure.resourcemanager.authorization.models.TooManyPermanentOwnersAssignedToResourceAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/DuplicateRoleCreatedAlertConfigurationProperties.java:[27,9] cannot find symbol
+  symbol:   method withAlertConfigurationType(java.lang.String)
+  location: class com.azure.resourcemanager.authorization.models.DuplicateRoleCreatedAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/TooManyOwnersAssignedToResourceAlertConfigurationProperties.java:[41,9] cannot find symbol
+  symbol:   method withAlertConfigurationType(java.lang.String)
+  location: class com.azure.resourcemanager.authorization.models.TooManyOwnersAssignedToResourceAlertConfigurationProperties
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.604 s
+[INFO] Finished at: 2024-02-24T18:10:18Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-authorization: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/AzureRolesAssignedOutsidePimAlertConfigurationProperties.java:[27,9] cannot find symbol
+[ERROR]   symbol:   method withAlertConfigurationType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.authorization.models.AzureRolesAssignedOutsidePimAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/TooManyPermanentOwnersAssignedToResourceAlertConfigurationProperties.java:[41,9] cannot find symbol
+[ERROR]   symbol:   method withAlertConfigurationType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.authorization.models.TooManyPermanentOwnersAssignedToResourceAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/DuplicateRoleCreatedAlertConfigurationProperties.java:[27,9] cannot find symbol
+[ERROR]   symbol:   method withAlertConfigurationType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.authorization.models.DuplicateRoleCreatedAlertConfigurationProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-authorization/src/main/java/com/azure/resourcemanager/authorization/models/TooManyOwnersAssignedToResourceAlertConfigurationProperties.java:[41,9] cannot find symbol
+[ERROR]   symbol:   method withAlertConfigurationType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.authorization.models.TooManyOwnersAssignedToResourceAlertConfigurationProperties
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>azure-kusto</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-azurekusto >-----
+[INFO] Building Microsoft Azure SDK for Kusto Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-azurekusto ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-azurekusto ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 262 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/implementation/KustoManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/implementation/KustoManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/implementation/KustoManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/CosmosDbDataConnection.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.azurekusto.models.CosmosDbDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/ReadWriteDatabase.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.Kind)
+  location: class com.azure.resourcemanager.azurekusto.models.ReadWriteDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/IotHubDataConnection.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.azurekusto.models.IotHubDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/EventGridDataConnection.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.azurekusto.models.EventGridDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/ReadOnlyFollowingDatabase.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.Kind)
+  location: class com.azure.resourcemanager.azurekusto.models.ReadOnlyFollowingDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/EventHubDataConnection.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.azurekusto.models.EventHubDataConnection
+[INFO] 6 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.772 s
+[INFO] Finished at: 2024-02-24T18:11:43Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurekusto: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/CosmosDbDataConnection.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.CosmosDbDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/ReadWriteDatabase.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.Kind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.ReadWriteDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/IotHubDataConnection.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.IotHubDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/EventGridDataConnection.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.EventGridDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/ReadOnlyFollowingDatabase.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.Kind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.ReadOnlyFollowingDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azure-kusto/src/main/java/com/azure/resourcemanager/azurekusto/models/EventHubDataConnection.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.azurekusto.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.azurekusto.models.EventHubDataConnection
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>blueprint</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-blueprint >------
+[INFO] Building Microsoft Azure SDK for Blueprint Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-blueprint ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-blueprint ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 97 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/implementation/BlueprintManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/implementation/BlueprintManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/implementation/BlueprintManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/PolicyAssignmentArtifact.java:[38,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+  location: class com.azure.resourcemanager.blueprint.models.PolicyAssignmentArtifact
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/TemplateArtifact.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+  location: class com.azure.resourcemanager.blueprint.models.TemplateArtifact
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/RoleAssignmentArtifact.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+  location: class com.azure.resourcemanager.blueprint.models.RoleAssignmentArtifact
+[INFO] 3 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.784 s
+[INFO] Finished at: 2024-02-24T18:15:17Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-blueprint: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/PolicyAssignmentArtifact.java:[38,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+[ERROR]   location: class com.azure.resourcemanager.blueprint.models.PolicyAssignmentArtifact
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/TemplateArtifact.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+[ERROR]   location: class com.azure.resourcemanager.blueprint.models.TemplateArtifact
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-blueprint/src/main/java/com/azure/resourcemanager/blueprint/models/RoleAssignmentArtifact.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.blueprint.models.ArtifactKind)
+[ERROR]   location: class com.azure.resourcemanager.blueprint.models.RoleAssignmentArtifact
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -355,14 +576,14 @@ warning | Modeler/MissingType | The schema 'InfoField' has no type or format inf
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'OfferTermInfo' -> 'OfferTermInfoAutoGenerated'
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelbe00ec6e-0ce0-4d11-89f4-8aaa7a03cf2a2924271461287019127
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model3581631d-d37a-456a-bf49-886f05bb7dd016782609290637985196
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | ErrorTypeNormalization | Rename error from 'ErrorObjectResponse' to 'ManagementError'
 info    | ErrorTypeNormalization | Rename error from 'ManagementError' to 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'RateCardQueryParameters'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ResourceRateCardInfo, UsageAggregation]
+info    | FluentMapper | Add Inner to response types: [UsageAggregation, ResourceRateCardInfo]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:579)
@@ -372,7 +593,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent fou
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:135)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:52)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:94)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:176)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:192)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:161)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:101)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:222)
@@ -388,6 +609,78 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent fou
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin fluentgen reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>consumption</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----< com.azure.resourcemanager:azure-resourcemanager-consumption >-----
+[INFO] Building Microsoft Azure SDK for Consumption Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-consumption ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-consumption ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 227 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/implementation/ConsumptionManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/implementation/ConsumptionManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/implementation/ConsumptionManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/LegacyUsageDetail.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.consumption.models.UsageDetailsKind)
+  location: class com.azure.resourcemanager.consumption.models.LegacyUsageDetail
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/ModernReservationRecommendation.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.consumption.models.ReservationRecommendationKind)
+  location: class com.azure.resourcemanager.consumption.models.ModernReservationRecommendation
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/ModernUsageDetail.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.consumption.models.UsageDetailsKind)
+  location: class com.azure.resourcemanager.consumption.models.ModernUsageDetail
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/LegacyReservationRecommendation.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.consumption.models.ReservationRecommendationKind)
+  location: class com.azure.resourcemanager.consumption.models.LegacyReservationRecommendation
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.378 s
+[INFO] Finished at: 2024-02-24T18:19:44Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-consumption: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/LegacyUsageDetail.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.consumption.models.UsageDetailsKind)
+[ERROR]   location: class com.azure.resourcemanager.consumption.models.LegacyUsageDetail
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/ModernReservationRecommendation.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.consumption.models.ReservationRecommendationKind)
+[ERROR]   location: class com.azure.resourcemanager.consumption.models.ModernReservationRecommendation
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/ModernUsageDetail.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.consumption.models.UsageDetailsKind)
+[ERROR]   location: class com.azure.resourcemanager.consumption.models.ModernUsageDetail
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-consumption/src/main/java/com/azure/resourcemanager/consumption/models/LegacyReservationRecommendation.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.consumption.models.ReservationRecommendationKind)
+[ERROR]   location: class com.azure.resourcemanager.consumption.models.LegacyReservationRecommendation
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -438,8 +731,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.083 s
-[INFO] Finished at: 2024-02-23T18:20:49Z
+[INFO] Total time:  5.594 s
+[INFO] Finished at: 2024-02-24T18:21:20Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-cosmosdb: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cosmos-db/src/main/java/com/azure/resourcemanager/cosmosdb/implementation/CassandraClustersClientImpl.java:[1618,9] method beginInvokeCommandAsync(java.lang.String,java.lang.String,com.azure.resourcemanager.cosmosdb.models.CommandPostBody) is already defined in class com.azure.resourcemanager.cosmosdb.implementation.CassandraClustersClientImpl
@@ -455,6 +748,72 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR]   attempting to assign weaker access privileges; was public
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cosmos-db/src/main/java/com/azure/resourcemanager/cosmosdb/implementation/CassandraClustersClientImpl.java:[1345,9] beginInvokeCommandAsync(java.lang.String,java.lang.String,com.azure.resourcemanager.cosmosdb.models.CommandPostBody) in com.azure.resourcemanager.cosmosdb.implementation.CassandraClustersClientImpl cannot implement beginInvokeCommandAsync(java.lang.String,java.lang.String,com.azure.resourcemanager.cosmosdb.models.CommandPostBody) in com.azure.resourcemanager.cosmosdb.fluent.CassandraClustersClient
 [ERROR]   attempting to assign weaker access privileges; was public
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>cost-management</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-costmanagement >---
+[INFO] Building Microsoft Azure SDK for CostManagement Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-costmanagement ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-costmanagement ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 358 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/CostManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/CostManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/implementation/CostManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/SavingsPlanUtilizationSummary.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.BenefitKind)
+  location: class com.azure.resourcemanager.costmanagement.models.SavingsPlanUtilizationSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/TagInheritanceSetting.java:[30,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.SettingsKind)
+  location: class com.azure.resourcemanager.costmanagement.models.TagInheritanceSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/IncludedQuantityUtilizationSummary.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.BenefitKind)
+  location: class com.azure.resourcemanager.costmanagement.models.IncludedQuantityUtilizationSummary
+[INFO] 3 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.155 s
+[INFO] Finished at: 2024-02-24T18:21:52Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-costmanagement: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/SavingsPlanUtilizationSummary.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.BenefitKind)
+[ERROR]   location: class com.azure.resourcemanager.costmanagement.models.SavingsPlanUtilizationSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/TagInheritanceSetting.java:[30,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.SettingsKind)
+[ERROR]   location: class com.azure.resourcemanager.costmanagement.models.TagInheritanceSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cost-management/src/main/java/com/azure/resourcemanager/costmanagement/models/IncludedQuantityUtilizationSummary.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.costmanagement.models.BenefitKind)
+[ERROR]   location: class com.azure.resourcemanager.costmanagement.models.IncludedQuantityUtilizationSummary
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -500,12 +859,456 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.670 s
-[INFO] Finished at: 2024-02-23T18:23:06Z
+[INFO] Total time:  2.811 s
+[INFO] Finished at: 2024-02-24T18:23:34Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[35,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
 [ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>databoxedge</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----< com.azure.resourcemanager:azure-resourcemanager-databoxedge >-----
+[INFO] Building Microsoft Azure SDK for DataBoxEdge Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-databoxedge ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-databoxedge ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 377 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/implementation/DataBoxEdgeManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/implementation/DataBoxEdgeManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/implementation/DataBoxEdgeManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/IoTAddon.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.AddonType)
+  location: class com.azure.resourcemanager.databoxedge.models.IoTAddon
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/PeriodicTimerEventTrigger.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.TriggerEventType)
+  location: class com.azure.resourcemanager.databoxedge.models.PeriodicTimerEventTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/MecRole.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+  location: class com.azure.resourcemanager.databoxedge.models.MecRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/FileEventTrigger.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.TriggerEventType)
+  location: class com.azure.resourcemanager.databoxedge.models.FileEventTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/CloudEdgeManagementRole.java:[40,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+  location: class com.azure.resourcemanager.databoxedge.models.CloudEdgeManagementRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/IoTRole.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+  location: class com.azure.resourcemanager.databoxedge.models.IoTRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/ArcAddon.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.AddonType)
+  location: class com.azure.resourcemanager.databoxedge.models.ArcAddon
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/KubernetesRole.java:[43,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+  location: class com.azure.resourcemanager.databoxedge.models.KubernetesRole
+[INFO] 8 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.395 s
+[INFO] Finished at: 2024-02-24T18:23:56Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databoxedge: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/IoTAddon.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.AddonType)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.IoTAddon
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/PeriodicTimerEventTrigger.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.TriggerEventType)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.PeriodicTimerEventTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/MecRole.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.MecRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/FileEventTrigger.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.TriggerEventType)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.FileEventTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/CloudEdgeManagementRole.java:[40,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.CloudEdgeManagementRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/IoTRole.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.IoTRole
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/ArcAddon.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.AddonType)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.ArcAddon
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databoxedge/src/main/java/com/azure/resourcemanager/databoxedge/models/KubernetesRole.java:[43,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.databoxedge.models.RoleTypes)
+[ERROR]   location: class com.azure.resourcemanager.databoxedge.models.KubernetesRole
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>datamigration</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-datamigration >----
+[INFO] Building Microsoft Azure SDK for DataMigration Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-datamigration ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-datamigration ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 485 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/implementation/DataMigrationManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/implementation/DataMigrationManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/implementation/DataMigrationManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MigrateMISyncCompleteCommandProperties.java:[40,9] cannot find symbol
+  symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+  location: class com.azure.resourcemanager.datamigration.models.MigrateMISyncCompleteCommandProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbCancelCommand.java:[34,9] cannot find symbol
+  symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+  location: class com.azure.resourcemanager.datamigration.models.MongoDbCancelCommand
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MigrateSyncCompleteCommandProperties.java:[46,9] cannot find symbol
+  symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+  location: class com.azure.resourcemanager.datamigration.models.MigrateSyncCompleteCommandProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbFinishCommand.java:[34,9] cannot find symbol
+  symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+  location: class com.azure.resourcemanager.datamigration.models.MongoDbFinishCommand
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbRestartCommand.java:[34,9] cannot find symbol
+  symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+  location: class com.azure.resourcemanager.datamigration.models.MongoDbRestartCommand
+[INFO] 5 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.567 s
+[INFO] Finished at: 2024-02-24T18:26:30Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-datamigration: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MigrateMISyncCompleteCommandProperties.java:[40,9] cannot find symbol
+[ERROR]   symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+[ERROR]   location: class com.azure.resourcemanager.datamigration.models.MigrateMISyncCompleteCommandProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbCancelCommand.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+[ERROR]   location: class com.azure.resourcemanager.datamigration.models.MongoDbCancelCommand
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MigrateSyncCompleteCommandProperties.java:[46,9] cannot find symbol
+[ERROR]   symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+[ERROR]   location: class com.azure.resourcemanager.datamigration.models.MigrateSyncCompleteCommandProperties
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbFinishCommand.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+[ERROR]   location: class com.azure.resourcemanager.datamigration.models.MongoDbFinishCommand
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datamigration/src/main/java/com/azure/resourcemanager/datamigration/models/MongoDbRestartCommand.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withCommandType(com.azure.resourcemanager.datamigration.models.CommandType)
+[ERROR]   location: class com.azure.resourcemanager.datamigration.models.MongoDbRestartCommand
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>dataprotection</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-dataprotection >---
+[INFO] Building Microsoft Azure SDK for DataProtection Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-dataprotection ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-dataprotection ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 319 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/implementation/DataProtectionClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/implementation/DataProtectionClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/implementation/DataProtectionClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/fluent/models/OperationJobExtendedInfoInner.java:[36,9] cannot find symbol
+  symbol:   method withObjectType(java.lang.String)
+  location: class com.azure.resourcemanager.dataprotection.fluent.models.OperationJobExtendedInfoInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/models/FeatureValidationResponse.java:[41,9] cannot find symbol
+  symbol:   method withObjectType(java.lang.String)
+  location: class com.azure.resourcemanager.dataprotection.models.FeatureValidationResponse
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.602 s
+[INFO] Finished at: 2024-02-24T18:26:50Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-dataprotection: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/fluent/models/OperationJobExtendedInfoInner.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withObjectType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.dataprotection.fluent.models.OperationJobExtendedInfoInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-dataprotection/src/main/java/com/azure/resourcemanager/dataprotection/models/FeatureValidationResponse.java:[41,9] cannot find symbol
+[ERROR]   symbol:   method withObjectType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.dataprotection.models.FeatureValidationResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>datashare</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-datashare >------
+[INFO] Building Microsoft Azure SDK for DataShare Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-datashare ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-datashare ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 223 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/implementation/DataShareManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/implementation/DataShareManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/implementation/DataShareManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoClusterDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.KustoClusterDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledSourceSynchronizationSetting.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.SourceShareSynchronizationSettingKind)
+  location: class com.azure.resourcemanager.datashare.models.ScheduledSourceSynchronizationSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileSystemDataSetMapping.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileSystemDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDBTableDataSet.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.SqlDBTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDWTableDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.SqlDWTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SynapseWorkspaceSqlPoolTableDataSet.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.SynapseWorkspaceSqlPoolTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledTrigger.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.TriggerKind)
+  location: class com.azure.resourcemanager.datashare.models.ScheduledTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoDatabaseDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.KustoDatabaseDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SynapseWorkspaceSqlPoolTableDataSetMapping.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.SynapseWorkspaceSqlPoolTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobContainerDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobContainerDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen1FileDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen1FileDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoDatabaseDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.KustoDatabaseDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FolderDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FolderDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoClusterDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.KustoClusterDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDWTableDataSet.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.SqlDWTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen1FolderDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen1FolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobFolderDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobFolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobDataSetMapping.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledSynchronizationSetting.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.SynchronizationSettingKind)
+  location: class com.azure.resourcemanager.datashare.models.ScheduledSynchronizationSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileSystemDataSet.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileSystemDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FolderDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.AdlsGen2FolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDBTableDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.SqlDBTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobFolderDataSetMapping.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobFolderDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobContainerDataSet.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+  location: class com.azure.resourcemanager.datashare.models.BlobContainerDataSet
+[INFO] 27 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.586 s
+[INFO] Finished at: 2024-02-24T18:27:08Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-datashare: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoClusterDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.KustoClusterDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledSourceSynchronizationSetting.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.SourceShareSynchronizationSettingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.ScheduledSourceSynchronizationSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileSystemDataSetMapping.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileSystemDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDBTableDataSet.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SqlDBTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDWTableDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SqlDWTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SynapseWorkspaceSqlPoolTableDataSet.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SynapseWorkspaceSqlPoolTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledTrigger.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.TriggerKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.ScheduledTrigger
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoDatabaseDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.KustoDatabaseDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SynapseWorkspaceSqlPoolTableDataSetMapping.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SynapseWorkspaceSqlPoolTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobContainerDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobContainerDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen1FileDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen1FileDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoDatabaseDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.KustoDatabaseDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FolderDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FolderDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/KustoClusterDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.KustoClusterDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDWTableDataSet.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SqlDWTableDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen1FolderDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen1FolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobFolderDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobFolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobDataSetMapping.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/ScheduledSynchronizationSetting.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.SynchronizationSettingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.ScheduledSynchronizationSetting
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FileSystemDataSet.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FileSystemDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/AdlsGen2FolderDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.AdlsGen2FolderDataSet
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/SqlDBTableDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.SqlDBTableDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobFolderDataSetMapping.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetMappingKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobFolderDataSetMapping
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-datashare/src/main/java/com/azure/resourcemanager/datashare/models/BlobContainerDataSet.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.datashare.models.DataSetKind)
+[ERROR]   location: class com.azure.resourcemanager.datashare.models.BlobContainerDataSet
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -568,8 +1371,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.965 s
-[INFO] Finished at: 2024-02-23T18:28:05Z
+[INFO] Total time:  2.897 s
+[INFO] Finished at: 2024-02-24T18:28:24Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-deviceprovisioningservices: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[627,44] cannot find symbol
@@ -590,6 +1393,66 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[1279,44] cannot find symbol
 [ERROR]   symbol:   variable EMPTY_BYTE_ARRAY
 [ERROR]   location: class com.azure.resourcemanager.deviceprovisioningservices.implementation.DpsCertificatesClientImpl
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>hybridnetwork</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< com.azure.resourcemanager:azure-resourcemanager-hybridnetwork >----
+[INFO] Building Microsoft Azure SDK for HybridNetwork Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-hybridnetwork ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-hybridnetwork ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 276 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/implementation/HybridNetworkManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/implementation/HybridNetworkManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/implementation/HybridNetworkManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/models/AzureContainerRegistryScopedTokenCredential.java:[60,9] cannot find symbol
+  symbol:   method withCredentialType(com.azure.resourcemanager.hybridnetwork.models.CredentialType)
+  location: class com.azure.resourcemanager.hybridnetwork.models.AzureContainerRegistryScopedTokenCredential
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/models/AzureStorageAccountCredential.java:[48,9] cannot find symbol
+  symbol:   method withCredentialType(com.azure.resourcemanager.hybridnetwork.models.CredentialType)
+  location: class com.azure.resourcemanager.hybridnetwork.models.AzureStorageAccountCredential
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.019 s
+[INFO] Finished at: 2024-02-24T18:38:43Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-hybridnetwork: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/models/AzureContainerRegistryScopedTokenCredential.java:[60,9] cannot find symbol
+[ERROR]   symbol:   method withCredentialType(com.azure.resourcemanager.hybridnetwork.models.CredentialType)
+[ERROR]   location: class com.azure.resourcemanager.hybridnetwork.models.AzureContainerRegistryScopedTokenCredential
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-hybridnetwork/src/main/java/com/azure/resourcemanager/hybridnetwork/models/AzureStorageAccountCredential.java:[48,9] cannot find symbol
+[ERROR]   symbol:   method withCredentialType(com.azure.resourcemanager.hybridnetwork.models.CredentialType)
+[ERROR]   location: class com.azure.resourcemanager.hybridnetwork.models.AzureStorageAccountCredential
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -711,7 +1574,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model96ddaacf-2631-45c3-904a-0b493882b3997174948400070826550
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model329310b1-b682-4e88-8e28-fb265cb9286e15298453561852370710
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentTransformer | Rename ungrouped operation group to 'ResourceProvider'
@@ -755,7 +1618,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | SchemaNameNormalization | Override default name, from 'hostName' to 'hostname'
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [IOsmamPolicy, OperationResult, GroupItem, Device, FlaggedUser, FlaggedEnrolledApp, Location, WipeDeviceOperationResult, Application, AndroidMamPolicy]
+info    | FluentMapper | Add Inner to response types: [AndroidMamPolicy, OperationResult, IOsmamPolicy, FlaggedEnrolledApp, GroupItem, WipeDeviceOperationResult, Application, Location, Device, FlaggedUser]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:588)
@@ -765,7 +1628,7 @@ java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not 
 	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:135)
 	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:52)
 	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:94)
-	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:176)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:192)
 	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:161)
 	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:101)
 	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:222)
@@ -794,45 +1657,43 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-iotspaces >------
-[INFO] Building Microsoft Azure SDK for IoTSpaces Management 1.0.0-beta.1
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-iotspaces ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 2 resources
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-iotspaces ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 10 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/target/classes
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/com/azure/resourcemanager/iotspaces/implementation/IoTSpacesClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/com/azure/resourcemanager/iotspaces/implementation/IoTSpacesClientImpl.java uses or overrides a deprecated API.
-[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/com/azure/resourcemanager/iotspaces/implementation/IoTSpacesClientImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[9,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,48] package is empty or does not exist: com.azure.resourcemanager.iotspaces.models
-[INFO] 2 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.937 s
-[INFO] Finished at: 2024-02-23T18:40:17Z
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-iotspaces: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[9,55] package is empty or does not exist: com.azure.resourcemanager.iotspaces.fluent.models
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotspaces/src/main/java/module-info.java:[10,48] package is empty or does not exist: com.azure.resourcemanager.iotspaces.models
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+AutoRest code generation utility [cli version: 3.7.1; node: v20.11.1]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.9.7.
+info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
+info    |    Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
+info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+info    |    Loading AutoRest extension '@autorest/modelerfour' (4.26.2->4.26.2)
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/iotspaces/resource-manager/Microsoft.IoTSpaces/preview/2017-10-01-preview/iotspaces.json:7:5
+warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+info    | FluentGen | Read YAML
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model5126d7af-c133-46db-a3f7-75c1a7f1bc317651016922709369464
+info    | FluentNamer | Load fluent settings
+info    | FluentNamer | Transform code model
+info    | FluentGen | Map code model to client model
+info    | FluentMapper | Add Inner to response types: []
+info    | FluentGen | Java template for client model
+error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.NullPointerException
+java.lang.NullPointerException
+	at com.azure.autorest.fluent.FluentGen.addServiceClient(FluentGen.java:275)
+	at com.azure.autorest.fluent.FluentGen.handleTemplate(FluentGen.java:185)
+	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:104)
+	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:222)
+	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
+	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:140)
+	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$process$3(Connection.java:244)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+fatal   | Process() cancelled due to failure 
+error   |   Error: Plugin fluentgen reported failure.
+error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
 
 ```
 **stderr**
@@ -883,8 +1744,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.479 s
-[INFO] Finished at: 2024-02-23T18:42:26Z
+[INFO] Total time:  9.844 s
+[INFO] Finished at: 2024-02-24T18:42:34Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[34,13] constant string too long
@@ -925,6 +1786,132 @@ error   |   Error: [Exception] No input files provided.
 
 Use --help to get help information or see https://aka.ms/autorest/cli for additional documentation
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>machinelearningservices</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --< com.azure.resourcemanager:azure-resourcemanager-machinelearningservices >--
+[INFO] Building Microsoft Azure SDK for Machine Learning Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-machinelearningservices ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-machinelearningservices ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1249 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/implementation/AzureMachineLearningServicesImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/implementation/AzureMachineLearningServicesImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/implementation/AzureMachineLearningServicesImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CsvExportSummary.java:[36,9] cannot find symbol
+  symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.CsvExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/fluent/models/LabelingJobPropertiesInner.java:[107,9] cannot find symbol
+  symbol:   method withJobType(com.azure.resourcemanager.machinelearningservices.models.JobType)
+  location: class com.azure.resourcemanager.machinelearningservices.fluent.models.LabelingJobPropertiesInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CertificateDatastoreSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.CertificateDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/AccountKeyDatastoreSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.AccountKeyDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/ServicePrincipalDatastoreSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.ServicePrincipalDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/DatabricksComputeSecrets.java:[34,9] cannot find symbol
+  symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.DatabricksComputeSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/AksComputeSecrets.java:[46,9] cannot find symbol
+  symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.AksComputeSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CocoExportSummary.java:[36,9] cannot find symbol
+  symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.CocoExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/SasDatastoreSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.SasDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/KerberosKeytabSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.KerberosKeytabSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/DatasetExportSummary.java:[30,9] cannot find symbol
+  symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.DatasetExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/KerberosPasswordSecrets.java:[34,9] cannot find symbol
+  symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.KerberosPasswordSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/VirtualMachineSecrets.java:[34,9] cannot find symbol
+  symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+  location: class com.azure.resourcemanager.machinelearningservices.models.VirtualMachineSecrets
+[INFO] 13 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.629 s
+[INFO] Finished at: 2024-02-24T18:44:32Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-machinelearningservices: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CsvExportSummary.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.CsvExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/fluent/models/LabelingJobPropertiesInner.java:[107,9] cannot find symbol
+[ERROR]   symbol:   method withJobType(com.azure.resourcemanager.machinelearningservices.models.JobType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.fluent.models.LabelingJobPropertiesInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CertificateDatastoreSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.CertificateDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/AccountKeyDatastoreSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.AccountKeyDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/ServicePrincipalDatastoreSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.ServicePrincipalDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/DatabricksComputeSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.DatabricksComputeSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/AksComputeSecrets.java:[46,9] cannot find symbol
+[ERROR]   symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.AksComputeSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/CocoExportSummary.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.CocoExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/SasDatastoreSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.SasDatastoreSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/KerberosKeytabSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.KerberosKeytabSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/DatasetExportSummary.java:[30,9] cannot find symbol
+[ERROR]   symbol:   method withFormat(com.azure.resourcemanager.machinelearningservices.models.ExportFormatType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.DatasetExportSummary
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/KerberosPasswordSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withSecretsType(com.azure.resourcemanager.machinelearningservices.models.SecretsType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.KerberosPasswordSecrets
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-machinelearningservices/src/main/java/com/azure/resourcemanager/machinelearningservices/models/VirtualMachineSecrets.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withComputeType(com.azure.resourcemanager.machinelearningservices.models.ComputeType)
+[ERROR]   location: class com.azure.resourcemanager.machinelearningservices.models.VirtualMachineSecrets
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -987,85 +1974,96 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] Compiling 2016 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/classes
 [INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java uses or overrides a deprecated API.
 [INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/implementation/NetworkManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
-[INFO] 
-[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-network ---
-[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/samples added.
-[INFO] 
-[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-network ---
-[INFO] Using 'UTF-8' encoding to copy filtered resources.
-[INFO] Copying 1 resource
-[INFO] 
-[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-network ---
-[INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1836 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/target/test-classes
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[49,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[49,34] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[53,23] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[49,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[49,34] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[53,23] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[48,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[48,34] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[52,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[52,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[52,34] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[56,9] reference to NetworkManager is ambiguous
-  both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[INFO] 16 errors 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/AdminRule.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.network.models.AdminRuleKind)
+  location: class com.azure.resourcemanager.network.models.AdminRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/DefaultAdminRule.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.network.models.AdminRuleKind)
+  location: class com.azure.resourcemanager.network.models.DefaultAdminRule
+[INFO] 2 errors 
 [INFO] -------------------------------------------------------------
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  20.420 s
-[INFO] Finished at: 2024-02-23T18:53:35Z
+[INFO] Total time:  12.562 s
+[INFO] Finished at: 2024-02-24T18:53:18Z
 [INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[17,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[16,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[49,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[49,34] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[53,23] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[49,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[49,34] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListMockTests.java:[53,23] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[48,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[48,34] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersGetByResourceGroupWithResponseMockTests.java:[52,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[52,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[52,34] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
-[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[56,9] reference to NetworkManager is ambiguous
-[ERROR]   both class com.azure.resourcemanager.network.NetworkManager in com.azure.resourcemanager.network and interface com.azure.resourcemanager.network.models.NetworkManager in com.azure.resourcemanager.network.models match
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/AdminRule.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.network.models.AdminRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.network.models.AdminRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/models/DefaultAdminRule.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.network.models.AdminRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.network.models.DefaultAdminRule
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>recoveryservicesbackup</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --< com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup >--
+[INFO] Building Microsoft Azure SDK for RecoveryServicesBackup Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-recoveryservicesbackup ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-recoveryservicesbackup ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 634 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/implementation/RecoveryServicesBackupClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/implementation/RecoveryServicesBackupClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/implementation/RecoveryServicesBackupClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/PrepareDataMoveResponse.java:[43,9] cannot find symbol
+  symbol:   method withObjectType(java.lang.String)
+  location: class com.azure.resourcemanager.recoveryservicesbackup.models.PrepareDataMoveResponse
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/TieringCostSavingInfo.java:[52,9] cannot find symbol
+  symbol:   method withObjectType(java.lang.String)
+  location: class com.azure.resourcemanager.recoveryservicesbackup.models.TieringCostSavingInfo
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/TieringCostRehydrationInfo.java:[40,9] cannot find symbol
+  symbol:   method withObjectType(java.lang.String)
+  location: class com.azure.resourcemanager.recoveryservicesbackup.models.TieringCostRehydrationInfo
+[INFO] 3 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.606 s
+[INFO] Finished at: 2024-02-24T19:01:46Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-recoveryservicesbackup: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/PrepareDataMoveResponse.java:[43,9] cannot find symbol
+[ERROR]   symbol:   method withObjectType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.recoveryservicesbackup.models.PrepareDataMoveResponse
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/TieringCostSavingInfo.java:[52,9] cannot find symbol
+[ERROR]   symbol:   method withObjectType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.recoveryservicesbackup.models.TieringCostSavingInfo
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-recoveryservicesbackup/src/main/java/com/azure/resourcemanager/recoveryservicesbackup/models/TieringCostRehydrationInfo.java:[40,9] cannot find symbol
+[ERROR]   symbol:   method withObjectType(java.lang.String)
+[ERROR]   location: class com.azure.resourcemanager.recoveryservicesbackup.models.TieringCostRehydrationInfo
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
@@ -1117,8 +2115,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.316 s
-[INFO] Finished at: 2024-02-23T19:05:03Z
+[INFO] Total time:  2.190 s
+[INFO] Finished at: 2024-02-24T19:04:29Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -1493,7 +2491,7 @@ warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ResourceDetails
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated'
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetail' -> 'ErrorDetailAutoGenerated'
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelad230b9b-0528-4ee1-a5c2-e28a38fb18b27655964668860145060
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model7fbcd2b2-e49e-467a-a52d-03f7c26d538f14632540248231476593
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentTransformer | Rename ungrouped operation group to 'ResourceProvider'
@@ -1601,7 +2599,7 @@ info    | SchemaCleanup | Remove unused choice schema 'ApplicationConditionOpera
 info    | SchemaCleanup | Remove unused object schema 'BaseResourceConfiguration'
 info    | SchemaCleanup | Remove unused choice schema 'DesiredOnboardingState'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [SecurityOperatorList, AzureDevOpsOrgListResponse, SecuritySolutionsReferenceDataList, JitNetworkAccessPolicy, JitNetworkAccessRequest, RegulatoryComplianceStandard, AdaptiveNetworkHardening, AzureDevOpsRepository, GetSensitivitySettingsListResponse, AscLocation, GitHubOwnerListResponse, RuleResults, GitLabProject, ScanResults, SecurityContact, ApiCollection, WorkspaceSetting, RegulatoryComplianceControl, GovernanceRule, Scan, PricingListAutoGenerated, Alert, AlertsSuppressionRule, SecurityAssessmentMetadataResponse, ComplianceResult, RulesResults, DevOpsConfiguration, ServerVulnerabilityAssessment, IoTSecurityAggregatedRecommendation, Software, MdeOnboardingData, HealthReport, SecureScoreControlDefinitionItem, AutomationValidationStatus, AzureDevOpsProject, PricingAutoGenerated, IoTSecurityAggregatedAlert, SecurityOperator, PricingList, ExternalSecuritySolution, GitHubRepository, AzureDevOpsOrg, GetSensitivitySettingsResponse, Pricing, CustomAssessmentAutomation, IoTSecuritySolutionAnalyticsModel, Operation, AutoProvisioningSetting, Application, AdvancedThreatProtectionSetting, ConnectorSetting, AllowedConnectionsResource, AdaptiveApplicationControlGroups, TopologyResource, ServerVulnerabilityAssessmentsSetting, CustomEntityStoreAssignment, Setting, Compliance, Scans, AdaptiveApplicationControlGroup, SecurityAssessmentResponse, RegulatoryComplianceAssessment, DiscoveredSecuritySolution, DefenderForStorageSetting, ServerVulnerabilityAssessmentsList, IoTSecuritySolutionModel, IoTSecuritySolutionAnalyticsModelList, SecurityTask, OperationResultAutoGenerated, ScanResult, MdeOnboardingDataList, Automation, SecurityConnector, InformationProtectionPolicy, OperationStatusResult, DeviceSecurityGroup, SecureScoreControlDetails, GitLabGroupListResponse, SecureScoreItem, SecuritySubAssessment, GitLabGroup, SecuritySolution, GovernanceAssignment, GitHubOwner]
+info    | FluentMapper | Add Inner to response types: [Scans, Compliance, OperationStatusResult, ServerVulnerabilityAssessmentsSetting, ScanResults, ComplianceResult, PricingListAutoGenerated, AutoProvisioningSetting, ServerVulnerabilityAssessmentsList, RegulatoryComplianceStandard, ServerVulnerabilityAssessment, ExternalSecuritySolution, AzureDevOpsRepository, Software, TopologyResource, IoTSecurityAggregatedAlert, GitLabGroup, AdaptiveNetworkHardening, ApiCollection, SecureScoreItem, AzureDevOpsProject, AscLocation, SecurityOperator, DeviceSecurityGroup, AdaptiveApplicationControlGroup, DefenderForStorageSetting, JitNetworkAccessPolicy, WorkspaceSetting, RegulatoryComplianceControl, GitHubOwnerListResponse, InformationProtectionPolicy, AllowedConnectionsResource, AzureDevOpsOrg, Alert, AutomationValidationStatus, MdeOnboardingDataList, SecurityAssessmentResponse, PricingAutoGenerated, SecureScoreControlDefinitionItem, Application, SecuritySolutionsReferenceDataList, AzureDevOpsOrgListResponse, GitHubRepository, Operation, CustomEntityStoreAssignment, HealthReport, SecuritySolution, SecureScoreControlDetails, IoTSecuritySolutionModel, SecurityContact, Pricing, AlertsSuppressionRule, RegulatoryComplianceAssessment, ScanResult, RulesResults, IoTSecuritySolutionAnalyticsModel, SecuritySubAssessment, GitLabProject, JitNetworkAccessRequest, SecurityTask, GitLabGroupListResponse, Setting, GovernanceRule, ConnectorSetting, PricingList, SecurityOperatorList, CustomAssessmentAutomation, DevOpsConfiguration, AdaptiveApplicationControlGroups, OperationResultAutoGenerated, Automation, SecurityConnector, SecurityAssessmentMetadataResponse, GetSensitivitySettingsListResponse, Scan, IoTSecurityAggregatedRecommendation, AdvancedThreatProtectionSetting, GitHubOwner, IoTSecuritySolutionAnalyticsModelList, GetSensitivitySettingsResponse, DiscoveredSecuritySolution, RuleResults, MdeOnboardingData, GovernanceAssignment]
 info    | FluentMapper | Add Inner for type 'SecureScoreControlDefinitionItem': [SecureScoreControlScoreDetails]
 info    | FluentMapper | Add Inner for type 'SecureScoreControlScoreDetails': []
 info    | FluentGen | Java template for client model
@@ -1612,6 +2610,47 @@ warning | JavaPackage | Skip unit test for model 'PricingInner', caused by key '
 warning | JavaPackage | Skip unit test for model 'PricingProperties', caused by key 'code'
 warning | JavaPackage | Skip unit test for model 'Extension', caused by key 'code'
 warning | JavaPackage | Skip unit test for model 'OperationStatus', caused by key 'code'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ionle'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'qwoochcbon'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'eyy'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'xxhejjzzvd'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'vorxzdmohct'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'dtjixhb'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'f'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 't'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'upfh'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'sm'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'n'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'osvexcsonpclhoc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'xmzsbbzogg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'p'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'cbkhajdeyeamdph'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'lwh'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'koklya'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'wutttxfvjrbi'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ebfqkkrbm'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'qagnbuyn'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'fkts'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'hpzxbzpfzab'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'zkd'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'jjdhtld'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'yfjfcnjbkcn'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ugxywpmueef'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'moyrxvwfudwpz'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'v'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'quhcdhmduala'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'akauha'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'euecivyhzceuoj'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'btdhxujznbm'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'htxongmtsavjc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'j'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'uwaboekqvke'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'qcslyjpkiid'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ppg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ucnapkteoellwp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'qjhhkxbpv'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'r'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'vasrruvwb'
 warning | JavaPackage | Skip unit test for model 'InformationProtectionPolicyInner', caused by key 'keywords'
 warning | JavaPackage | Skip unit test for model 'InformationProtectionPolicyProperties', caused by key 'keywords'
 warning | JavaPackage | Skip unit test for model 'InformationType', caused by key 'keywords'
@@ -1656,10 +2695,68 @@ warning | JavaPackage | Skip unit test for model 'SecurityAssessmentProperties',
 warning | JavaPackage | Skip unit test for model 'AlertList', caused by key 'correlationKey'
 warning | JavaPackage | Skip unit test for model 'AlertInner', caused by key 'correlationKey'
 warning | JavaPackage | Skip unit test for model 'AlertProperties', caused by key 'correlationKey'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AlertSuppressionSetting'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AlertSuppressionSetting'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AlertSuppressionSetting'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AlertSuppressionSetting'
 warning | JavaPackage | Skip unit test for model 'PricingAutoGeneratedInner', caused by key 'code'
 warning | JavaPackage | Skip unit test for model 'PricingPropertiesAutoGenerated', caused by key 'code'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'akkuc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ojqttbsp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'vxdzciggbnvtxofw'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'umnqdurhzzfopu'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'layunomirhpfabe'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'kaxpfobkzhmh'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ecjvxf'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'dsvcz'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'swqi'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'rceqavfdbdfm'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'mtdtkwppthuzd'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'klilirwdv'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'x'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'kclsmalnssw'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'twmlg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'chgy'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'il'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'imb'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ws'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ovsfb'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'Workspace'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ServerVulnerability'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ContainerRegistryVulnerability'
 warning | JavaPackage | Skip unit test for model 'AwsCredsAuthenticationDetailsProperties', caused by key 'awsAccessKeyId'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'awsCreds'
 warning | JavaPackage | Skip unit test for model 'GcpCredentialsDetailsProperties', caused by key 'privateKeyId'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'GithubScope'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'Member'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AzureDevOpsScope'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'Member'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'Organization'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'GitlabScope'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'GithubScope'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'GcpProject'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'CspmMonitorGcp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'CspmMonitorGcp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderCspmGcp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'CspmMonitorAzureDevOps'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderCspmAws'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'CspmMonitorGithub'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDatabasesAws'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGithub'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGithub'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGitLab'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForServersAws'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGithub'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGitLab'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGithub'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForDevOpsGitLab'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'DefenderForServersGcp'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ATA'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AAD'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ATA'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'LogAnalytics'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AzureResource'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'OnPremiseSql'
 info    | FluentGen | Process for Fluent Lite, SDK integration disabled
 info    | ResourceCreate | ResourceCreate: Fluent model 'CustomAssessmentAutomation', method reference 'create', body parameter 'CustomAssessmentAutomationRequest'
 info    | ResourceParser | Fluent model 'CustomAssessmentAutomation' as category RESOURCEGROUP_ASPARENT
@@ -2104,6 +3201,46 @@ warning | MockTestParser | Skip unit test for method 'getWithResponse', caused b
 warning | MockTestParser | Skip unit test for method 'updateWithResponse', caused by key 'code'
 warning | MockTestParser | Skip unit test for method 'getWithResponse', caused by key 'code'
 warning | MockTestParser | Skip unit test for method 'updateWithResponse', caused by key 'code'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'hgcand'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'pljdshvvfkdxcc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'drd'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ufmjxc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'lvsmfjihv'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'lcjgpvcqzvzrbvg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ryearmhpwbu'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'wiftdjtvbfpfhr'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'fddofxnf'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'tdxmlynzlyvap'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'csxrmhnmizhv'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'dvucfvvra'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'inuwqxungrob'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'whvycfjncin'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'eqqfop'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'gz'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'd'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'o'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'cqksaaapxjh'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'kcjjlwkyeahhh'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'imlgbbfjmdg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'arad'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'blndycl'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'skgocjomlupfaz'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'tw'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'rsjsemlzofrsnq'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'wc'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'ailxqkdyqjvzvcg'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'fkrfnkcni'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'zuae'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'hpak'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'emmqmbwppxirxb'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'vfjyzufldif'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'erjen'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'dvvlrhocrkkvxund'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'hr'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'gsabdgdheronsdu'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'eiphgliupqs'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'sbbmitaftazgcx'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'xtpwcvgi'
 warning | MockTestParser | Skip unit test for method 'getWithResponse', caused by key 'keywords'
 warning | MockTestParser | Skip unit test for method 'list', caused by key 'keywords'
 warning | MockTestParser | Skip unit test for resource 'InformationProtectionPolicyInner', caused by key 'keywords'
@@ -2136,6 +3273,7 @@ warning | MockTestParser | Skip unit test for method 'listSubscriptionLevelByReg
 warning | MockTestParser | Skip unit test for method 'listResourceGroupLevelByRegion', caused by key 'correlationKey'
 warning | MockTestParser | Skip unit test for method 'getSubscriptionLevelWithResponse', caused by key 'correlationKey'
 warning | MockTestParser | Skip unit test for method 'getResourceGroupLevelWithResponse', caused by key 'correlationKey'
+warning | ModelExampleUtil | Failed to find the subclass with discriminator value 'AlertSuppressionSetting'
 warning | JavaPackage | Name conflict for output file 'src/test/java/com/azure/resourcemanager/security/generated/PricingsListWithResponseMockTests.java'.
 info    | FluentGen | Write Java
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalStateException: Duplicate key src/test/java/com/azure/resourcemanager/security/generated/PricingsListWithResponseMockTests.java (attempted merging values // Copyright (c) Microsoft Corporation. All rights reserved.
@@ -2177,7 +3315,7 @@ public final class PricingsListWithResponseMockTests {
         HttpResponse httpResponse = Mockito.mock(HttpResponse.class);
         ArgumentCaptor<HttpRequest> httpRequest = ArgumentCaptor.forClass(HttpRequest.class);
 
-        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"rhqtwvcazekdzd\",\"freeTrialRemainingTime\":\"PT202H21M43S\",\"enablementTime\":\"2021-02-25T19:14:31Z\",\"enforce\":\"True\",\"inherited\":\"True\",\"inheritedFrom\":\"pchggryelgfy\",\"resourcesCoverageStatus\":\"NotCovered\",\"extensions\":[{\"name\":\"gfrrkdknczgoryw\",\"isEnabled\":\"False\"},{\"name\":\"ojtvmdev\",\"isEnabled\":\"True\"},{\"name\":\"hqvbkarbpyh\",\"isEnabled\":\"True\"}],\"deprecated\":true,\"replacedBy\":[\"pkpkocm\",\"ccebxxopyicyvspe\",\"lhwyykgvrccpumd\"]},\"id\":\"hgajkrdy\",\"name\":\"dtpfcudva\",\"type\":\"nbfbqvenqnxhg\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"wzejpecwzvcm\",\"freeTrialRemainingTime\":\"PT155H36M19S\",\"enablementTime\":\"2021-07-12T09:46:13Z\",\"enforce\":\"True\",\"inherited\":\"True\",\"inheritedFrom\":\"rldidwmtff\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"dzch\",\"isEnabled\":\"True\"},{\"name\":\"agwn\",\"isEnabled\":\"True\"},{\"name\":\"uvigv\",\"isEnabled\":\"False\"}],\"deprecated\":false,\"replacedBy\":[\"zak\",\"jtc\"]},\"id\":\"raqp\",\"name\":\"jpsucmxi\",\"type\":\"cw\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"qjgsa\",\"freeTrialRemainingTime\":\"PT130H4M46S\",\"enablementTime\":\"2021-11-08T15:59:55Z\",\"enforce\":\"True\",\"inherited\":\"False\",\"inheritedFrom\":\"c\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"ircpgcvsvkk\",\"isEnabled\":\"False\"}],\"deprecated\":true,\"replacedBy\":[\"yoklkvuzna\",\"vhmlieoi\",\"owxxbh\"]},\"id\":\"psyioqemqwtqszzg\",\"name\":\"ksikawanvmwdv\",\"type\":\"jqcrbk\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"b\",\"freeTrialRemainingTime\":\"PT227H31M53S\",\"enablementTime\":\"2021-03-28T11:55:48Z\",\"enforce\":\"False\",\"inherited\":\"False\",\"inheritedFrom\":\"pgcmahiwfr\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"hkapitsks\",\"isEnabled\":\"False\"}],\"deprecated\":true,\"replacedBy\":[\"ibjepzwhj\"]},\"id\":\"nfd\",\"name\":\"bggcj\",\"type\":\"zhblivw\"}]}";
+        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"bggicnqwlctmw\",\"freeTrialRemainingTime\":\"PT73H52M43S\",\"enablementTime\":\"2021-09-29T19:28:29Z\",\"enforce\":\"True\",\"inherited\":\"False\",\"inheritedFrom\":\"xrktjcjigcw\",\"resourcesCoverageStatus\":\"FullyCovered\",\"extensions\":[{\"name\":\"bqxasevchefpgee\",\"isEnabled\":\"True\"}],\"deprecated\":false,\"replacedBy\":[\"holaem\",\"cgimmrim\",\"absqqlon\",\"z\"]},\"id\":\"ow\",\"name\":\"ahdkmbjsmihrij\",\"type\":\"zbfsjwfczglk\"}]}";
 
         Mockito.when(httpResponse.getStatusCode()).thenReturn(200);
         Mockito.when(httpResponse.getHeaders()).thenReturn(new HttpHeaders());
@@ -2190,13 +3328,13 @@ public final class PricingsListWithResponseMockTests {
 
         SecurityManager manager = SecurityManager.configure().withHttpClient(httpClient).authenticate(tokenRequestContext -> Mono.just(new AccessToken("thisis_atoken", OffsetDateTime.MAX)), new AzureProfile("", "", AzureEnvironment.AZURE));
 
-        PricingList response = manager.pricings().listWithResponse("lrzndas", "nidmjqmvytg", com.azure.core.util.Context.NONE).getValue();
+        PricingList response = manager.pricings().listWithResponse("erxlobk", "btqhvmmniiqyhol", com.azure.core.util.Context.NONE).getValue();
 
         Assertions.assertEquals(PricingTier.FREE, response.value().get(0).pricingTier());
-        Assertions.assertEquals("rhqtwvcazekdzd", response.value().get(0).subPlan());
+        Assertions.assertEquals("bggicnqwlctmw", response.value().get(0).subPlan());
         Assertions.assertEquals(Enforce.TRUE, response.value().get(0).enforce());
-        Assertions.assertEquals("gfrrkdknczgoryw", response.value().get(0).extensions().get(0).name());
-        Assertions.assertEquals(IsEnabled.FALSE, response.value().get(0).extensions().get(0).isEnabled());
+        Assertions.assertEquals("bqxasevchefpgee", response.value().get(0).extensions().get(0).name());
+        Assertions.assertEquals(IsEnabled.TRUE, response.value().get(0).extensions().get(0).isEnabled());
     }
 }
  and // Copyright (c) Microsoft Corporation. All rights reserved.
@@ -2237,7 +3375,7 @@ public final class PricingsListWithResponseMockTests {
         HttpResponse httpResponse = Mockito.mock(HttpResponse.class);
         ArgumentCaptor<HttpRequest> httpRequest = ArgumentCaptor.forClass(HttpRequest.class);
 
-        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"ym\",\"freeTrialRemainingTime\":\"PT2H29M32S\",\"enablementTime\":\"2021-04-04T08:08:57Z\",\"deprecated\":true,\"replacedBy\":[\"ngkqlgxzduvxd\"],\"extensions\":[{\"name\":\"xatm\",\"isEnabled\":\"True\"},{\"name\":\"nr\",\"isEnabled\":\"False\"},{\"name\":\"nxoirxy\",\"isEnabled\":\"True\"}]},\"id\":\"miploisj\",\"name\":\"zsoxznntwgk\",\"type\":\"yohpsapzupzwwytb\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"hximkgfmxpq\",\"freeTrialRemainingTime\":\"PT16M13S\",\"enablementTime\":\"2021-06-14T01:46:53Z\",\"deprecated\":true,\"replacedBy\":[\"totc\",\"mmqmtsjkyj\",\"exwdonbexf\"],\"extensions\":[{\"name\":\"aubheeggzgrnqt\",\"isEnabled\":\"False\"},{\"name\":\"ozuumr\",\"isEnabled\":\"True\"},{\"name\":\"jqgacantnsyx\",\"isEnabled\":\"False\"}]},\"id\":\"jmka\",\"name\":\"bc\",\"type\":\"azofm\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"emaspmany\",\"freeTrialRemainingTime\":\"PT233H15M16S\",\"enablementTime\":\"2021-04-02T04:34:49Z\",\"deprecated\":false,\"replacedBy\":[\"wj\"],\"extensions\":[{\"name\":\"aahntofelfh\",\"isEnabled\":\"True\"},{\"name\":\"ixo\",\"isEnabled\":\"False\"},{\"name\":\"kzdfiv\",\"isEnabled\":\"True\"},{\"name\":\"jybsrwz\",\"isEnabled\":\"True\"}]},\"id\":\"rgt\",\"name\":\"dhmfppinm\",\"type\":\"ikesmkwtzgfr\"}]}";
+        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"bsvbwyot\",\"freeTrialRemainingTime\":\"PT230H39M58S\",\"enablementTime\":\"2021-06-24T11:04:43Z\",\"deprecated\":true,\"replacedBy\":[\"clxaxw\",\"ffaspsdzkucsz\",\"hdoaqipmnx\"],\"extensions\":[{\"name\":\"rsbzrnmuvwv\",\"isEnabled\":\"True\"},{\"name\":\"ofddtbfmek\",\"isEnabled\":\"False\"},{\"name\":\"n\",\"isEnabled\":\"True\"},{\"name\":\"n\",\"isEnabled\":\"True\"}]},\"id\":\"vmaoyqxfvgy\",\"name\":\"zmxynofxlt\",\"type\":\"xoqxtdnzujsj\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"pskcjhmm\",\"freeTrialRemainingTime\":\"PT189H44M41S\",\"enablementTime\":\"2021-08-26T11:50:17Z\",\"deprecated\":true,\"replacedBy\":[\"kykpaxnls\",\"gnyscaccptbz\",\"txygxx\",\"ceecvjwyu\"],\"extensions\":[{\"name\":\"xmpzzwahd\",\"isEnabled\":\"False\"},{\"name\":\"vhaztkxbivz\",\"isEnabled\":\"False\"},{\"name\":\"xmbrygmwibiosiq\",\"isEnabled\":\"False\"},{\"name\":\"kqfdqwdrtx\",\"isEnabled\":\"False\"}]},\"id\":\"daglmrcok\",\"name\":\"zertkounz\",\"type\":\"iywhubymfpop\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"b\",\"freeTrialRemainingTime\":\"PT106H30M41S\",\"enablementTime\":\"2021-07-06T06:37:59Z\",\"deprecated\":false,\"replacedBy\":[\"ow\",\"dlkhczygpm\",\"fjc\",\"lojhhyl\"],\"extensions\":[{\"name\":\"vfiyymot\",\"isEnabled\":\"False\"},{\"name\":\"bybwjmtftcvelnir\",\"isEnabled\":\"True\"},{\"name\":\"kqnstpaqpibjgbvs\",\"isEnabled\":\"False\"}]},\"id\":\"ehfxrttxbmsen\",\"name\":\"qfa\",\"type\":\"qc\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"ectcxsfmbzdx\",\"freeTrialRemainingTime\":\"PT57H57M6S\",\"enablementTime\":\"2021-10-21T01:24:31Z\",\"deprecated\":false,\"replacedBy\":[\"yufxuzmsvzyq\",\"brnxhjtlxfikj\",\"xaravwwuasnjeglh\",\"rxbozp\"],\"extensions\":[{\"name\":\"nwjzbqblxrnwvdsv\",\"isEnabled\":\"False\"},{\"name\":\"i\",\"isEnabled\":\"True\"},{\"name\":\"wwsdsorgfhjxsa\",\"isEnabled\":\"False\"}]},\"id\":\"oauffhxfqkmwz\",\"name\":\"d\",\"type\":\"yoybm\"}]}";
 
         Mockito.when(httpResponse.getStatusCode()).thenReturn(200);
         Mockito.when(httpResponse.getHeaders()).thenReturn(new HttpHeaders());
@@ -2253,8 +3391,8 @@ public final class PricingsListWithResponseMockTests {
         PricingListAutoGenerated response = manager.pricings().listWithResponse(com.azure.core.util.Context.NONE).getValue();
 
         Assertions.assertEquals(PricingTier.STANDARD, response.value().get(0).pricingTier());
-        Assertions.assertEquals("ym", response.value().get(0).subPlan());
-        Assertions.assertEquals("xatm", response.value().get(0).extensions().get(0).name());
+        Assertions.assertEquals("bsvbwyot", response.value().get(0).subPlan());
+        Assertions.assertEquals("rsbzrnmuvwv", response.value().get(0).extensions().get(0).name());
         Assertions.assertEquals(IsEnabled.TRUE, response.value().get(0).extensions().get(0).isEnabled());
     }
 }
@@ -2298,7 +3436,7 @@ public final class PricingsListWithResponseMockTests {
         HttpResponse httpResponse = Mockito.mock(HttpResponse.class);
         ArgumentCaptor<HttpRequest> httpRequest = ArgumentCaptor.forClass(HttpRequest.class);
 
-        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"rhqtwvcazekdzd\",\"freeTrialRemainingTime\":\"PT202H21M43S\",\"enablementTime\":\"2021-02-25T19:14:31Z\",\"enforce\":\"True\",\"inherited\":\"True\",\"inheritedFrom\":\"pchggryelgfy\",\"resourcesCoverageStatus\":\"NotCovered\",\"extensions\":[{\"name\":\"gfrrkdknczgoryw\",\"isEnabled\":\"False\"},{\"name\":\"ojtvmdev\",\"isEnabled\":\"True\"},{\"name\":\"hqvbkarbpyh\",\"isEnabled\":\"True\"}],\"deprecated\":true,\"replacedBy\":[\"pkpkocm\",\"ccebxxopyicyvspe\",\"lhwyykgvrccpumd\"]},\"id\":\"hgajkrdy\",\"name\":\"dtpfcudva\",\"type\":\"nbfbqvenqnxhg\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"wzejpecwzvcm\",\"freeTrialRemainingTime\":\"PT155H36M19S\",\"enablementTime\":\"2021-07-12T09:46:13Z\",\"enforce\":\"True\",\"inherited\":\"True\",\"inheritedFrom\":\"rldidwmtff\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"dzch\",\"isEnabled\":\"True\"},{\"name\":\"agwn\",\"isEnabled\":\"True\"},{\"name\":\"uvigv\",\"isEnabled\":\"False\"}],\"deprecated\":false,\"replacedBy\":[\"zak\",\"jtc\"]},\"id\":\"raqp\",\"name\":\"jpsucmxi\",\"type\":\"cw\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"qjgsa\",\"freeTrialRemainingTime\":\"PT130H4M46S\",\"enablementTime\":\"2021-11-08T15:59:55Z\",\"enforce\":\"True\",\"inherited\":\"False\",\"inheritedFrom\":\"c\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"ircpgcvsvkk\",\"isEnabled\":\"False\"}],\"deprecated\":true,\"replacedBy\":[\"yoklkvuzna\",\"vhmlieoi\",\"owxxbh\"]},\"id\":\"psyioqemqwtqszzg\",\"name\":\"ksikawanvmwdv\",\"type\":\"jqcrbk\"},{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"b\",\"freeTrialRemainingTime\":\"PT227H31M53S\",\"enablementTime\":\"2021-03-28T11:55:48Z\",\"enforce\":\"False\",\"inherited\":\"False\",\"inheritedFrom\":\"pgcmahiwfr\",\"resourcesCoverageStatus\":\"PartiallyCovered\",\"extensions\":[{\"name\":\"hkapitsks\",\"isEnabled\":\"False\"}],\"deprecated\":true,\"replacedBy\":[\"ibjepzwhj\"]},\"id\":\"nfd\",\"name\":\"bggcj\",\"type\":\"zhblivw\"}]}";
+        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Free\",\"subPlan\":\"bggicnqwlctmw\",\"freeTrialRemainingTime\":\"PT73H52M43S\",\"enablementTime\":\"2021-09-29T19:28:29Z\",\"enforce\":\"True\",\"inherited\":\"False\",\"inheritedFrom\":\"xrktjcjigcw\",\"resourcesCoverageStatus\":\"FullyCovered\",\"extensions\":[{\"name\":\"bqxasevchefpgee\",\"isEnabled\":\"True\"}],\"deprecated\":false,\"replacedBy\":[\"holaem\",\"cgimmrim\",\"absqqlon\",\"z\"]},\"id\":\"ow\",\"name\":\"ahdkmbjsmihrij\",\"type\":\"zbfsjwfczglk\"}]}";
 
         Mockito.when(httpResponse.getStatusCode()).thenReturn(200);
         Mockito.when(httpResponse.getHeaders()).thenReturn(new HttpHeaders());
@@ -2311,13 +3449,13 @@ public final class PricingsListWithResponseMockTests {
 
         SecurityManager manager = SecurityManager.configure().withHttpClient(httpClient).authenticate(tokenRequestContext -> Mono.just(new AccessToken("thisis_atoken", OffsetDateTime.MAX)), new AzureProfile("", "", AzureEnvironment.AZURE));
 
-        PricingList response = manager.pricings().listWithResponse("lrzndas", "nidmjqmvytg", com.azure.core.util.Context.NONE).getValue();
+        PricingList response = manager.pricings().listWithResponse("erxlobk", "btqhvmmniiqyhol", com.azure.core.util.Context.NONE).getValue();
 
         Assertions.assertEquals(PricingTier.FREE, response.value().get(0).pricingTier());
-        Assertions.assertEquals("rhqtwvcazekdzd", response.value().get(0).subPlan());
+        Assertions.assertEquals("bggicnqwlctmw", response.value().get(0).subPlan());
         Assertions.assertEquals(Enforce.TRUE, response.value().get(0).enforce());
-        Assertions.assertEquals("gfrrkdknczgoryw", response.value().get(0).extensions().get(0).name());
-        Assertions.assertEquals(IsEnabled.FALSE, response.value().get(0).extensions().get(0).isEnabled());
+        Assertions.assertEquals("bqxasevchefpgee", response.value().get(0).extensions().get(0).name());
+        Assertions.assertEquals(IsEnabled.TRUE, response.value().get(0).extensions().get(0).isEnabled());
     }
 }
  and // Copyright (c) Microsoft Corporation. All rights reserved.
@@ -2358,7 +3496,7 @@ public final class PricingsListWithResponseMockTests {
         HttpResponse httpResponse = Mockito.mock(HttpResponse.class);
         ArgumentCaptor<HttpRequest> httpRequest = ArgumentCaptor.forClass(HttpRequest.class);
 
-        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"ym\",\"freeTrialRemainingTime\":\"PT2H29M32S\",\"enablementTime\":\"2021-04-04T08:08:57Z\",\"deprecated\":true,\"replacedBy\":[\"ngkqlgxzduvxd\"],\"extensions\":[{\"name\":\"xatm\",\"isEnabled\":\"True\"},{\"name\":\"nr\",\"isEnabled\":\"False\"},{\"name\":\"nxoirxy\",\"isEnabled\":\"True\"}]},\"id\":\"miploisj\",\"name\":\"zsoxznntwgk\",\"type\":\"yohpsapzupzwwytb\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"hximkgfmxpq\",\"freeTrialRemainingTime\":\"PT16M13S\",\"enablementTime\":\"2021-06-14T01:46:53Z\",\"deprecated\":true,\"replacedBy\":[\"totc\",\"mmqmtsjkyj\",\"exwdonbexf\"],\"extensions\":[{\"name\":\"aubheeggzgrnqt\",\"isEnabled\":\"False\"},{\"name\":\"ozuumr\",\"isEnabled\":\"True\"},{\"name\":\"jqgacantnsyx\",\"isEnabled\":\"False\"}]},\"id\":\"jmka\",\"name\":\"bc\",\"type\":\"azofm\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"emaspmany\",\"freeTrialRemainingTime\":\"PT233H15M16S\",\"enablementTime\":\"2021-04-02T04:34:49Z\",\"deprecated\":false,\"replacedBy\":[\"wj\"],\"extensions\":[{\"name\":\"aahntofelfh\",\"isEnabled\":\"True\"},{\"name\":\"ixo\",\"isEnabled\":\"False\"},{\"name\":\"kzdfiv\",\"isEnabled\":\"True\"},{\"name\":\"jybsrwz\",\"isEnabled\":\"True\"}]},\"id\":\"rgt\",\"name\":\"dhmfppinm\",\"type\":\"ikesmkwtzgfr\"}]}";
+        String responseStr = "{\"value\":[{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"bsvbwyot\",\"freeTrialRemainingTime\":\"PT230H39M58S\",\"enablementTime\":\"2021-06-24T11:04:43Z\",\"deprecated\":true,\"replacedBy\":[\"clxaxw\",\"ffaspsdzkucsz\",\"hdoaqipmnx\"],\"extensions\":[{\"name\":\"rsbzrnmuvwv\",\"isEnabled\":\"True\"},{\"name\":\"ofddtbfmek\",\"isEnabled\":\"False\"},{\"name\":\"n\",\"isEnabled\":\"True\"},{\"name\":\"n\",\"isEnabled\":\"True\"}]},\"id\":\"vmaoyqxfvgy\",\"name\":\"zmxynofxlt\",\"type\":\"xoqxtdnzujsj\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"pskcjhmm\",\"freeTrialRemainingTime\":\"PT189H44M41S\",\"enablementTime\":\"2021-08-26T11:50:17Z\",\"deprecated\":true,\"replacedBy\":[\"kykpaxnls\",\"gnyscaccptbz\",\"txygxx\",\"ceecvjwyu\"],\"extensions\":[{\"name\":\"xmpzzwahd\",\"isEnabled\":\"False\"},{\"name\":\"vhaztkxbivz\",\"isEnabled\":\"False\"},{\"name\":\"xmbrygmwibiosiq\",\"isEnabled\":\"False\"},{\"name\":\"kqfdqwdrtx\",\"isEnabled\":\"False\"}]},\"id\":\"daglmrcok\",\"name\":\"zertkounz\",\"type\":\"iywhubymfpop\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"b\",\"freeTrialRemainingTime\":\"PT106H30M41S\",\"enablementTime\":\"2021-07-06T06:37:59Z\",\"deprecated\":false,\"replacedBy\":[\"ow\",\"dlkhczygpm\",\"fjc\",\"lojhhyl\"],\"extensions\":[{\"name\":\"vfiyymot\",\"isEnabled\":\"False\"},{\"name\":\"bybwjmtftcvelnir\",\"isEnabled\":\"True\"},{\"name\":\"kqnstpaqpibjgbvs\",\"isEnabled\":\"False\"}]},\"id\":\"ehfxrttxbmsen\",\"name\":\"qfa\",\"type\":\"qc\"},{\"properties\":{\"pricingTier\":\"Standard\",\"subPlan\":\"ectcxsfmbzdx\",\"freeTrialRemainingTime\":\"PT57H57M6S\",\"enablementTime\":\"2021-10-21T01:24:31Z\",\"deprecated\":false,\"replacedBy\":[\"yufxuzmsvzyq\",\"brnxhjtlxfikj\",\"xaravwwuasnjeglh\",\"rxbozp\"],\"extensions\":[{\"name\":\"nwjzbqblxrnwvdsv\",\"isEnabled\":\"False\"},{\"name\":\"i\",\"isEnabled\":\"True\"},{\"name\":\"wwsdsorgfhjxsa\",\"isEnabled\":\"False\"}]},\"id\":\"oauffhxfqkmwz\",\"name\":\"d\",\"type\":\"yoybm\"}]}";
 
         Mockito.when(httpResponse.getStatusCode()).thenReturn(200);
         Mockito.when(httpResponse.getHeaders()).thenReturn(new HttpHeaders());
@@ -2374,8 +3512,8 @@ public final class PricingsListWithResponseMockTests {
         PricingListAutoGenerated response = manager.pricings().listWithResponse(com.azure.core.util.Context.NONE).getValue();
 
         Assertions.assertEquals(PricingTier.STANDARD, response.value().get(0).pricingTier());
-        Assertions.assertEquals("ym", response.value().get(0).subPlan());
-        Assertions.assertEquals("xatm", response.value().get(0).extensions().get(0).name());
+        Assertions.assertEquals("bsvbwyot", response.value().get(0).subPlan());
+        Assertions.assertEquals("rsbzrnmuvwv", response.value().get(0).extensions().get(0).name());
         Assertions.assertEquals(IsEnabled.TRUE, response.value().get(0).extensions().get(0).isEnabled());
     }
 }
@@ -2403,6 +3541,540 @@ public final class PricingsListWithResponseMockTests {
 fatal   | Process() cancelled due to failure 
 error   |   Error: Plugin fluentgen reported failure.
 error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>securityinsights</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --< com.azure.resourcemanager:azure-resourcemanager-securityinsights >--
+[INFO] Building Microsoft Azure SDK for SecurityInsights Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-securityinsights ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-securityinsights ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 996 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceAlertRuleTemplate.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorModel.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceResourceInnerKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceIndicatorModel
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/HuntingBookmark.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.HuntingBookmark
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlert.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.SecurityAlert
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MdatpDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MdatpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AccountEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.AccountEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeAtpDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.OfficeAtpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ProcessEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.ProcessEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ExpansionEntityQuery.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ExpansionEntityQuery
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.OfficeDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MtpDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MtpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleTemplate.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MicrosoftSecurityIncidentCreationAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/EyesOn.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+  location: class com.azure.resourcemanager.securityinsights.models.EyesOn
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AnomalySecurityMLAnalyticsSettings.java:[39,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SecurityMLAnalyticsSettingsKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AnomalySecurityMLAnalyticsSettings
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRule.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.FusionAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Ueba.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+  location: class com.azure.resourcemanager.securityinsights.models.Ueba
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CodelessUiDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.CodelessUiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/UrlEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.UrlEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MLBehaviorAnalyticsAlertRule.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MLBehaviorAnalyticsAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureResourceEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.AzureResourceEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MstiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MalwareEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.MalwareEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRuleTemplate.java:[39,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ScheduledAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AwsCloudTrailDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/TiTaxiiDataConnector.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.TiTaxiiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftPurviewInformationProtectionDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MicrosoftPurviewInformationProtectionDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ActivityEntityQuery.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ActivityEntityQuery
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FileEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.FileEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ActivityEntityQueryTemplate.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryTemplateKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ActivityEntityQueryTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IoTDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.IoTDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRule.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MicrosoftSecurityIncidentCreationAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailMessageEntity.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.MailMessageEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.McasDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryValueEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.RegistryValueEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailboxEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.MailboxEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficePowerBIDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.OfficePowerBIDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SubmissionMailEntity.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.SubmissionMailEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MLBehaviorAnalyticsAlertRuleTemplate.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.MLBehaviorAnalyticsAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.FileHashEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AadDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AadDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Anomalies.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+  location: class com.azure.resourcemanager.securityinsights.models.Anomalies
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryKeyEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.RegistryKeyEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SapSolutionUsageStatistic.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.BillingStatisticKind)
+  location: class com.azure.resourcemanager.securityinsights.models.SapSolutionUsageStatistic
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceAlertRule.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NrtAlertRuleTemplate.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.NrtAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Office365ProjectDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.Office365ProjectDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnector.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.TIDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CodelessApiPollingDataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.CodelessApiPollingDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NrtAlertRule.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.NrtAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityAnalytics.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+  location: class com.azure.resourcemanager.securityinsights.models.EntityAnalytics
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AscDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AscDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CloudApplicationEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.CloudApplicationEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AatpDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AatpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRuleTemplate.java:[37,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.FusionAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DnsEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.DnsEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsS3DataConnector.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.AwsS3DataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailClusterEntity.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.MailClusterEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/HostEntity.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.HostEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeIrmDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.OfficeIrmDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectorDefinition.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorDefinitionKind)
+  location: class com.azure.resourcemanager.securityinsights.models.CustomizableConnectorDefinition
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/GcpDataConnector.java:[31,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.GcpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IoTDeviceEntity.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.IoTDeviceEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRule.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+  location: class com.azure.resourcemanager.securityinsights.models.ScheduledAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityGroupEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.SecurityGroupEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Dynamics365DataConnector.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+  location: class com.azure.resourcemanager.securityinsights.models.Dynamics365DataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NicEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.NicEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IpEntity.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+  location: class com.azure.resourcemanager.securityinsights.models.IpEntity
+[INFO] 67 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.259 s
+[INFO] Finished at: 2024-02-24T19:08:30Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceAlertRuleTemplate.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorModel.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceResourceInnerKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceIndicatorModel
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/HuntingBookmark.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.HuntingBookmark
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlert.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.SecurityAlert
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MdatpDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MdatpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AccountEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AccountEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeAtpDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.OfficeAtpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ProcessEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ProcessEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ExpansionEntityQuery.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ExpansionEntityQuery
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.OfficeDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MtpDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MtpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleTemplate.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MicrosoftSecurityIncidentCreationAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/EyesOn.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.EyesOn
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AnomalySecurityMLAnalyticsSettings.java:[39,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SecurityMLAnalyticsSettingsKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AnomalySecurityMLAnalyticsSettings
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRule.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.FusionAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Ueba.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.Ueba
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CodelessUiDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.CodelessUiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/UrlEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.UrlEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MLBehaviorAnalyticsAlertRule.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MLBehaviorAnalyticsAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureResourceEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AzureResourceEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MstiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MalwareEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MalwareEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRuleTemplate.java:[39,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ScheduledAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AwsCloudTrailDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/TiTaxiiDataConnector.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.TiTaxiiDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftPurviewInformationProtectionDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MicrosoftPurviewInformationProtectionDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ActivityEntityQuery.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ActivityEntityQuery
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FileEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.FileEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ActivityEntityQueryTemplate.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityQueryTemplateKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ActivityEntityQueryTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IoTDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.IoTDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRule.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MicrosoftSecurityIncidentCreationAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailMessageEntity.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MailMessageEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.McasDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryValueEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.RegistryValueEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailboxEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MailboxEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficePowerBIDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.OfficePowerBIDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SubmissionMailEntity.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.SubmissionMailEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MLBehaviorAnalyticsAlertRuleTemplate.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MLBehaviorAnalyticsAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.FileHashEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AadDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AadDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Anomalies.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.Anomalies
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryKeyEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.RegistryKeyEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SapSolutionUsageStatistic.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.BillingStatisticKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.SapSolutionUsageStatistic
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceAlertRule.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ThreatIntelligenceAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NrtAlertRuleTemplate.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.NrtAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Office365ProjectDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.Office365ProjectDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnector.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.TIDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CodelessApiPollingDataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.CodelessApiPollingDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NrtAlertRule.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.NrtAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityAnalytics.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.SettingKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.EntityAnalytics
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AscDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AscDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CloudApplicationEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.CloudApplicationEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AatpDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AatpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRuleTemplate.java:[37,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.FusionAlertRuleTemplate
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/DnsEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.DnsEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsS3DataConnector.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.AwsS3DataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/MailClusterEntity.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.MailClusterEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/HostEntity.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.HostEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeIrmDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.OfficeIrmDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectorDefinition.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorDefinitionKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.CustomizableConnectorDefinition
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/GcpDataConnector.java:[31,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.GcpDataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IoTDeviceEntity.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.IoTDeviceEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRule.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.AlertRuleKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.ScheduledAlertRule
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityGroupEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.SecurityGroupEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/Dynamics365DataConnector.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.DataConnectorKind)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.Dynamics365DataConnector
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/NicEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.NicEntity
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/IpEntity.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.securityinsights.models.EntityKindEnum)
+[ERROR]   location: class com.azure.resourcemanager.securityinsights.models.IpEntity
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>service-map</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-servicemap >-----
+[INFO] Building Microsoft Azure SDK for ServiceMap Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-servicemap ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-servicemap ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 149 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/implementation/ServiceMapImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/implementation/ServiceMapImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/implementation/ServiceMapImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ConnectionInner.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.RelationshipKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.ConnectionInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ProcessInner.java:[43,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.ProcessInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/PortInner.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.PortInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MachineGroupInner.java:[34,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.MachineGroupInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MachineInner.java:[46,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.MachineInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ClientGroupInner.java:[33,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+  location: class com.azure.resourcemanager.servicemap.fluent.models.ClientGroupInner
+[INFO] 6 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.845 s
+[INFO] Finished at: 2024-02-24T19:08:57Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-servicemap: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ConnectionInner.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.RelationshipKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.ConnectionInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ProcessInner.java:[43,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.ProcessInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/PortInner.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.PortInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MachineGroupInner.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.MachineGroupInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MachineInner.java:[46,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.MachineInner
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/ClientGroupInner.java:[33,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.servicemap.models.CoreResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.servicemap.fluent.models.ClientGroupInner
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ```
 **stderr**
@@ -2443,12 +4115,459 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  11.397 s
-[INFO] Finished at: 2024-02-23T19:14:58Z
+[INFO] Total time:  10.425 s
+[INFO] Finished at: 2024-02-24T19:14:11Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[115,61] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[121,61] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>synapse</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-synapse >-------
+[INFO] Building Microsoft Azure SDK for Synapse Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-synapse ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-synapse ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 865 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/implementation/SynapseManagementClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/implementation/SynapseManagementClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/implementation/SynapseManagementClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/IotHubDataConnection.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.synapse.models.IotHubDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/EventGridDataConnection.java:[35,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.synapse.models.EventGridDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/ReadWriteDatabase.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.synapse.models.Kind)
+  location: class com.azure.resourcemanager.synapse.models.ReadWriteDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/ReadOnlyFollowingDatabase.java:[36,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.synapse.models.Kind)
+  location: class com.azure.resourcemanager.synapse.models.ReadOnlyFollowingDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/EventHubDataConnection.java:[32,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+  location: class com.azure.resourcemanager.synapse.models.EventHubDataConnection
+[INFO] 5 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.501 s
+[INFO] Finished at: 2024-02-24T19:18:54Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-synapse: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/IotHubDataConnection.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.synapse.models.IotHubDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/EventGridDataConnection.java:[35,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.synapse.models.EventGridDataConnection
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/ReadWriteDatabase.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.synapse.models.Kind)
+[ERROR]   location: class com.azure.resourcemanager.synapse.models.ReadWriteDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/ReadOnlyFollowingDatabase.java:[36,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.synapse.models.Kind)
+[ERROR]   location: class com.azure.resourcemanager.synapse.models.ReadOnlyFollowingDatabase
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-synapse/src/main/java/com/azure/resourcemanager/synapse/models/EventHubDataConnection.java:[32,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.synapse.models.DataConnectionKind)
+[ERROR]   location: class com.azure.resourcemanager.synapse.models.EventHubDataConnection
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>testbase</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------< com.azure.resourcemanager:azure-resourcemanager-testbase >------
+[INFO] Building Microsoft Azure SDK for TestBase Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-testbase ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-testbase ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 420 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/main/java/com/azure/resourcemanager/testbase/implementation/TestBaseImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- build-helper-maven-plugin:3.0.0:add-test-source (add-test-source) @ azure-resourcemanager-testbase ---
+[INFO] Test Source directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/src/samples added.
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ azure-resourcemanager-testbase ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:testCompile (default-testCompile) @ azure-resourcemanager-testbase ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 300 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ azure-resourcemanager-testbase ---
+[INFO] Surefire report directory: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsGetFileUploadUrlSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetConsoleLogDownloadUrlSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypesGetWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.922 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsListSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsUpdateSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsListByResourceGroupSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountUsageDataInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsGetByResourceGroupWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypeListResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountListResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsGetFileUploadUrlWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsDeleteMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultConsoleLogDownloadUrlParametersTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountResourcePropertiesInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountUsageNameTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountUpdateParametersInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsCheckPackageNameAvailabilityWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountUpdateParameterPropertiesInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountSkuListResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsListMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypePropertiesTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummaryResourceInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultResourceInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummariesListMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.136 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetDownloadUrlSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypesGetSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsOffboardMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetVideoDownloadUrlWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultFirstPartyAppDefinitionTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsCreateSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountUsageDataListTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running com.azure.resourcemanager.testbase.generated.TestAnalysisResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running com.azure.resourcemanager.testbase.generated.TestAnalysisResultSingletonResourcePropertiesTests
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec <<< FAILURE!
+com.azure.resourcemanager.testbase.generated.TestAnalysisResultSingletonResourcePropertiesTests.testDeserialize()  Time elapsed: 0.021 sec  <<< FAILURE!
+java.io.UncheckedIOException: com.fasterxml.jackson.databind.exc.InvalidTypeIdException: Could not resolve type id 'MemoryRegression' as a subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`: Class `com.azure.resourcemanager.testbase.models.MemoryRegressionResultSingletonResourceProperties` not subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`
+ at [Source: (byte[])"{"analysisResultType":"MemoryRegression","testAnalysisResult":{"blobData":"suif","testAnalysisStatus":"None","identifiedFailures":[{"failureId":"pezkis","category":"Package","errorMessage":"dghsy","guidance":"ry"},{"failureId":"ufptb","category":"Unidentified","errorMessage":"nciuiyqvldaswvpp","guidance":"qqzlgcndhz"},{"failureId":"rfc","category":"Infrastructure","errorMessage":"khgsnxuwwkpphefs","guidance":"xlb"},{"failureId":"omeikjcl","category":"Package","errorMessage":"nmwpf","guidance":"q"[truncated 29 bytes]; line: 1, column: 23]
+	at com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:34)
+	at com.azure.core.implementation.util.StringContent.toObject(StringContent.java:65)
+	at com.azure.core.util.BinaryData.toObject(BinaryData.java:1104)
+	at com.azure.core.util.BinaryData.toObject(BinaryData.java:915)
+	at com.azure.resourcemanager.testbase.generated.TestAnalysisResultSingletonResourcePropertiesTests.testDeserialize(TestAnalysisResultSingletonResourcePropertiesTests.java:22)
+Caused by: com.fasterxml.jackson.databind.exc.InvalidTypeIdException: Could not resolve type id 'MemoryRegression' as a subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`: Class `com.azure.resourcemanager.testbase.models.MemoryRegressionResultSingletonResourceProperties` not subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`
+ at [Source: (byte[])"{"analysisResultType":"MemoryRegression","testAnalysisResult":{"blobData":"suif","testAnalysisStatus":"None","identifiedFailures":[{"failureId":"pezkis","category":"Package","errorMessage":"dghsy","guidance":"ry"},{"failureId":"ufptb","category":"Unidentified","errorMessage":"nciuiyqvldaswvpp","guidance":"qqzlgcndhz"},{"failureId":"rfc","category":"Infrastructure","errorMessage":"khgsnxuwwkpphefs","guidance":"xlb"},{"failureId":"omeikjcl","category":"Package","errorMessage":"nmwpf","guidance":"q"[truncated 29 bytes]; line: 1, column: 23]
+	at com.fasterxml.jackson.databind.exc.InvalidTypeIdException.from(InvalidTypeIdException.java:43)
+	at com.fasterxml.jackson.databind.DeserializationContext.invalidTypeIdException(DeserializationContext.java:2073)
+	at com.fasterxml.jackson.databind.jsontype.impl.TypeDeserializerBase._findDeserializer(TypeDeserializerBase.java:199)
+	at com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer._deserializeTypedForId(AsPropertyTypeDeserializer.java:125)
+	at com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer.deserializeTypedFromObject(AsPropertyTypeDeserializer.java:110)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.deserializeWithType(BeanDeserializerBase.java:1292)
+	at com.fasterxml.jackson.databind.deser.impl.TypeWrappedDeserializer.deserialize(TypeWrappedDeserializer.java:74)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4674)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3723)
+	at com.azure.core.implementation.jackson.ObjectMapperShim.readValue(ObjectMapperShim.java:240)
+	at com.azure.core.util.serializer.JacksonAdapter.lambda$deserialize$9(JacksonAdapter.java:351)
+	at com.azure.core.util.serializer.JacksonAdapter.useAccessHelper(JacksonAdapter.java:484)
+	at com.azure.core.util.serializer.JacksonAdapter.deserialize(JacksonAdapter.java:339)
+	at com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:32)
+	... 22 more
+
+Running com.azure.resourcemanager.testbase.generated.TestResultListResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultAnalysisSummaryTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypesListSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountSkuCapabilityTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummariesGetSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultPropertiesTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountResourceInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetConsoleLogDownloadUrlWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummaryListResultTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsCheckPackageNameAvailabilitySamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypesListMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsListByResourceGroupMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec
+Running com.azure.resourcemanager.testbase.generated.TestTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsListMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetVideoDownloadUrlSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestResultsGetDownloadUrlWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummariesListSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummariesGetWithResponseMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsGetByResourceGroupSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountSkuInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running com.azure.resourcemanager.testbase.generated.TestSummaryPropertiesTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsCreateMockTests
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsOffboardSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestTypeResourceInnerTests
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsDeleteSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.azure.resourcemanager.testbase.generated.TestBaseAccountsListSamples
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+
+Results :
+
+Failed tests:   com.azure.resourcemanager.testbase.generated.TestAnalysisResultSingletonResourcePropertiesTests.testDeserialize(): com.fasterxml.jackson.databind.exc.InvalidTypeIdException: Could not resolve type id 'MemoryRegression' as a subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`: Class `com.azure.resourcemanager.testbase.models.MemoryRegressionResultSingletonResourceProperties` not subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`(..)
+
+Tests run: 69, Failures: 1, Errors: 0, Skipped: 0
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.804 s
+[INFO] Finished at: 2024-02-24T19:19:34Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.12.4:test (default-test) on project azure-resourcemanager-testbase: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-testbase/target/surefire-reports for the individual test results.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] ERROR com.azure.core.implementation.serializer.DefaultJsonSerializer - com.fasterxml.jackson.databind.exc.InvalidTypeIdException: Could not resolve type id 'MemoryRegression' as a subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties`: Class `com.azure.resourcemanager.testbase.models.MemoryRegressionResultSingletonResourceProperties` not subtype of `com.azure.resourcemanager.testbase.models.TestAnalysisResultSingletonResourceProperties` at [Source: (byte[])"{"analysisResultType":"MemoryRegression","testAnalysisResult":{"blobData":"suif","testAnalysisStatus":"None","identifiedFailures":[{"failureId":"pezkis","category":"Package","errorMessage":"dghsy","guidance":"ry"},{"failureId":"ufptb","category":"Unidentified","errorMessage":"nciuiyqvldaswvpp","guidance":"qqzlgcndhz"},{"failureId":"rfc","category":"Infrastructure","errorMessage":"khgsnxuwwkpphefs","guidance":"xlb"},{"failureId":"omeikjcl","category":"Package","errorMessage":"nmwpf","guidance":"q"[truncated 29 bytes]; line: 1, column: 23]
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+[main] INFO com.azure.core.implementation.AccessTokenCache - {"az.sdk.message":"Acquired a new access token."}
+
+```
+</details>
+
+<details>
+<summary>timeseriesinsights</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --< com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights >--
+[INFO] Building Microsoft Azure SDK for TimeSeriesInsights Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-timeseriesinsights ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-timeseriesinsights ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 166 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/implementation/TimeSeriesInsightsClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/implementation/TimeSeriesInsightsClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/implementation/TimeSeriesInsightsClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/EventHubEventSourceResource.java:[38,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EventSourceResourceKind)
+  location: class com.azure.resourcemanager.timeseriesinsights.models.EventHubEventSourceResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/IoTHubEventSourceResource.java:[38,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EventSourceResourceKind)
+  location: class com.azure.resourcemanager.timeseriesinsights.models.IoTHubEventSourceResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/Gen1EnvironmentResource.java:[42,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EnvironmentResourceKind)
+  location: class com.azure.resourcemanager.timeseriesinsights.models.Gen1EnvironmentResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/Gen2EnvironmentResource.java:[42,9] cannot find symbol
+  symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EnvironmentResourceKind)
+  location: class com.azure.resourcemanager.timeseriesinsights.models.Gen2EnvironmentResource
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.881 s
+[INFO] Finished at: 2024-02-24T19:19:47Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-timeseriesinsights: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/EventHubEventSourceResource.java:[38,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EventSourceResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.timeseriesinsights.models.EventHubEventSourceResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/IoTHubEventSourceResource.java:[38,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EventSourceResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.timeseriesinsights.models.IoTHubEventSourceResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/Gen1EnvironmentResource.java:[42,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EnvironmentResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.timeseriesinsights.models.Gen1EnvironmentResource
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-timeseriesinsights/src/main/java/com/azure/resourcemanager/timeseriesinsights/models/Gen2EnvironmentResource.java:[42,9] cannot find symbol
+[ERROR]   symbol:   method withKind(com.azure.resourcemanager.timeseriesinsights.models.EnvironmentResourceKind)
+[ERROR]   location: class com.azure.resourcemanager.timeseriesinsights.models.Gen2EnvironmentResource
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>workloads</summary>
+
+**stdout**
+```
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----< com.azure.resourcemanager:azure-resourcemanager-workloads >------
+[INFO] Building Microsoft Azure SDK for Workloads Management 1.0.0-beta.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ azure-resourcemanager-workloads ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.10.1:compile (default-compile) @ azure-resourcemanager-workloads ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 223 source files to /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/target/classes
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/implementation/WorkloadsClientImpl.java: /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/implementation/WorkloadsClientImpl.java uses or overrides a deprecated API.
+[INFO] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/implementation/WorkloadsClientImpl.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/models/SingleServerRecommendationResult.java:[34,9] cannot find symbol
+  symbol:   method withDeploymentType(com.azure.resourcemanager.workloads.models.SapDeploymentType)
+  location: class com.azure.resourcemanager.workloads.models.SingleServerRecommendationResult
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/models/ThreeTierRecommendationResult.java:[64,9] cannot find symbol
+  symbol:   method withDeploymentType(com.azure.resourcemanager.workloads.models.SapDeploymentType)
+  location: class com.azure.resourcemanager.workloads.models.ThreeTierRecommendationResult
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.346 s
+[INFO] Finished at: 2024-02-24T19:24:35Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-workloads: Compilation failure: Compilation failure: 
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/models/SingleServerRecommendationResult.java:[34,9] cannot find symbol
+[ERROR]   symbol:   method withDeploymentType(com.azure.resourcemanager.workloads.models.SapDeploymentType)
+[ERROR]   location: class com.azure.resourcemanager.workloads.models.SingleServerRecommendationResult
+[ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-workloads/src/main/java/com/azure/resourcemanager/workloads/models/ThreeTierRecommendationResult.java:[64,9] cannot find symbol
+[ERROR]   symbol:   method withDeploymentType(com.azure.resourcemanager.workloads.models.SapDeploymentType)
+[ERROR]   location: class com.azure.resourcemanager.workloads.models.ThreeTierRecommendationResult
 [ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
