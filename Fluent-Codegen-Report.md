@@ -1,8 +1,8 @@
-Generated at 2024-06-25T19:22:57.936343
+Generated at 2024-06-26T19:20:49.138142
 
-## Success (244)
+## Success (243)
 <details>
-<summary>RP count: 244</summary>
+<summary>RP count: 243</summary>
 
 - EnterpriseKnowledgeGraph
 - addons
@@ -32,7 +32,6 @@ Generated at 2024-06-25T19:22:57.936343
 - azurestackhci
 - baremetalinfrastructure
 - batch
-- billing
 - billingbenefits
 - blueprint
 - botservice
@@ -274,7 +273,7 @@ Generated at 2024-06-25T19:22:57.936343
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -359,8 +358,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.215 s
-[INFO] Finished at: 2024-06-25T18:11:17Z
+[INFO] Total time:  3.106 s
+[INFO] Finished at: 2024-06-26T18:10:46Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-azureactivedirectory: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azureactivedirectory/src/test/java/com/azure/resourcemanager/azureactivedirectory/generated/PrivateLinkPolicyListResultTests.java:[40,29] cannot find symbol
@@ -414,8 +413,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.555 s
-[INFO] Finished at: 2024-06-25T18:12:59Z
+[INFO] Total time:  2.492 s
+[INFO] Finished at: 2024-06-26T18:12:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestack: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestack/src/main/java/com/azure/resourcemanager/azurestack/fluent/models/ExtendedProductProperties.java:[128,5] method does not override or implement a method from a supertype
@@ -427,6 +426,288 @@ error   | Autorest completed with an error. If you think the error message is un
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
+<summary>billing</summary>
+
+**stdout**
+```
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.9.7.
+info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
+warning | DeprecatedConfig | Using directive.0.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.1.suppress which is deprecated and will be removed in the future.
+info    |    Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
+info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+info    |    Loading AutoRest extension '@autorest/modelerfour' (4.26.2->4.26.2)
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ReservationOrder > properties > properties)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/reservation.json:410:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Reservation > properties > properties)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/reservation.json:444:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Reservation > properties > sku)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/reservation.json:454:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ReservationsListResult > properties > summary)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/reservation.json:763:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Patch > properties > sku)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/reservation.json:933:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > DetailedTransferStatus > properties > productType)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:758:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > DetailedTransferStatus > properties > transferStatus)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:779:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > TransferProperties > properties > transferStatus)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:830:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > PartnerTransferProperties > properties > transferStatus)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:872:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > PartnerTransferProperties > properties > initiatorCustomerType)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:883:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > RecipientTransferProperties > properties > transferStatus)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:938:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > RecipientTransferProperties > properties > initiatorCustomerType)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transfers.json:964:9
+warning | PreCheck/SchemaMissingType | The schema 'AvailableBalanceProperties-amount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/availableBalance.json:122:9
+warning | PreCheck/SchemaMissingType | The schema 'AvailableBalanceProperties-totalPaymentsOnAccount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/availableBalance.json:139:9
+warning | PreCheck/SchemaMissingType | The schema 'PaymentOnAccount-amount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/availableBalance.json:153:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingAccountProperties-enrollmentDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingAccount.json:810:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingAccountProperties-soldTo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingAccount.json:834:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingAccountProperties-registrationNumber' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingAccount.json:842:9
+warning | PreCheck/SchemaMissingType | The schema 'EnrollmentDetails-indirectRelationshipInfo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingAccount.json:989:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfileProperties-billTo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProfile.json:387:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfileProperties-indirectRelationshipInfo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProfile.json:417:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfileProperties-shipTo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProfile.json:447:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfileProperties-soldTo' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProfile.json:455:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfileProperties-currentPaymentTerm' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProfile.json:551:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingPropertyProperties-subscriptionServiceUsageAddress' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProperty.json:501:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingPropertyProperties-enrollmentDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingProperty.json:524:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingRequestProperties-reviewedBy' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingRequest.json:524:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingRequestProperties-createdBy' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingRequest.json:573:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingRequestProperties-lastUpdatedBy' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/billingRequest.json:695:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-amountDue' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:940:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-azurePrepaymentApplied' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:948:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-billedAmount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:956:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-creditAmount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:979:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-freeAzureCreditApplied' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1034:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-rebillDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1094:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-subTotal' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1142:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-taxAmount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1150:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-totalAmount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1158:9
+warning | PreCheck/SchemaMissingType | The schema 'InvoiceProperties-refundDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1166:9
+warning | PreCheck/SchemaMissingType | The schema 'Payment-amount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1180:9
+warning | PreCheck/SchemaMissingType | The schema 'RefundDetailsSummary-amountRequested' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1273:9
+warning | PreCheck/SchemaMissingType | The schema 'RefundDetailsSummary-amountRefunded' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/invoice.json:1281:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingAccountPolicyProperties-enterpriseAgreementPolicies' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/policy.json:575:9
+warning | PreCheck/SchemaMissingType | The schema 'BillingProfilePolicyProperties-enterpriseAgreementPolicies' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/policy.json:674:9
+warning | PreCheck/SchemaMissingType | The schema 'MoveProductEligibilityResult-errorDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/product.json:538:9
+warning | PreCheck/SchemaMissingType | The schema 'ProductProperties-lastCharge' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/product.json:724:9
+warning | PreCheck/SchemaMissingType | The schema 'ProductProperties-reseller' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/product.json:794:9
+warning | PreCheck/SchemaMissingType | The schema 'RefundTransactionDetails-amountRequested' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:520:9
+warning | PreCheck/SchemaMissingType | The schema 'RefundTransactionDetails-amountRefunded' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:528:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-azureCreditApplied' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:583:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-consumptionCommitmentDecremented' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:606:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-effectivePrice' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:646:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-marketPrice' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:691:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-subTotal' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:742:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-tax' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:750:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-transactionAmount' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:758:9
+warning | PreCheck/SchemaMissingType | The schema 'TransactionProperties-refundTransactionDetails' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json:794:9
+warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+warning | PreCheck/PropertyRedeclaration | Schema 'SavingsPlanModel' has a property 'tags' that is conflicting with a property in the parent schema 'ProxyResourceWithTags' differs more than just description : [additionalProperties.$ref => '#/components/schemas/schemas:427']
+warning | PreCheck/PropertyRedeclaration | Schema 'SavingsPlanOrderModel' has a property 'tags' that is conflicting with a property in the parent schema 'ProxyResourceWithTags' differs more than just description : [additionalProperties.$ref => '#/components/schemas/schemas:450']
+warning | PreCheck/PropertyRedeclarationWarning | Schema 'BillingSubscriptionAliasProperties' has a property 'provisioningState' that is already declared the parent schema 'BillingSubscriptionProperties' but isn't significantly different. The property has been removed from BillingSubscriptionAliasProperties
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Modeler/MissingType | The schema 'TransactionProperties-billingProfileDisplayName' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/billing/resource-manager/Microsoft.Billing/stable/2024-04-01/transaction.json#/components/schemas/TransactionProperties-billingProfileDisplayName
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+info    | FluentGen | Read YAML
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelf1963978-7468-4d2a-8e77-c406b352672a11330327697328928497
+info    | FluentNamer | Load fluent settings
+info    | FluentNamer | Transform code model
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
+info    | ResourceTypeNormalization | Rename schema from 'ProxyResource' to 'ProxyResource'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponse' to 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ErrorAdditionalInfo'
+info    | SchemaCleanup | Remove unused object schema 'ExternalReference'
+info    | SchemaCleanup | Remove unused object schema 'TransferItemQueryParameter'
+info    | SchemaCleanup | Remove unused object schema 'Resource'
+info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
+info    | FluentGen | Map code model to client model
+info    | FluentMapper | Add Inner to response types: [BillingRoleDefinition, SavingsPlanOrderModel, AvailableBalance, CustomerPolicy, DeleteBillingProfileEligibilityResult, TransitionDetails, InvoiceSection, Transaction, PaymentMethodLink, BillingRoleAssignmentListResult, BillingRequest, PaymentMethod, SavingsPlanModel, TransferDetails, BillingRoleAssignment, RecipientTransferDetails, BillingProperty, BillingSubscription, BillingPermission, CheckAccessResponse, Agreement, Reservation, MoveProductEligibilityResult, Department, BillingProfilePolicy, ReservationOrder, AssociatedTenant, SavingsPlanValidateResponse, DeleteInvoiceSectionEligibilityResult, MoveBillingSubscriptionEligibilityResult, Customer, BillingSubscriptionAlias, DocumentDownloadResult, InvoiceSectionWithCreateSubPermission, TransactionSummary, BillingAccount, SubscriptionPolicy, Invoice, EnrollmentAccount, Product, ValidateTransferListResponse, BillingAccountPolicy, BillingProfile, PartnerTransferDetails, PaymentTermsEligibilityResult, Operation, AddressValidationResponse]
+error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model SavingsPlanModelListResult
+java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model SavingsPlanModelListResult
+	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:571)
+	at com.azure.autorest.mapper.ClientMethodMapper.createClientMethods(ClientMethodMapper.java:204)
+	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:133)
+	at com.azure.autorest.mapper.ClientMethodMapper.map(ClientMethodMapper.java:116)
+	at com.azure.autorest.mapper.MethodGroupMapper.createMethodGroupClient(MethodGroupMapper.java:135)
+	at com.azure.autorest.mapper.MethodGroupMapper.map(MethodGroupMapper.java:52)
+	at com.azure.autorest.mapper.ServiceClientMapper.map(ServiceClientMapper.java:94)
+	at com.azure.autorest.mapper.ClientMapper.map(ClientMapper.java:193)
+	at com.azure.autorest.fluent.FluentGen.handleMap(FluentGen.java:161)
+	at com.azure.autorest.fluent.FluentGen.processInternal(FluentGen.java:101)
+	at com.azure.autorest.extension.base.plugin.NewPlugin.process(NewPlugin.java:338)
+	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:15)
+	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$dispatch$2(Connection.java:163)
+	at com.azure.autorest.extension.base.jsonrpc.Connection.lambda$process$3(Connection.java:262)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+fatal   | Process() cancelled due to failure 
+error   |   Error: Plugin fluentgen reported failure.
+error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
 
 ```
 **stderr**
@@ -467,8 +748,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.393 s
-[INFO] Finished at: 2024-06-25T18:15:29Z
+[INFO] Total time:  4.966 s
+[INFO] Finished at: 2024-06-26T18:14:48Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-cdn: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cdn/src/main/java/com/azure/resourcemanager/cdn/models/PolicySettings.java:[178,60] cannot find symbol
@@ -495,7 +776,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -537,14 +818,14 @@ warning | Modeler/MissingType | The schema 'InfoField' has no type or format inf
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'OfferTermInfo' -> 'OfferTermInfoAutoGenerated'
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelbe22c9fc-6d45-4005-b818-38cc215d766e15035937653875880499
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model948d2ed8-7663-4d4a-be0c-384ffc8ffc988267124529662566140
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | ErrorTypeNormalization | Rename error from 'ErrorObjectResponse' to 'ManagementError'
 info    | ErrorTypeNormalization | Rename error from 'ManagementError' to 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'RateCardQueryParameters'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [UsageAggregation, ResourceRateCardInfo]
+info    | FluentMapper | Add Inner to response types: [ResourceRateCardInfo, UsageAggregation]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:562)
@@ -608,8 +889,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.958 s
-[INFO] Finished at: 2024-06-25T18:22:54Z
+[INFO] Total time:  3.007 s
+[INFO] Finished at: 2024-06-26T18:22:01Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[34,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
@@ -676,8 +957,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.901 s
-[INFO] Finished at: 2024-06-25T18:27:46Z
+[INFO] Total time:  2.908 s
+[INFO] Finished at: 2024-06-26T18:26:47Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-deviceprovisioningservices: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[627,44] cannot find symbol
@@ -718,7 +999,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -819,7 +1100,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model7434c4ad-bb22-4d0a-87f3-a7d42181a2fb4562089705008014612
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelb21c3e1e-dd7a-466a-a227-cfcce9f2af863182527315586051423
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentTransformer | Rename ungrouped operation group to 'ResourceProvider'
@@ -863,7 +1144,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | SchemaNameNormalization | Override default name, from 'hostName' to 'hostname'
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Device, OperationResult, Location, IOsmamPolicy, FlaggedEnrolledApp, GroupItem, AndroidMamPolicy, WipeDeviceOperationResult, FlaggedUser, Application]
+info    | FluentMapper | Add Inner to response types: [OperationResult, Application, Location, Device, IOsmamPolicy, AndroidMamPolicy, FlaggedEnrolledApp, FlaggedUser, GroupItem, WipeDeviceOperationResult]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:571)
@@ -902,7 +1183,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -915,7 +1196,7 @@ warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generatio
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model8c826755-cf30-4748-862f-8e39652b91f16729480780613746981
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model93594d47-6d50-4001-a9a2-09b50b1e02299264887110756569450
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentGen | Map code model to client model
@@ -989,8 +1270,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.061 s
-[INFO] Finished at: 2024-06-25T18:42:18Z
+[INFO] Total time:  9.582 s
+[INFO] Finished at: 2024-06-26T18:41:03Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[34,13] constant string too long
@@ -1015,7 +1296,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -1071,8 +1352,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.874 s
-[INFO] Finished at: 2024-06-25T18:44:36Z
+[INFO] Total time:  5.762 s
+[INFO] Finished at: 2024-06-26T18:43:17Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-managednetworkfabric: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-managednetworkfabric/src/main/java/com/azure/resourcemanager/managednetworkfabric/fluent/models/NetworkTapRuleProperties.java:[265,89] cannot find symbol
@@ -1099,7 +1380,7 @@ error   | Autorest completed with an error. If you think the error message is un
 
 **stdout**
 ```
-AutoRest code generation utility [cli version: 3.7.1; node: v20.15.0]
+AutoRest code generation utility [cli version: 3.7.1; node: v20.14.0]
 (C) 2018 Microsoft Corporation.
 https://aka.ms/autorest
 info    | AutoRest core version selected from configuration: 3.9.7.
@@ -1159,8 +1440,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.389 s
-[INFO] Finished at: 2024-06-25T18:49:19Z
+[INFO] Total time:  5.355 s
+[INFO] Finished at: 2024-06-26T18:47:58Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-monitor: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/main/java/com/azure/resourcemanager/monitor/fluent/models/ScheduledQueryRuleProperties.java:[542,93] cannot find symbol
@@ -1250,8 +1531,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  22.116 s
-[INFO] Finished at: 2024-06-25T18:52:06Z
+[INFO] Total time:  22.001 s
+[INFO] Finished at: 2024-06-26T18:50:40Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[15,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1333,8 +1614,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.383 s
-[INFO] Finished at: 2024-06-25T19:03:30Z
+[INFO] Total time:  2.157 s
+[INFO] Finished at: 2024-06-26T19:01:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -1389,8 +1670,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.044 s
-[INFO] Finished at: 2024-06-25T19:07:13Z
+[INFO] Total time:  1.958 s
+[INFO] Finished at: 2024-06-26T19:05:24Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AccountEntity.java:[172,103] illegal unicode escape
@@ -1460,8 +1741,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.800 s
-[INFO] Finished at: 2024-06-25T19:07:40Z
+[INFO] Total time:  2.912 s
+[INFO] Finished at: 2024-06-26T19:05:50Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-servicemap: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MapResponseInner.java:[38,13] reference to Map is ambiguous
@@ -1542,8 +1823,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.758 s
-[INFO] Finished at: 2024-06-25T19:08:53Z
+[INFO] Total time:  4.661 s
+[INFO] Finished at: 2024-06-26T19:07:02Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-servicefabricmesh: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-servicefabricmesh/src/samples/java/com/azure/resourcemanager/servicefabricmesh/generated/ApplicationCreateSamples.java:[42,17] cannot find symbol
@@ -1600,8 +1881,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.541 s
-[INFO] Finished at: 2024-06-25T19:12:48Z
+[INFO] Total time:  10.619 s
+[INFO] Finished at: 2024-06-26T19:10:52Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/fluent/models/BackupShortTermRetentionPolicyProperties.java:[101,91] cannot find symbol
