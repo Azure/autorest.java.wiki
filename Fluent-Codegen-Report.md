@@ -1,4 +1,4 @@
-Generated at 2024-07-05T19:20:41.668459
+Generated at 2024-07-06T19:20:50.028589
 
 ## Success (243)
 <details>
@@ -358,8 +358,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.117 s
-[INFO] Finished at: 2024-07-05T18:10:36Z
+[INFO] Total time:  3.042 s
+[INFO] Finished at: 2024-07-06T18:10:41Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-azureactivedirectory: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azureactivedirectory/src/test/java/com/azure/resourcemanager/azureactivedirectory/generated/PrivateLinkPolicyListResultTests.java:[40,29] cannot find symbol
@@ -413,8 +413,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.481 s
-[INFO] Finished at: 2024-07-05T18:12:15Z
+[INFO] Total time:  2.489 s
+[INFO] Finished at: 2024-07-06T18:12:20Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-azurestack: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurestack/src/main/java/com/azure/resourcemanager/azurestack/fluent/models/ExtendedProductProperties.java:[128,5] method does not override or implement a method from a supertype
@@ -669,7 +669,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelff129fa7-33e8-412e-8997-bd2ce890693717120107414697235593
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model71e5c097-0e67-46a2-8591-3858ef83995417971145047426940339
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
@@ -682,7 +682,7 @@ info    | SchemaCleanup | Remove unused object schema 'TransferItemQueryParamete
 info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [MoveBillingSubscriptionEligibilityResult, PartnerTransferDetails, Operation, SavingsPlanOrderModel, SubscriptionPolicy, InvoiceSection, TransactionSummary, BillingProfilePolicy, SavingsPlanModel, Transaction, BillingRoleAssignmentListResult, PaymentTermsEligibilityResult, InvoiceSectionWithCreateSubPermission, BillingPermission, BillingRoleDefinition, Customer, BillingAccount, EnrollmentAccount, BillingSubscriptionAlias, BillingSubscription, AssociatedTenant, TransferDetails, BillingAccountPolicy, Reservation, ValidateTransferListResponse, TransitionDetails, RecipientTransferDetails, Product, AddressValidationResponse, Department, MoveProductEligibilityResult, AvailableBalance, BillingRoleAssignment, DocumentDownloadResult, PaymentMethod, Agreement, BillingRequest, BillingProperty, Invoice, PaymentMethodLink, DeleteBillingProfileEligibilityResult, SavingsPlanValidateResponse, CheckAccessResponse, CustomerPolicy, DeleteInvoiceSectionEligibilityResult, BillingProfile, ReservationOrder]
+info    | FluentMapper | Add Inner to response types: [EnrollmentAccount, CheckAccessResponse, DocumentDownloadResult, DeleteInvoiceSectionEligibilityResult, Transaction, Department, AddressValidationResponse, ValidateTransferListResponse, BillingAccount, BillingRoleAssignmentListResult, TransactionSummary, Operation, Product, ReservationOrder, BillingRequest, BillingAccountPolicy, Invoice, CustomerPolicy, PartnerTransferDetails, RecipientTransferDetails, DeleteBillingProfileEligibilityResult, BillingSubscription, BillingProfile, BillingSubscriptionAlias, Agreement, AvailableBalance, BillingRoleDefinition, SavingsPlanOrderModel, SubscriptionPolicy, Customer, BillingProfilePolicy, InvoiceSection, TransferDetails, PaymentTermsEligibilityResult, TransitionDetails, MoveBillingSubscriptionEligibilityResult, MoveProductEligibilityResult, BillingRoleAssignment, InvoiceSectionWithCreateSubPermission, PaymentMethodLink, BillingProperty, AssociatedTenant, PaymentMethod, Reservation, BillingPermission, SavingsPlanModel, SavingsPlanValidateResponse]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model SavingsPlanModelListResult
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model SavingsPlanModelListResult
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:571)
@@ -748,8 +748,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.992 s
-[INFO] Finished at: 2024-07-05T18:14:36Z
+[INFO] Total time:  4.846 s
+[INFO] Finished at: 2024-07-06T18:14:42Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-cdn: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-cdn/src/main/java/com/azure/resourcemanager/cdn/models/PolicySettings.java:[178,60] cannot find symbol
@@ -818,7 +818,7 @@ warning | Modeler/MissingType | The schema 'InfoField' has no type or format inf
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'OfferTermInfo' -> 'OfferTermInfoAutoGenerated'
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model7fcfbeee-a3ec-46a2-9b6a-99439b72c4d76074221818320556684
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model78db5df8-9f24-4a9b-bba6-04c50d42bb6b1493098066424148622
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | ErrorTypeNormalization | Rename error from 'ErrorObjectResponse' to 'ManagementError'
@@ -889,8 +889,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.901 s
-[INFO] Finished at: 2024-07-05T18:21:50Z
+[INFO] Total time:  2.966 s
+[INFO] Finished at: 2024-07-06T18:21:57Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-databox: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-databox/src/main/java/com/azure/resourcemanager/databox/models/PortalDelayErrorCode.java:[34,46] variable ACTIVE_ORDER_LIMIT_BREACHED_DELAY_1 is already defined in class com.azure.resourcemanager.databox.models.PortalDelayErrorCode
@@ -957,8 +957,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.801 s
-[INFO] Finished at: 2024-07-05T18:26:39Z
+[INFO] Total time:  2.866 s
+[INFO] Finished at: 2024-07-06T18:26:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-deviceprovisioningservices: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-deviceprovisioningservices/src/main/java/com/azure/resourcemanager/deviceprovisioningservices/implementation/DpsCertificatesClientImpl.java:[627,44] cannot find symbol
@@ -1100,7 +1100,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modeld15c2560-d5a6-4167-b792-d780e756db4c3197406223531565952
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model7476dc78-38e2-43a5-b4fc-547b3e8d8a8916600352718045735131
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentTransformer | Rename ungrouped operation group to 'ResourceProvider'
@@ -1144,7 +1144,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | SchemaNameNormalization | Override default name, from 'hostName' to 'hostname'
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [FlaggedUser, AndroidMamPolicy, OperationResult, GroupItem, Device, FlaggedEnrolledApp, Application, Location, WipeDeviceOperationResult, IOsmamPolicy]
+info    | FluentMapper | Add Inner to response types: [Location, Application, Device, OperationResult, GroupItem, IOsmamPolicy, FlaggedEnrolledApp, AndroidMamPolicy, WipeDeviceOperationResult, FlaggedUser]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.azure.autorest.mapper.ClientMethodMapper.getReturnTypes(ClientMethodMapper.java:571)
@@ -1196,7 +1196,7 @@ warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generatio
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modele57a73d6-9b0e-4e54-b4ce-9ab9391804d44514694556678926802
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model5c171b86-aa2f-46ae-8b70-2154e5404fb418167929445824470893
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentGen | Map code model to client model
@@ -1270,8 +1270,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.694 s
-[INFO] Finished at: 2024-07-05T18:40:54Z
+[INFO] Total time:  9.334 s
+[INFO] Finished at: 2024-07-06T18:40:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-logic: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-logic/src/test/java/com/azure/resourcemanager/logic/generated/ApiOperationPropertiesDefinitionTests.java:[34,13] constant string too long
@@ -1352,8 +1352,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.322 s
-[INFO] Finished at: 2024-07-05T18:43:08Z
+[INFO] Total time:  5.697 s
+[INFO] Finished at: 2024-07-06T18:43:15Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-managednetworkfabric: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-managednetworkfabric/src/main/java/com/azure/resourcemanager/managednetworkfabric/fluent/models/NetworkTapRuleProperties.java:[265,89] cannot find symbol
@@ -1440,8 +1440,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.527 s
-[INFO] Finished at: 2024-07-05T18:47:47Z
+[INFO] Total time:  5.236 s
+[INFO] Finished at: 2024-07-06T18:47:54Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-monitor: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-monitor/src/main/java/com/azure/resourcemanager/monitor/fluent/models/ScheduledQueryRuleProperties.java:[542,93] cannot find symbol
@@ -1531,8 +1531,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  20.613 s
-[INFO] Finished at: 2024-07-05T18:50:31Z
+[INFO] Total time:  21.854 s
+[INFO] Finished at: 2024-07-06T18:50:37Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersListByResourceGroupMockTests.java:[15,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -1614,8 +1614,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.232 s
-[INFO] Finished at: 2024-07-05T19:01:34Z
+[INFO] Total time:  2.214 s
+[INFO] Finished at: 2024-07-06T19:01:43Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -1670,8 +1670,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.892 s
-[INFO] Finished at: 2024-07-05T19:05:16Z
+[INFO] Total time:  1.822 s
+[INFO] Finished at: 2024-07-06T19:05:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-securityinsights: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-securityinsights/src/main/java/com/azure/resourcemanager/securityinsights/models/AccountEntity.java:[172,103] illegal unicode escape
@@ -1741,8 +1741,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.018 s
-[INFO] Finished at: 2024-07-05T19:05:42Z
+[INFO] Total time:  2.865 s
+[INFO] Finished at: 2024-07-06T19:05:51Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-servicemap: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MapResponseInner.java:[38,13] reference to Map is ambiguous
@@ -1823,8 +1823,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.653 s
-[INFO] Finished at: 2024-07-05T19:06:54Z
+[INFO] Total time:  5.010 s
+[INFO] Finished at: 2024-07-06T19:07:04Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project azure-resourcemanager-servicefabricmesh: Compilation failure
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-servicefabricmesh/src/samples/java/com/azure/resourcemanager/servicefabricmesh/generated/ApplicationCreateSamples.java:[42,17] cannot find symbol
@@ -1881,8 +1881,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.508 s
-[INFO] Finished at: 2024-07-05T19:10:44Z
+[INFO] Total time:  10.404 s
+[INFO] Finished at: 2024-07-06T19:10:53Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/fluent/models/BackupShortTermRetentionPolicyProperties.java:[101,91] cannot find symbol
