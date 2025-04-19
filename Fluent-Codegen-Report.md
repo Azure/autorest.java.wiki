@@ -1,4 +1,4 @@
-Generated at 2025-04-18T20:44:13.232725
+Generated at 2025-04-19T20:41:02.838143
 
 ## Success (267)
 <details>
@@ -369,13 +369,13 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.311 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.262 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLambdaFunctionCodeLocationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLambdaFunctionCodeLocationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
-[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.021 s <<< FAILURE! -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
+[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
 [ERROR] com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests.testDeserialize -- Time elapsed: 0.008 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <eo>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
@@ -390,247 +390,247 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.645 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.536 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IdentityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IdentityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.IdentityTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookBuildTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookBuildTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MonitoringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OwnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OwnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetGroupTupleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupTupleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupTupleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthenticationModeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AuthenticationModeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AuthenticationModeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceRequirementsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceRequirementsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceRequirementsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CorsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.CorsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.CorsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoverySpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoverySpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GroupIdentifierTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.GroupIdentifierTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseKmsEncryptedObjectsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SseKmsEncryptedObjectsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublishMetricActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ObjectLockRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SeveritySummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SeveritySummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SeveritySummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentCircuitBreakerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentCircuitBreakerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentCircuitBreakerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpamOperatingRegionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IpamOperatingRegionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IpamOperatingRegionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactsTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactsTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ParameterAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ParameterAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated2Tests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated2Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated2Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthorizationConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.AuthorizationConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AuthorizationConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecorderStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RecorderStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RecorderStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TlsSecurityPolicyEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TlsSecurityPolicyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsWafWebAclSummaryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsWafWebAclSummaryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsWafWebAclSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProductCodeValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ProductCodeValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProductCodeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessRulesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AccessRulesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessRulesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2InstanceStatusTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2InstanceStatusTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2InstanceStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DataSourceLevelMetricsBehaviorEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DataSourceLevelMetricsBehaviorEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DataSourceLevelMetricsBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricStatTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MetricStatTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpSetReferenceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetReferenceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CpuOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.CpuOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CpuOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBInstanceTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBInstanceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CognitoUserPoolConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CognitoUserPoolConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CognitoUserPoolConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StreamSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StreamSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.StreamSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SqsQueueTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SqsQueueTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBSnapshotAttributeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBSnapshotAttributeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DBSnapshotAttributeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RRTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RRTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OffPeakWindowOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ExportSourceTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ExportSourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsClusterListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnFeatureAdditionalConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CfnFeatureAdditionalConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnFeatureAdditionalConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TmpfsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.TmpfsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TmpfsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6PrefixTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6PrefixTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6PrefixTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAggregatedAssociationOverviewTests
@@ -638,61 +638,61 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrefixListIdTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PrefixListIdTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceStateNameEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStateNameEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceSoftwareOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceSoftwareOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSnsSubscriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSnsSubscriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSnsSubscriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3AccessControlPolicyPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3AccessControlPolicyPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigSnapshotDeliveryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigSnapshotDeliveryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigSnapshotDeliveryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainProcessingStatusTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DomainProcessingStatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GrantTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GrantTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OperationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SseStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceBlockDeviceMappingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBlockDeviceMappingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBlockDeviceMappingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SnapshotTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SnapshotTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationListResultTests
@@ -700,27 +700,27 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterSettingsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthenticateCognitoConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AuthenticateCognitoConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.JobTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.JobTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamRoleListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamRoleListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBClusterRoleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBClusterRoleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerNotebookInstanceSummaryTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerNotebookInstanceSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateStatusEnumValueTests
@@ -728,245 +728,245 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConditionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ConditionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConditionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterIssueCodeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterIssueCodeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterIssueCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetGroupStickinessConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupStickinessConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupStickinessConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapStartTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TierAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TierAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TierAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostedZoneConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostedZoneConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HostedZoneConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortMappingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PortMappingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdUdpSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdUdpSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MemoryGiBPerVCpuRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryGiBPerVCpuRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryGiBPerVCpuRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MountPointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MountPointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MountPointTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EksNodegroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EksNodegroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArchitectureValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ArchitectureValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetRegionEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetRegionEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CognitoOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CognitoOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CognitoOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiIntrospectionConfigEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiIntrospectionConfigEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsAppSyncGraphqlApiPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.AwsAppSyncGraphqlApiPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.AwsAppSyncGraphqlApiPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityProviderStrategyItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityProviderStrategyItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityProviderStrategyItemTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BootModeValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BootModeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BatchRestrictionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.BatchRestrictionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BatchRestrictionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OutpostConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OutpostConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TotalLocalStorageGBRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TotalLocalStorageGBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KeyValuePairTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.KeyValuePairTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KeyValuePairTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StorageClassAnalysisTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StorageClassAnalysisTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.StorageClassAnalysisTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpAddressTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IpAddressTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpAddressTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentTargetsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentTargetsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentTargetsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubnetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AliasTargetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AliasTargetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AliasTargetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GranteeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GranteeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentControllerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentControllerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BuildStatusConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BuildStatusConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsOrganizationsOrganizationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsOrganizationsOrganizationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProxyConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProxyConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProxyConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MutualAuthenticationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MutualAuthenticationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchPartitionInstanceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchPartitionInstanceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchPartitionInstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerAppTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementStrategyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementStrategyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StopEc2InstanceOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StopEc2InstanceOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StopEc2InstanceOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeviceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceTagsUpdateTests
@@ -974,39 +974,39 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionDefinitionAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SamlIdpTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SamlIdpTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SamlIdpTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogSetupTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogSetupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KeyAlgorithmEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.KeyAlgorithmEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KeyAlgorithmEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CookiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CookiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CookiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MetricTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MetricTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KernelCapabilitiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KernelCapabilitiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.KernelCapabilitiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PermissionEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PermissionEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomActionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CustomActionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InsightSelectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InsightSelectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InsightSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SystemControlTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SystemControlTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SystemControlTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticGpuAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticGpuAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticGpuAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcSecurityGroupMembershipTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VpcSecurityGroupMembershipTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2ImageTagsUpdateTests
@@ -1014,37 +1014,37 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuntimeManagementConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimeManagementConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogGroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnclaveOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnclaveOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EnclaveOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CorsRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CorsRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CorsRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceDeliveryChannelTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceDeliveryChannelTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceDeliveryChannelTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VolumeTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VolumeTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpPermissionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IpPermissionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IpPermissionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SubnetTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionTagsUpdateTests
@@ -1052,9 +1052,9 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PartitionedPrefixTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PartitionedPrefixTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HeaderTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HeaderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ExclusionByResourceTypesTests
@@ -1064,13 +1064,13 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SseTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SseTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingModeTests
@@ -1078,21 +1078,21 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ControlPlanePlacementResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ControlPlanePlacementResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnMalwareProtectionConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnMalwareProtectionConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BatchReportModeTypeEnumValueTests
@@ -1100,65 +1100,65 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEc2AccountAttributePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2AccountAttributePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2AccountAttributePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginCustomHeaderTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OriginCustomHeaderTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginCustomHeaderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NodeToNodeEncryptionOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NodeToNodeEncryptionOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NodeToNodeEncryptionOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HardwareTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.HardwareTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HardwareTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AttachmentStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AttachmentStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AttachmentStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DataResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.DataResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DataResourceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAutoRecoveryStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAutoRecoveryStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationTimeValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnershipControlsRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SimpleCriterionKeyForJobEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SimpleCriterionKeyForJobEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SimpleCriterionKeyForJobEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretsManagerResourcePolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerResourcePolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerResourcePolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TransitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.TransitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TransitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosCreateOrReplaceMockTests
@@ -1174,27 +1174,27 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SubnetListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv4PrefixTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv4PrefixTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv4PrefixTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricsCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsCollectionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MaxCountRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MaxCountRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MaxCountRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LegacyCustomOriginTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LegacyCustomOriginTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedirectAllRequestsToTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RedirectAllRequestsToTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RedirectAllRequestsToTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationPendingModifiedValuesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationPendingModifiedValuesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogPublishingOptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogPublishingOptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogPublishingOptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationLevelMetricsConfigEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OperationLevelMetricsConfigEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2KeyPairTagsUpdateTests
@@ -1202,43 +1202,43 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourcePolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ResourcePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OriginAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OriginAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamRoleTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamRoleTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImdsSupportValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImdsSupportValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingFilterModelPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingFilterModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ParameterGroupStatusTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ParameterGroupStatusTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBTableTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBTableTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcmCertificateSummaryTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AcmCertificateSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceExecutionSummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceExecutionSummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceExecutionSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CanarySettingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CanarySettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsGetByResourceGroupWithResponseMockTests
@@ -1250,39 +1250,39 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GitSubmodulesConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GitSubmodulesConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PingStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PingStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PingStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BaselineEbsBandwidthMbpsRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BaselineEbsBandwidthMbpsRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulEngineOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulEngineOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VolumeTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VolumeTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VolumeTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRecordTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterAutoGeneratedTests
@@ -1290,103 +1290,103 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlatformTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlatformTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceLifecycleTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceLifecycleTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceLifecycleTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpRangeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IpRangeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpRangeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InferenceAcceleratorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InferenceAcceleratorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InferenceAcceleratorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectCacheTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectCacheTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectCacheTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PropertyValueTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PropertyValueTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsServiceTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AbortIncompleteMultipartUploadTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AbortIncompleteMultipartUploadTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AbortIncompleteMultipartUploadTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResolverLevelMetricsBehaviorEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResolverLevelMetricsBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MatchAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.MatchAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.MatchAttributesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TenancyEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TenancyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LocationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LocationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LocationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WindowStartTimeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WindowStartTimeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecycleHookSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LifecycleHookSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LifecycleHookSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LegacyS3OriginTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LegacyS3OriginTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSsmResourceComplianceSummaryItemPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmResourceComplianceSummaryItemPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProposedMultiRegionAccessPointPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProposedMultiRegionAccessPointPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ProposedMultiRegionAccessPointPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3BucketPolicyPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3BucketPolicyPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FilterRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapStartResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScaleDownBehaviorEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ScaleDownBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactPackagingEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactPackagingEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactPackagingEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementConstraintTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementConstraintTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageTypeValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ImageTypeValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageTypeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LogConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlatformValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlatformValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DataExportTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DataExportTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProvisionedThroughputTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProvisionedThroughputTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProvisionedThroughputTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FieldToMatchTests
@@ -1404,17 +1404,17 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanFindingsSummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanFindingsSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRequirementTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRequirementTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EphemeralStorageTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UnusedAccessConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.UnusedAccessConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.UnusedAccessConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceRoleTypeEnumValueTests
@@ -1422,29 +1422,29 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LabelNameConditionModelPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LabelNameConditionModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AnomalyDetectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyDetectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyDetectionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OidcTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OidcTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ZoneAwarenessConfigTests
@@ -1452,23 +1452,23 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EbsInstanceBlockDeviceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EbsInstanceBlockDeviceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EbsInstanceBlockDeviceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterStateChangeReasonCodeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateChangeReasonCodeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateChangeReasonCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsFileSystemTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EfsFileSystemTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EfsFileSystemTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBInstanceRoleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBInstanceRoleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StorageTierEnumValueTests
@@ -1486,37 +1486,37 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchWarmPartitionInstanceTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchWarmPartitionInstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MethodSettingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MethodSettingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.MethodSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsCodeBuildSourceCredentialsInfoPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsCodeBuildSourceCredentialsInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RestrictionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RestrictionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RestrictionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SourceConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SourceConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsRdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComputeTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ComputeTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HibernationOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HibernationOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PortSetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetDescriptionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetDescriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyListResultTests
@@ -1524,21 +1524,21 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AnomalyResultEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyResultEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationTargetResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationTargetResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationTargetResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CompliantSummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CompliantSummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CompliantSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecretTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UlimitTests
@@ -1554,39 +1554,39 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchLogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchLogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2IpamTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2IpamTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AddressTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostVolumePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostVolumePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostnameTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostnameTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicaModificationsTests
@@ -1594,17 +1594,17 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KubernetesNetworkConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KubernetesNetworkConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryDescriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryDescriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryDescriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv4PrefixSpecificationTests
@@ -1612,7 +1612,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.VpcTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamInstanceProfilePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamInstanceProfilePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatelessRuleGroupReferenceTests
@@ -1622,177 +1622,177 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceStatusDetailsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanStatusTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanStatusTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanStatusTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsTopicTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnsTopicTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsTopicTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FieldLogLevelEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FieldLogLevelEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FieldLogLevelEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapshotOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleVariablesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginGroupMemberTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginGroupMemberTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OptionSettingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OptionSettingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OptionSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamPolicyVersionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamPolicyVersionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PortTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PortTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NonCompliantSummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NonCompliantSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubnetMappingAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetMappingAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetMappingAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceSeverityEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceSeverityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAttachmentTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAttachmentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectBuildBatchConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectBuildBatchConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectBuildBatchConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoTuneOptionsOutputTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AutoTuneOptionsOutputTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentAlarmsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentAlarmsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubscriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SubscriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SubscriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.JobStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.JobStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiVisibilityEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiVisibilityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsWafv2LoggingConfigurationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsWafv2LoggingConfigurationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostEntryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostEntryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleVariablesModelTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesModelTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpamStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpamStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IpamStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatelessRulesAndCustomActionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.StatelessRulesAndCustomActionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StatelessRulesAndCustomActionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnDataSourceConfigurationsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnDataSourceConfigurationsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CfnDataSourceConfigurationsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupReferenceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupReferenceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ForwardConfigTests
@@ -1802,9 +1802,9 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TaskDefinitionPlacementConstraintTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TaskDefinitionPlacementConstraintTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLogsLogStreamPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsLogStreamPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsLogStreamPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsGetByResourceGroupWithResponseMockTests
@@ -1814,11 +1814,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdvancedEventSelectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedEventSelectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedEventSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoTuneStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoTuneStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AutoTuneStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DiskTests
@@ -1826,7 +1826,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VolumeFromTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VolumeFromTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.FilterTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FilterTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SummaryStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SummaryStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsGetByResourceGroupWithResponseMockTests
@@ -1838,13 +1838,13 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2IpamListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2IpamListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatelessRuleTests
@@ -1854,11 +1854,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TracingConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TracingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectFileSystemLocationTests
@@ -1878,7 +1878,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionDefinitionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HttpTokensStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HttpTokensStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HttpTokensStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GeoRestrictionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GeoRestrictionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderListResultTests
@@ -1892,37 +1892,37 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.QueryLoggingConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.QueryLoggingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataProtocolStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataProtocolStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataProtocolStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReadEndpointTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReadEndpointTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectClientAliasTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectClientAliasTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectClientAliasTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstancesDistributionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstancesDistributionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VCpuCountRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VCpuCountRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.VCpuCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScalingConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TimeoutConfigurationTests
@@ -1932,35 +1932,35 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectTlsCertificateAuthorityTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectTlsCertificateAuthorityTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetDescriptionAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetDescriptionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventCodeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EventCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceCountRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationDisplayTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OperationDisplayTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MonthlyTransferTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MonthlyTransferTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MonthlyTransferTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomActionAutoGeneratedTests
@@ -1968,41 +1968,41 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectBadgeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectBadgeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LicenseConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LicenseConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LicenseConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamGroupPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamGroupPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KmsAliasTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KmsAliasTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AddressListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterEndpointEncryptionTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterEndpointEncryptionTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterEndpointEncryptionTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublishMetricActionAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DestinationOptionsModelPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationOptionsModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated3Tests
@@ -2010,37 +2010,37 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsDynamoDBContinuousBackupsDescriptionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsDynamoDBContinuousBackupsDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailBucketListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginGroupMembersTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginGroupMembersTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MitigationInEffectEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MitigationInEffectEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentFileTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentFileTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53ResourceRecordSetTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53ResourceRecordSetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EbsOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EbsOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LinuxParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LinuxParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LinuxParametersTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterTimelineTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterTimelineTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTests
@@ -2054,43 +2054,43 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstancePrivateIpAddressTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstancePrivateIpAddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudTrailTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudTrailTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchDomainStatusTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchDomainStatusTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchDomainStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketDefinitionForJobTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketDefinitionForJobTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthReasonEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthReasonEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3LogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3LogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSsmParameterPropertiesTests
@@ -2098,63 +2098,63 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceRegistryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceRegistryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceRegistryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FirelensConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FirelensConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceAuthTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MaxAgeRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MaxAgeRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MaxAgeRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigurationOptionSettingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationOptionSettingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationOptionSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsDaxClusterPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsDaxClusterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamServerCertificateTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamServerCertificateTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingFrequencyEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingFrequencyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AmdSevSnpSpecificationEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AmdSevSnpSpecificationEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AmdSevSnpSpecificationEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEfsMountTargetPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEfsMountTargetPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEfsMountTargetPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DestinationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ViewerCertificateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ViewerCertificateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthTests
@@ -2162,7 +2162,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScanStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ScanStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NodeTests
@@ -2174,7 +2174,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnKubernetesConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceSpecTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceSpecTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationInnerTests
@@ -2184,29 +2184,29 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MixedInstancesPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MixedInstancesPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MixedInstancesPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContainerDependencyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContainerDependencyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UserPoolConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.UserPoolConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpFamilyEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IpFamilyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LastRunErrorStatusCodeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LastRunErrorStatusCodeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LastRunErrorStatusCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CsvTests
@@ -2216,11 +2216,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapshotStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdvancedFieldSelectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedFieldSelectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedFieldSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OffPeakWindowTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GeoProximityLocationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.GeoProximityLocationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GeoProximityLocationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DatabaseMigrationServiceReplicationInstanceTagsUpdateTests
@@ -2230,39 +2230,39 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CidrRoutingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CidrRoutingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CidrRoutingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3OriginConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.S3OriginConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3AccessPointPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3AccessPointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkConfigurationTemplatePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkConfigurationTemplatePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TieringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.TieringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TieringTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccountAttributeValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AccountAttributeValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceBootModeValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBootModeValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBootModeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationListResultTests
 [INFO] 
@@ -2276,8 +2276,8 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  28.938 s
-[INFO] Finished at: 2025-04-18T18:15:13Z
+[INFO] Total time:  28.807 s
+[INFO] Finished at: 2025-04-19T18:15:10Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-awsconnector: There are test failures.
 [ERROR] 
@@ -2335,8 +2335,8 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.618 s
-[INFO] Finished at: 2025-04-18T18:16:24Z
+[INFO] Total time:  4.410 s
+[INFO] Finished at: 2025-04-19T18:16:19Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-azurearcdata: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-azurearcdata/src/main/java/com/azure/resourcemanager/azurearcdata/implementation/SqlServerInstancesClientImpl.java:[1587,30] cannot find symbol
@@ -2407,14 +2407,14 @@ warning | Modeler/MissingType | The schema 'InfoField' has no type or format inf
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | PreNamer/DeduplicateName | Deduplicating schema name: 'OfferTermInfo' -> 'OfferTermInfoAutoGenerated'
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelfb4d5fde-a685-4854-a31e-933247672d9717974135366349479858
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelb73fa1ec-9c63-4904-86c8-20a30631563712083789249133801109
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | ErrorTypeNormalization | Rename error from 'ErrorObjectResponse' to 'ManagementError'
 info    | ErrorTypeNormalization | Rename error from 'ManagementError' to 'ManagementError'
 info    | SchemaCleanup | Remove unused object schema 'RateCardQueryParameters'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ResourceRateCardInfo, UsageAggregation]
+info    | FluentMapper | Add Inner to response types: [UsageAggregation, ResourceRateCardInfo]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] no common parent found for client models [UsageAggregationListResult, ManagementError]
 	at com.microsoft.typespec.http.client.generator.core.mapper.ClientMethodsReturnDescription.createForPageable(ClientMethodsReturnDescription.java:209)
@@ -2481,7 +2481,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelffdef838-23a0-4d0a-8212-9b47e7df6181986034328042195581
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelce77b6d7-175d-433a-aee0-7e9781c18c2d6251825690180817023
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'DomainServices'
@@ -2489,7 +2489,7 @@ info    | ErrorTypeNormalization | Rename error from 'CloudError' to 'Management
 info    | SchemaCleanup | Remove unused object schema 'ManagementError'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [OperationEntity, OuContainer, DomainService]
+info    | FluentMapper | Add Inner to response types: [OuContainer, OperationEntity, DomainService]
 info    | Javagen | Client property name subscriptionId
 info    | Javagen | Client property name endpoint
 info    | FluentGen | Java template for client model
@@ -2650,7 +2650,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model68149387-a223-46c7-9975-304c93097a9f9105462843535881447
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model28fa2558-9f77-4eae-9c5b-76115536947d10919201767096020825
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentTransformer | Rename ungrouped operation group to 'ResourceProvider'
@@ -2694,7 +2694,7 @@ info    | SchemaNameNormalization | Override default name, from 'hostName' to 'h
 info    | SchemaNameNormalization | Override default name, from 'hostName' to 'hostname'
 info    | ErrorTypeNormalization | Rename error from 'Error' to 'ManagementError'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [Device, WipeDeviceOperationResult, IOsmamPolicy, GroupItem, AndroidMamPolicy, FlaggedEnrolledApp, OperationResult, Location, FlaggedUser, Application]
+info    | FluentMapper | Add Inner to response types: [FlaggedEnrolledApp, FlaggedUser, OperationResult, GroupItem, AndroidMamPolicy, Location, Application, IOsmamPolicy, Device, WipeDeviceOperationResult]
 error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 java.lang.IllegalArgumentException: [JavaCheck/SchemaError] item name value not found among properties of client model StatusesDefault
 	at com.microsoft.typespec.http.client.generator.core.mapper.ClientMethodsReturnDescription.createForPageable(ClientMethodsReturnDescription.java:218)
@@ -2747,7 +2747,7 @@ warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generatio
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-model770eb6ad-4e93-42f6-b371-1a109ac5728316677661608040264224
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model72f50ee0-aa24-4a02-85cf-5e962c65d16c10956377746917155329
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentGen | Map code model to client model
@@ -2817,26 +2817,26 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.288 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.261 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.190 s -- in com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.191 s -- in com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListDeletedMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListDeletedMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListDeletedMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.IpRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.IpRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.IpRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceListResultInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceListResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsPurgeDeletedMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 s -- in com.azure.resourcemanager.keyvault.generated.VaultsPurgeDeletedMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in com.azure.resourcemanager.keyvault.generated.VaultsPurgeDeletedMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testSerialize -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testSerialize -- Time elapsed: 0.007 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '2531418071966060965' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2847,7 +2847,7 @@ java.time.format.DateTimeParseException: Text '2531418071966060965' could not be
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testDeserialize -- Time elapsed: 0.004 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testDeserialize -- Time elapsed: 0.003 s <<< ERROR!
 java.io.UncheckedIOException: java.io.IOException: java.time.DateTimeException: Instant exceeds minimum or maximum instant
 	at com.azure.core@1.55.3/com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:34)
 	at com.azure.core@1.55.3/com.azure.core.implementation.util.StringContent.toObject(StringContent.java:66)
@@ -2877,60 +2877,60 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsGetWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmNetworkRuleSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmNetworkRuleSetTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.TriggerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.TriggerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.TriggerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.NetworkRuleSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.NetworkRuleSetTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.AttributesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.AttributesTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testSerialize -- Time elapsed: 0.003 s <<< ERROR!
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.AttributesTests
+[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testSerialize -- Time elapsed: 0.001 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '8336964034552098499' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2941,7 +2941,7 @@ java.time.format.DateTimeParseException: Text '8336964034552098499' could not be
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testDeserialize -- Time elapsed: 0.004 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testDeserialize -- Time elapsed: 0.002 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '8336964034552098499' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2955,10 +2955,10 @@ java.time.format.DateTimeParseException: Text '8336964034552098499' could not be
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DimensionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DimensionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testSerialize -- Time elapsed: 0.003 s <<< ERROR!
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testSerialize -- Time elapsed: 0.002 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '6894374242606991065' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2969,7 +2969,7 @@ java.time.format.DateTimeParseException: Text '6894374242606991065' could not be
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testDeserialize -- Time elapsed: 0.002 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testDeserialize -- Time elapsed: 0.006 s <<< ERROR!
 java.io.UncheckedIOException: java.io.IOException: java.time.DateTimeException: Instant exceeds minimum or maximum instant
 	at com.azure.core@1.55.3/com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:34)
 	at com.azure.core@1.55.3/com.azure.core.implementation.util.StringContent.toObject(StringContent.java:66)
@@ -3007,53 +3007,53 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmTriggerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmTriggerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmTriggerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyAttributesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.KeyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedServiceIdentityTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedServiceIdentityTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkServiceConnectionStateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkServiceConnectionStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkServiceConnectionStateTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmSkuTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSkuTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
 [ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testSerialize -- Time elapsed: 0.001 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '156216941630787820' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
@@ -3065,7 +3065,7 @@ java.time.format.DateTimeParseException: Text '156216941630787820' could not be 
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testDeserialize -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testDeserialize -- Time elapsed: 0.001 s <<< ERROR!
 java.io.UncheckedIOException: java.io.IOException: java.time.DateTimeException: Instant exceeds minimum or maximum instant
 	at com.azure.core@1.55.3/com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:34)
 	at com.azure.core@1.55.3/com.azure.core.implementation.util.StringContent.toObject(StringContent.java:66)
@@ -3099,75 +3099,75 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcesListByVaultWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcesListByVaultWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.OperationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.OperationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyRotationPolicyAttributesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyRotationPolicyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsCheckNameAvailabilityWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.VaultsCheckNameAvailabilityWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ProxyResourceWithoutSystemDataTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ProxyResourceWithoutSystemDataTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ProxyResourceWithoutSystemDataTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.SkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.SkuTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.RotationPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.RotationPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.RotationPolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -3186,8 +3186,8 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.917 s
-[INFO] Finished at: 2025-04-18T19:00:07Z
+[INFO] Total time:  7.866 s
+[INFO] Finished at: 2025-04-19T18:59:06Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-keyvault: 
 [ERROR] 
@@ -3308,8 +3308,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.062 s
-[INFO] Finished at: 2025-04-18T19:15:56Z
+[INFO] Total time:  12.627 s
+[INFO] Finished at: 2025-04-19T19:14:31Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/main/java/com/azure/resourcemanager/network/fluent/NetworkManagementClient.java:[34,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.network.fluent.NetworkManagementClient
@@ -3369,8 +3369,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.169 s
-[INFO] Finished at: 2025-04-18T19:32:00Z
+[INFO] Total time:  2.255 s
+[INFO] Finished at: 2025-04-19T19:30:14Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
@@ -3652,7 +3652,7 @@ warning | Deprecated | seal-single-value-enum-by-default is a temporary flag tha
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modele6c6ff2f-6ce3-4ce3-a7de-89f182b6f48213878199410392287529
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelc24dfd9e-cbae-4c97-aac3-381b5271351b9619769481803302699
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | SchemaNameNormalization | Override default name, from 'metaData' to 'metadata'
@@ -3680,7 +3680,7 @@ info    | SchemaCleanup | Remove unused object schema 'ErrorAdditionalInfo'
 info    | SchemaCleanup | Remove unused object schema 'Resource'
 info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
 info    | FluentGen | Map code model to client model
-info    | FluentMapper | Add Inner to response types: [ThreatIntelligenceInformation, AlertRule, Incident, IncidentEntitiesResponse, SecurityMLAnalyticsSetting, ActionResponse, Relation, AutomationRule, SourceControl, MetadataModel, Operation, DataConnector, ProductTemplateModel, Watchlist, PackageModel, AlertRuleTemplate, SentinelOnboardingState, Warning, ThreatIntelligenceMetricsList, Repo, IncidentComment, DataConnectorDefinition, IncidentAlertList, IncidentBookmarkList, SentinelOnboardingStatesList, IncidentTask, WatchlistItem, ProductPackageModel, Bookmark, TemplateModel]
+info    | FluentMapper | Add Inner to response types: [Watchlist, IncidentTask, SecurityMLAnalyticsSetting, Relation, WatchlistItem, SentinelOnboardingState, IncidentBookmarkList, IncidentComment, SourceControl, MetadataModel, Operation, Bookmark, AutomationRule, SentinelOnboardingStatesList, ThreatIntelligenceMetricsList, ActionResponse, PackageModel, DataConnectorDefinition, IncidentAlertList, ThreatIntelligenceInformation, TemplateModel, AlertRuleTemplate, Repo, Incident, AlertRule, ProductTemplateModel, IncidentEntitiesResponse, ProductPackageModel, Warning, DataConnector]
 info    | Javagen | Client property name subscriptionId
 info    | Javagen | Client property name endpoint
 info    | FluentGen | Java template for client model
@@ -3989,337 +3989,337 @@ error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.Runt
 [INFO] 
 [INFO] --- spotless:2.40.0:apply (default-cli) @ customization-loader ---
 [INFO] Index file does not exist. Fallback to an empty index
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/module-info.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/module-info.java
 WARNING: An illegal reflective access operation has occurred
 WARNING: Illegal reflective access by com.google.googlejavaformat.java.RemoveUnusedImports (file:/home/runner/.m2/repository/com/google/googlejavaformat/google-java-format/1.17.0/google-java-format-1.17.0.jar) to method com.sun.tools.javac.tree.JCTree$JCImport.getQualifiedIdentifier()
 WARNING: Please consider reporting this to the maintainers of com.google.googlejavaformat.java.RemoveUnusedImports
 WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
 WARNING: All illegal access operations will be denied in a future release
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorMetricsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesListImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTasksImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/TemplateModelImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadatasImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTasksClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/PackageModelImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsBuilder.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentAlertListImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackagesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentBookmarkListImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRulesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplatesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorMetricsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceMetricsListImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplatesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/EntitiesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplateImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplatesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplatesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/RelationImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTaskImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadatasClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackageOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/EntitiesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateModelImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRulesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplatesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackagesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WarningImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/package-info.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarkImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplatesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentEntitiesResponseImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentRelationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ResourceManagerUtils.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackagesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStateImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/RepoImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRulesClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRulesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRuleImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarksImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplateOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceInformationImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplateOperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackageOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadataModelImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionResponseImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageModelImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionsClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentRelationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackagesImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarksClientImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsOperationsImpl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/SecurityInsightsManager.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeliveryLocation.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRule.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectivityCriterion.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GenericBlobSbsAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleCommonProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/BookmarkList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectionsConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Watchlist.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/FieldMapping.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackageModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProvisioningState.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentRelations.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorMetrics.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentFetchStatus.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Flag.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplates.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryAccessKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Repository.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayValuesCondition.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataSource.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingStatesList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MalwareEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/CloudApplicationEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorsOperations.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleCondition.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RepoList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataCategories.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataDependencies.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnectorDataTypes.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnectorDataTypesSharePoint.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryResourceInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SubmissionMailEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GroupingConfiguration.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PackageKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayConditionSupportedArrayType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityMLAnalyticsSettingsList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/CcpAuthConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryKeyEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnectorDataTypes.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentPropertiesAction.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItemList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectorUiConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceInformationList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItems.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentState.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyArrayConditionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityCommonProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControlList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMdtiDataConnectorDataTypes.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleRunPlaybookAction.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GitHubAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackageList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayChangedConditionSupportedArrayType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ConditionType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataSupport.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentAdditionalData.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateStatus.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectorDefinitionsPermissions.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackages.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentBookmarkList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertDetail.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SettingsStatus.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceGranularMarkingModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleTemplate.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyArrayChangedConditionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlert.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityMLAnalyticsSettings.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceKillChainPhase.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRules.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/OwnerType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentClassificationReason.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItem.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTasks.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnectorDataTypes.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ContentTemplateOperations.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayChangedConditionSupportedChangeType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectors.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Relation.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerDataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ServicePrincipal.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Operations.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMdtiDataConnectorDataTypesConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceParsedPatternTypeValue.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRuleTemplate.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnectorDataTypesIndicators.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryValueKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentOwnerInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnectorDataTypesTeams.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ResourceProviderRequiredPermissions.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Kind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyValuesChangedCondition.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Actions.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ApiKeyAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AttackTactic.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateAdditionalProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GeoLocation.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinitionArmCollectionWrapper.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyConditionSupportedOperator.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRulesList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/HostEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AscDataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceExternalReference.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceResourceInnerKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayConditionSupportedArrayConditionType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlertPropertiesConfidenceReasonsItem.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingNextPageUrlConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTaskStatus.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/FileEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryAccessProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IpEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ClientInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DcrConfiguration.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ManualTriggerRequestBody.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingState.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ElevationToken.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceMetrics.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingOffsetConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRules.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ActionResponse.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RelationList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/JwtAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SessionAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AnomalySecurityMLAnalyticsSettings.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingLinkHeaderConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentConfiguration.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AddIncidentTaskActionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ContentType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorKind.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PackageList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyConditionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControl.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashAlgorithm.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SupportTier.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/KillChainIntent.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/InstructionStepDetails.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnectorDataTypesLogs.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnectorDataTypes.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinitions.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryHive.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Entity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DnsEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateOperations.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/NoneAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Operator.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/EventGroupingSettings.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GraphQuery.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTask.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TriggerOperator.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateBaseProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentComments.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Warning.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityMapping.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Repo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/GitHubResourceInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataTypeState.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityProductName.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/package-info.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRule.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertDetailsOverride.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDataTypeCommon.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Entities.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Bookmark.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceInformation.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Watchlists.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingCountBaseConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProcessEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureResourceEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMicrosoftDefenderForThreatIntelligence.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectorDefinitionsResourceProvider.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleModifyPropertiesAction.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/OracleAuthModel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MailboxEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Bookmarks.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityMappingType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateAdditionalProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DeliveryAction.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ProviderPermissionsScope.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateList.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleTemplate.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRule.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentSeverity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleAction.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleBooleanConditionSupportedOperator.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/BooleanConditionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/CcpResponseConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceSortingCriteria.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityManualTriggerRequestBody.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ResourceWithEtag.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingStates.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorTenantId.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Incident.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyChangedConditionProperties.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceMetricEntity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/InstructionStep.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControls.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertSeverity.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/Metadatas.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/ConfidenceLevel.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/OperationDisplay.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleTemplateDataSource.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RepoType.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinition.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureDevOpsResourceInfo.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingTokenConfig.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/State.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/TriggersOn.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertsDataTypeOfDataConnector.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataAuthor.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/WarningBody.java
-[INFO] Writing clean file: /tmp/spotless95c7367d-047c-49ca-9d81-8cc689a56f664781806535254047478/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyChangedConditionSupportedChangedType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorMetricsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesListImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTasksImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/TemplateModelImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadatasImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTasksClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/PackageModelImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsBuilder.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentAlertListImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackagesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentBookmarkListImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRulesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplatesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorMetricsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceMetricsListImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplatesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityInsightsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/EntitiesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplateImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleTemplatesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplatesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/RelationImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentTaskImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadatasClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackageOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/EntitiesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateModelImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRulesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplatesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackagesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WarningImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/package-info.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarkImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplateOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceIndicatorsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductTemplatesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentEntitiesResponseImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentRelationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentCommentImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStatesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SecurityMLAnalyticsSettingImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ResourceManagerUtils.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackagesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SentinelOnboardingStateImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/RepoImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRulesClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRulesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AutomationRuleImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarksImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplateOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ThreatIntelligenceInformationImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentTemplateOperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackageOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorDefinitionsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/WatchlistItemsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/MetadataModelImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionResponseImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ProductPackageModelImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ActionsClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/DataConnectorImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/OperationImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/IncidentRelationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/ContentPackagesImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/BookmarksClientImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/AlertRuleImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/implementation/SourceControlsOperationsImpl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/SecurityInsightsManager.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeliveryLocation.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRule.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectivityCriterion.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GenericBlobSbsAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleCommonProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/BookmarkList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectionsConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Watchlist.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/FieldMapping.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackageModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProvisioningState.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentRelations.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorMetrics.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentFetchStatus.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Flag.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplates.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryAccessKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Repository.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayValuesCondition.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataSource.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingStatesList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MalwareEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/CloudApplicationEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorsOperations.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleCondition.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RepoList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataCategories.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataDependencies.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnectorDataTypes.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnectorDataTypesSharePoint.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryResourceInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SubmissionMailEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GroupingConfiguration.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PackageKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayConditionSupportedArrayType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityMLAnalyticsSettingsList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/CcpAuthConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryKeyEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnectorDataTypes.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentPropertiesAction.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItemList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/CustomizableConnectorUiConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceInformationList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItems.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentState.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyArrayConditionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityCommonProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceIndicatorModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControlList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMdtiDataConnectorDataTypes.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleRunPlaybookAction.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GitHubAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackageList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayChangedConditionSupportedArrayType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ConditionType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataSupport.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentAdditionalData.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateStatus.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectorDefinitionsPermissions.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductPackages.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentBookmarkList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertDetail.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SettingsStatus.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceGranularMarkingModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleTemplate.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyArrayChangedConditionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlert.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityMLAnalyticsSettings.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceKillChainPhase.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRules.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/OwnerType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentClassificationReason.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistItem.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTasks.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentResult.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnectorDataTypes.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ContentTemplateOperations.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayChangedConditionSupportedChangeType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectors.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Relation.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerDataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ServicePrincipal.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Operations.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMdtiDataConnectorDataTypesConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceParsedPatternTypeValue.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/FusionAlertRuleTemplate.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TIDataConnectorDataTypesIndicators.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryValueKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentOwnerInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/OfficeDataConnectorDataTypesTeams.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ResourceProviderRequiredPermissions.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Kind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyValuesChangedCondition.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Actions.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ApiKeyAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AttackTactic.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateAdditionalProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GeoLocation.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinitionArmCollectionWrapper.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyConditionSupportedOperator.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRulesList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/HostEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AscDataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeploymentInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceExternalReference.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceResourceInnerKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyArrayConditionSupportedArrayConditionType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SecurityAlertPropertiesConfidenceReasonsItem.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingNextPageUrlConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTaskStatus.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/FileEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RepositoryAccessProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IpEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MstiDataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ClientInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DcrConfiguration.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ManualTriggerRequestBody.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingState.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ElevationToken.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceMetrics.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingOffsetConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRules.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ActionResponse.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RelationList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/JwtAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SessionAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AnomalySecurityMLAnalyticsSettings.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingLinkHeaderConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentConfiguration.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AddIncidentTaskActionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ContentType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorKind.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PackageList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyConditionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControl.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/FileHashAlgorithm.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/McasDataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SupportTier.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/KillChainIntent.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/InstructionStepDetails.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnectorDataTypesLogs.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AwsCloudTrailDataConnectorDataTypes.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinitions.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RegistryHive.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Entity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DnsEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateOperations.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/NoneAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Operator.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/EventGroupingSettings.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GraphQuery.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentTask.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TriggerOperator.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateBaseProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentComments.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Warning.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityMapping.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Repo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/GitHubResourceInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataTypeState.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityProductName.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/package-info.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRule.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertDetailsOverride.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDataTypeCommon.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Entities.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Bookmark.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceInformation.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Watchlists.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingCountBaseConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProcessEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureResourceEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/WatchlistList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PremiumMicrosoftDefenderForThreatIntelligence.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ConnectorDefinitionsResourceProvider.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleModifyPropertiesAction.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProductTemplateList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/OracleAuthModel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MailboxEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Bookmarks.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityMappingType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateAdditionalProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DeliveryAction.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ProviderPermissionsScope.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TemplateList.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MicrosoftSecurityIncidentCreationAlertRuleTemplate.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ScheduledAlertRule.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/IncidentSeverity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleAction.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRuleBooleanConditionSupportedOperator.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/BooleanConditionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/CcpResponseConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceSortingCriteria.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/EntityManualTriggerRequestBody.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ResourceWithEtag.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SentinelOnboardingStates.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorTenantId.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Incident.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/PropertyChangedConditionProperties.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ThreatIntelligenceMetricEntity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/InstructionStep.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/SourceControls.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertSeverity.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/Metadatas.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/ConfidenceLevel.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/OperationDisplay.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertRuleTemplateDataSource.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RepoType.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/DataConnectorDefinition.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AzureDevOpsResourceInfo.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/RestApiPollerRequestPagingTokenConfig.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/State.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/TriggersOn.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AlertsDataTypeOfDataConnector.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/MetadataAuthor.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/WarningBody.java
+[INFO] Writing clean file: /tmp/spotless05a61e68-ce23-478e-960a-194b708967207378607237687723576/src/main/java/com/azure/resourcemanager/securityinsights/models/AutomationRulePropertyChangedConditionSupportedChangedType.java
 [ERROR] Step 'removeUnusedImports' found problem in 'src/main/java/com/azure/resourcemanager/securityinsights/models/AccountEntity.java':
 183:104: error: illegal unicode escape
 com.google.googlejavaformat.java.FormatterException: 183:104: error: illegal unicode escape
@@ -4399,8 +4399,8 @@ com.google.googlejavaformat.java.FormatterException: 183:104: error: illegal uni
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.027 s
-[INFO] Finished at: 2025-04-18T20:23:56Z
+[INFO] Total time:  3.033 s
+[INFO] Finished at: 2025-04-19T20:21:25Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-servicemap: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-service-map/src/main/java/com/azure/resourcemanager/servicemap/fluent/models/MapResponseInner.java:[38,13] reference to Map is ambiguous
@@ -4469,8 +4469,8 @@ com.google.googlejavaformat.java.FormatterException: 183:104: error: illegal uni
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12.951 s
-[INFO] Finished at: 2025-04-18T20:30:46Z
+[INFO] Total time:  11.850 s
+[INFO] Finished at: 2025-04-19T20:27:59Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-sql: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-sql/src/main/java/com/azure/resourcemanager/sql/implementation/SqlVulnerabilityAssessmentImpl.java:[124,61] incompatible types: com.azure.resourcemanager.sql.models.VulnerabilityAssessmentName cannot be converted to com.azure.resourcemanager.sql.models.SqlVulnerabilityAssessmentName
@@ -4528,20 +4528,20 @@ com.google.googlejavaformat.java.FormatterException: 183:104: error: illegal uni
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionOperationsRenameWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.418 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsRenameWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.429 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsRenameWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AliasListWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.subscription.generated.AliasListWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.subscription.generated.AliasListWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.PutAliasRequestAdditionalPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestAdditionalPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestAdditionalPropertiesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.CanceledSubscriptionIdInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.subscription.generated.CanceledSubscriptionIdInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.subscription.generated.CanceledSubscriptionIdInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AliasCreateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.azure.resourcemanager.subscription.generated.AliasCreateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in com.azure.resourcemanager.subscription.generated.AliasCreateMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.PutAliasRequestPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestPropertiesTests
-[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestPropertiesTests
-[ERROR] com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestPropertiesTests.testDeserialize -- Time elapsed: 0.012 s <<< FAILURE!
+[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.020 s <<< FAILURE! -- in com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestPropertiesTests
+[ERROR] com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestPropertiesTests.testDeserialize -- Time elapsed: 0.011 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <ea>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -4555,75 +4555,75 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.subscription.generated.GetTenantPolicyResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.subscription.generated.GetTenantPolicyResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.GetTenantPolicyResponseInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.RenamedSubscriptionIdInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.RenamedSubscriptionIdInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.RenamedSubscriptionIdInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionOperationsCancelWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsCancelWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsCancelWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.BillingAccountPoliciesResponsePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.subscription.generated.BillingAccountPoliciesResponsePropertiesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.OperationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in com.azure.resourcemanager.subscription.generated.OperationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in com.azure.resourcemanager.subscription.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.TenantPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.TenantPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.TenantPolicyTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AliasGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.AliasGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.AliasGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionAliasListResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasListResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasListResultInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponsePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponsePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponsePropertiesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.LocationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.LocationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.LocationListResultTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionsListLocationsMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionsListLocationsMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionsListLocationsMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionCreationResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionCreationResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionCreationResultInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionOperationOperationsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationOperationsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationOperationsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AliasDeleteWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.AliasDeleteWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.AliasDeleteWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsListPolicyForTenantMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsListPolicyForTenantMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsListPolicyForTenantMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsGetPolicyForTenantWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsGetPolicyForTenantWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsGetPolicyForTenantWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsAddUpdatePolicyForTenantWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPolicyOperationsAddUpdatePolicyForTenantWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.EnabledSubscriptionIdInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.EnabledSubscriptionIdInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionOperationsEnableWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsEnableWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsEnableWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AcceptOwnershipStatusResponseInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.AcceptOwnershipStatusResponseInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.ServiceTenantResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.ServiceTenantResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.ServiceTenantResponseTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.OperationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.OperationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionAliasResponseInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.PutTenantPolicyRequestPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.subscription.generated.PutTenantPolicyRequestPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.PutTenantPolicyRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionPoliciesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionPoliciesTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.OperationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.OperationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.BillingAccountPoliciesResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.subscription.generated.BillingAccountPoliciesResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.BillingAccountPoliciesResponseInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.BillingAccountsGetPolicyWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.subscription.generated.BillingAccountsGetPolicyWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.BillingAccountsGetPolicyWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionNameTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionNameTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionNameTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.AcceptOwnershipRequestTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.OperationDisplayTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.subscription.generated.OperationDisplayTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.OperationDisplayTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.LocationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.LocationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.LocationInnerTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.SubscriptionOperationsAcceptOwnershipStatusWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsAcceptOwnershipStatusWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.subscription.generated.SubscriptionOperationsAcceptOwnershipStatusWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.PutAliasRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.subscription.generated.PutAliasRequestTests
 [INFO] Running com.azure.resourcemanager.subscription.generated.GetTenantPolicyListResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.subscription.generated.GetTenantPolicyListResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.subscription.generated.GetTenantPolicyListResponseTests
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -4635,8 +4635,8 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.869 s
-[INFO] Finished at: 2025-04-18T20:35:53Z
+[INFO] Total time:  5.689 s
+[INFO] Finished at: 2025-04-19T20:33:00Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-subscription: There are test failures.
 [ERROR] 
@@ -4698,10 +4698,10 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.324 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.328 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksForLocationMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.328 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksForLocationMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksForLocationMockTests.testGetWebAppStacksForLocation -- Time elapsed: 0.325 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.288 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksForLocationMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksForLocationMockTests.testGetWebAppStacksForLocation -- Time elapsed: 0.285 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4750,8 +4750,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetOutboundNetworkDependenciesEndpointsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetOutboundNetworkDependenciesEndpointsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetOutboundNetworkDependenciesEndpointsMockTests.testGetOutboundNetworkDependenciesEndpoints -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetOutboundNetworkDependenciesEndpointsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetOutboundNetworkDependenciesEndpointsMockTests.testGetOutboundNetworkDependenciesEndpoints -- Time elapsed: 0.018 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4775,8 +4775,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoSlotWithResponseMockTests.testGetInstanceInfoSlotWithResponse -- Time elapsed: 0.016 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.028 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoSlotWithResponseMockTests.testGetInstanceInfoSlotWithResponse -- Time elapsed: 0.027 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4800,16 +4800,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsDeploymentStorageTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.FunctionsDeploymentStorageTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.web.generated.FunctionsDeploymentStorageTests
 [INFO] Running com.azure.resourcemanager.web.generated.BackupRequestPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.web.generated.BackupRequestPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.web.generated.BackupRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.BillingMeterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.BillingMeterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.BillingMeterPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.CookieExpirationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.CookieExpirationTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsDeleteOwnershipIdentifierWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.023 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsDeleteOwnershipIdentifierWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainsDeleteOwnershipIdentifierWithResponseMockTests.testDeleteOwnershipIdentifierWithResponse -- Time elapsed: 0.020 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsDeleteOwnershipIdentifierWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainsDeleteOwnershipIdentifierWithResponseMockTests.testDeleteOwnershipIdentifierWithResponse -- Time elapsed: 0.017 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4833,14 +4833,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.TriggeredJobHistoryCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.web.generated.TriggeredJobHistoryCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.web.generated.TriggeredJobHistoryCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.RepetitionIndexTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.RepetitionIndexTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.RepetitionIndexTests
 [INFO] Running com.azure.resourcemanager.web.generated.BillingMeterInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.BillingMeterInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesApproveOrRejectPrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4866,10 +4866,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AddressResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.AddressResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.web.generated.AddressResponseInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListBackupStatusSecretsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.035 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBackupStatusSecretsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBackupStatusSecretsWithResponseMockTests.testListBackupStatusSecretsWithResponse -- Time elapsed: 0.034 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.024 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBackupStatusSecretsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBackupStatusSecretsWithResponseMockTests.testListBackupStatusSecretsWithResponse -- Time elapsed: 0.023 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4893,8 +4893,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.GetUsagesInLocationsListMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GetUsagesInLocationsListMockTests
-[ERROR] com.azure.resourcemanager.web.generated.GetUsagesInLocationsListMockTests.testList -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GetUsagesInLocationsListMockTests
+[ERROR] com.azure.resourcemanager.web.generated.GetUsagesInLocationsListMockTests.testList -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4918,8 +4918,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteFunctionAppSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteFunctionAppSettingsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteFunctionAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteFunctionAppSettingsWithResponse -- Time elapsed: 0.016 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteFunctionAppSettingsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteFunctionAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteFunctionAppSettingsWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4943,14 +4943,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SnapshotInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.SnapshotInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SnapshotInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.FileSystemTokenStoreTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.FileSystemTokenStoreTests
 [INFO] Running com.azure.resourcemanager.web.generated.BackupItemCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.web.generated.BackupItemCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.BackupItemCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildsMockTests.testGetStaticSiteBuilds -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildsMockTests.testGetStaticSiteBuilds -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4974,8 +4974,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorSlotWithResponseMockTests.testGetSiteDetectorSlotWithResponse -- Time elapsed: 0.013 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorSlotWithResponseMockTests.testGetSiteDetectorSlotWithResponse -- Time elapsed: 0.014 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -4999,8 +4999,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotV2WithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotV2WithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotV2WithResponseMockTests.testGetNetworkTracesSlotV2WithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotV2WithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotV2WithResponseMockTests.testGetNetworkTracesSlotV2WithResponse -- Time elapsed: 0.014 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5024,16 +5024,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.CorrelationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CorrelationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.CorrelationTests
 [INFO] Running com.azure.resourcemanager.web.generated.StampCapacityCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.StampCapacityCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.StampCapacityCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeploymentInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.DeploymentInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.DeploymentInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesLinkBackendToBuildMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesLinkBackendToBuildMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesLinkBackendToBuildMockTests.testLinkBackendToBuild -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesLinkBackendToBuildMockTests.testLinkBackendToBuild -- Time elapsed: 0.014 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5057,12 +5057,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.CsmOperationDisplayTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.CsmOperationDisplayTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CsmOperationDisplayTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResponseMetadataTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ResponseMetadataTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesSlotMockTests.testListSiteDetectorResponsesSlot -- Time elapsed: 0.018 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesSlotMockTests.testListSiteDetectorResponsesSlot -- Time elapsed: 0.015 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5089,7 +5089,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.VnetValidationFailureDetailsInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteMockTests.testCreateZipDeploymentForStaticSite -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteMockTests.testCreateZipDeploymentForStaticSite -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5113,14 +5113,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.CsmMoveResourceEnvelopeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.CsmMoveResourceEnvelopeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.CsmMoveResourceEnvelopeTests
 [INFO] Running com.azure.resourcemanager.web.generated.StringDictionaryInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StringDictionaryInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StringDictionaryInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ContainerCpuUsageTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ContainerCpuUsageTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.ContainerCpuUsageTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerMetricDefinitionsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.026 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerMetricDefinitionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerMetricDefinitionsMockTests.testListWebWorkerMetricDefinitions -- Time elapsed: 0.024 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.023 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerMetricDefinitionsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerMetricDefinitionsMockTests.testListWebWorkerMetricDefinitions -- Time elapsed: 0.023 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5144,8 +5144,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceProvidersVerifyHostingEnvironmentVnetWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceProvidersVerifyHostingEnvironmentVnetWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceProvidersVerifyHostingEnvironmentVnetWithResponseMockTests.testVerifyHostingEnvironmentVnetWithResponse -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceProvidersVerifyHostingEnvironmentVnetWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ResourceProvidersVerifyHostingEnvironmentVnetWithResponseMockTests.testVerifyHostingEnvironmentVnetWithResponse -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5169,14 +5169,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.PublishingCredentialsPoliciesCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.PublishingCredentialsPoliciesCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.PublishingCredentialsPoliciesCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.HostingEnvironmentDiagnosticsInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentDiagnosticsInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentDiagnosticsInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ExtendedLocationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ExtendedLocationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.ExtendedLocationTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeletePrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeletePrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeletePrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.015 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5202,8 +5202,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.BackupRequestInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.BackupRequestInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteSlotWithResponseMockTests.testGetBySiteSlotWithResponse -- Time elapsed: 0.017 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteSlotWithResponseMockTests.testGetBySiteSlotWithResponse -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5227,10 +5227,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.RecommendationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.azure.resourcemanager.web.generated.RecommendationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.web.generated.RecommendationInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsGetAppServiceCertificateOrderDetectorResponseWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsGetAppServiceCertificateOrderDetectorResponseWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsGetAppServiceCertificateOrderDetectorResponseWithResponseMockTests.testGetAppServiceCertificateOrderDetectorResponseWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsGetAppServiceCertificateOrderDetectorResponseWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsGetAppServiceCertificateOrderDetectorResponseWithResponseMockTests.testGetAppServiceCertificateOrderDetectorResponseWithResponse -- Time elapsed: 0.015 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5254,7 +5254,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeleteBackupWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteBackupWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteBackupWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsDeleteBackupWithResponseMockTests.testDeleteBackupWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -5279,7 +5279,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteBuildWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteBuildWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteBuildWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteBuildWithResponseMockTests.testGetUserProvidedFunctionAppForStaticSiteBuildWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -5304,8 +5304,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteBuildMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteBuildMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteBuildMockTests.testCreateZipDeploymentForStaticSiteBuild -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteBuildMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateZipDeploymentForStaticSiteBuildMockTests.testCreateZipDeploymentForStaticSiteBuild -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5356,8 +5356,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolSkusMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolSkusMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolSkusMockTests.testListMultiRolePoolSkus -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolSkusMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolSkusMockTests.testListMultiRolePoolSkus -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5381,8 +5381,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.043 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolsMockTests.testListMultiRolePools -- Time elapsed: 0.040 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolsMockTests.testListMultiRolePools -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5406,18 +5406,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.GlobalCsmSkuDescriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.web.generated.GlobalCsmSkuDescriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.GlobalCsmSkuDescriptionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StorageMigrationResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StorageMigrationResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StorageMigrationResponseInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendsCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendsCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlanInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.web.generated.AppServicePlanInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.web.generated.AppServicePlanInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StatusCodesBasedTriggerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StatusCodesBasedTriggerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.StatusCodesBasedTriggerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlansDeleteByResourceGroupWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansDeleteByResourceGroupWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansDeleteByResourceGroupWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansDeleteByResourceGroupWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5441,7 +5441,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseWithResponseMockTests.testGetSiteDetectorResponseWithResponse -- Time elapsed: 0.011 s <<< ERROR!
@@ -5468,24 +5468,24 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.RestoreRequestInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.RestoreRequestInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.RestoreRequestInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlowRequestsBasedTriggerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SlowRequestsBasedTriggerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SlowRequestsBasedTriggerTests
 [INFO] Running com.azure.resourcemanager.web.generated.MetricSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.MetricSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.web.generated.MetricSpecificationTests
 [INFO] Running com.azure.resourcemanager.web.generated.NameIdentifierCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.NameIdentifierCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.NameIdentifierCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppRuntimesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.FunctionAppRuntimesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.FunctionAppRuntimesTests
 [INFO] Running com.azure.resourcemanager.web.generated.LogSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.LogSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.LogSpecificationTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteSealRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SiteSealRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteSealRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotDifferencePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SlotDifferencePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SlotDifferencePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteBuildMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteBuildMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteBuildMockTests.testDeleteStaticSiteBuild -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteBuildMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteBuildMockTests.testDeleteStaticSiteBuild -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5509,10 +5509,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsGetOwnershipIdentifierWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsGetOwnershipIdentifierWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainsGetOwnershipIdentifierWithResponseMockTests.testGetOwnershipIdentifierWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsGetOwnershipIdentifierWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainsGetOwnershipIdentifierWithResponseMockTests.testGetOwnershipIdentifierWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5536,18 +5536,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppStackPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.FunctionAppStackPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.FunctionAppStackPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteDnsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SiteDnsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.UsageInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.UsageInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.UsageInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.KubeEnvironmentProfileTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.KubeEnvironmentProfileTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.KubeEnvironmentProfileTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionAppSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionAppSettingsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionAppSettingsWithResponseMockTests.testListStaticSiteBuildFunctionAppSettingsWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionAppSettingsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionAppSettingsWithResponseMockTests.testListStaticSiteBuildFunctionAppSettingsWithResponse -- Time elapsed: 0.016 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5573,14 +5573,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SkuInfoCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.SkuInfoCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppStackPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.web.generated.WebAppStackPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.web.generated.WebAppStackPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.MigrateMySqlRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.MigrateMySqlRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.MigrateMySqlRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.SkuInfosInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SkuInfosInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.SkuInfosInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteWithResponseMockTests.testGetUserProvidedFunctionAppForStaticSiteWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppForStaticSiteWithResponseMockTests.testGetUserProvidedFunctionAppForStaticSiteWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5604,7 +5604,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceWithResponseMockTests.testStopWebSiteNetworkTraceWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -5629,12 +5629,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AzureBlobStorageApplicationLogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.AzureBlobStorageApplicationLogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AzureBlobStorageApplicationLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.AseRegionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AseRegionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.AseRegionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListBySiteMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListBySiteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListBySiteMockTests.testListBySite -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListBySiteMockTests.testListBySite -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5658,8 +5658,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlansGetByResourceGroupWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansGetByResourceGroupWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansGetByResourceGroupWithResponseMockTests.testGetByResourceGroupWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansGetByResourceGroupWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansGetByResourceGroupWithResponseMockTests.testGetByResourceGroupWithResponse -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5683,11 +5683,11 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SiteExtensionInfoCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StorageMigrationResponsePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StorageMigrationResponsePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithResponseMockTests.testGetBuildDatabaseConnectionWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -5714,18 +5714,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.HttpSettingsRoutesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HttpSettingsRoutesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AzureTableStorageApplicationLogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AzureTableStorageApplicationLogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AzureTableStorageApplicationLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceNameAvailabilityInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ResourceNameAvailabilityInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ResourceNameAvailabilityInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeletedAppRestoreRequestPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.DeletedAppRestoreRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SwiftVirtualNetworkInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SwiftVirtualNetworkInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.SwiftVirtualNetworkInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesMockTests.testListBasicPublishingCredentialsPolicies -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesMockTests.testListBasicPublishingCredentialsPolicies -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5749,18 +5749,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ExperimentsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.ExperimentsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.ExperimentsTests
 [INFO] Running com.azure.resourcemanager.web.generated.InboundEnvironmentEndpointCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.InboundEnvironmentEndpointCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.InboundEnvironmentEndpointCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlanPatchResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.web.generated.AppServicePlanPatchResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.web.generated.AppServicePlanPatchResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.MetricAvailabilityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.MetricAvailabilityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.MetricAvailabilityTests
 [INFO] Running com.azure.resourcemanager.web.generated.RampUpRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RampUpRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RampUpRuleTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsForBuildMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsForBuildMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsForBuildMockTests.testGetLinkedBackendsForBuild -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsForBuildMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsForBuildMockTests.testGetLinkedBackendsForBuild -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5784,8 +5784,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesSlotWithResponseMockTests.testGetPrivateLinkResourcesSlotWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesSlotWithResponseMockTests.testGetPrivateLinkResourcesSlotWithResponse -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5809,14 +5809,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DetectorDefinitionResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.DetectorDefinitionResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.DetectorDefinitionResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendArmResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendArmResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.RecommendationCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.RecommendationCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.RecommendationCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionSlotMockTests.testDeletePrivateEndpointConnectionSlot -- Time elapsed: 0.014 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.021 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionSlotMockTests.testDeletePrivateEndpointConnectionSlot -- Time elapsed: 0.020 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5840,14 +5840,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseBackupSettingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DatabaseBackupSettingTests
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.PrivateLinkResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.PrivateLinkResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationSlotMockTests.testStartWebSiteNetworkTraceOperationSlot -- Time elapsed: 0.013 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationSlotMockTests.testStartWebSiteNetworkTraceOperationSlot -- Time elapsed: 0.017 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5871,12 +5871,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessModuleInfoPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ProcessModuleInfoPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ProcessModuleInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateEmailInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.CertificateEmailInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.CertificateEmailInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteCustomDomainMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteCustomDomainMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteCustomDomainMockTests.testDeleteStaticSiteCustomDomain -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteCustomDomainMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteCustomDomainMockTests.testDeleteStaticSiteCustomDomain -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5900,10 +5900,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StorageMigrationOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StorageMigrationOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StorageMigrationOptionsTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateMultiRolePoolWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateMultiRolePoolWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateMultiRolePoolWithResponseMockTests.testUpdateMultiRolePoolWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateMultiRolePoolWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateMultiRolePoolWithResponseMockTests.testUpdateMultiRolePoolWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -5927,25 +5927,25 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DataSourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DataSourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DataSourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.SkuInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SkuInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SkuInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticDetectorCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DiagnosticDetectorCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.DiagnosticDetectorCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.MSDeployTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.MSDeployTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserArmResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteCloneabilityCriterionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteCloneabilityCriterionTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceMetricAvailabilityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceMetricAvailabilityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceMetricAvailabilityTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotConfigNamesResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SlotConfigNamesResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SlotConfigNamesResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceSlotWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceSlotWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsStopWebSiteNetworkTraceSlotWithResponseMockTests.testStopWebSiteNetworkTraceSlotWithResponse -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -5972,12 +5972,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ContentHashTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ContentHashTests
 [INFO] Running com.azure.resourcemanager.web.generated.BackupItemInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.BackupItemInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.BackupItemInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ApiDefinitionInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ApiDefinitionInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ApiDefinitionInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsWithDetailsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsWithDetailsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsWithDetailsMockTests.testGetBuildDatabaseConnectionsWithDetails -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsWithDetailsMockTests.testGetBuildDatabaseConnectionsWithDetails -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6001,16 +6001,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewArmResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewArmResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.VnetInfoTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.VnetInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteLogsConfigPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.SiteLogsConfigPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.SiteLogsConfigPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.web.generated.WorkflowTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.web.generated.WorkflowTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotWithResponseMockTests.testGetNetworkTracesSlotWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesSlotWithResponseMockTests.testGetNetworkTracesSlotWithResponse -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6034,18 +6034,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.VnetValidationTestFailureTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetValidationTestFailureTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VnetValidationTestFailureTests
 [INFO] Running com.azure.resourcemanager.web.generated.CustomHostnameSitesInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.CustomHostnameSitesInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.CustomHostnameSitesInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseConnectionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceMetricDefinitionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ResourceMetricDefinitionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ResourceMetricDefinitionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsScaleAndConcurrencyTriggersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.FunctionsScaleAndConcurrencyTriggersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.FunctionsScaleAndConcurrencyTriggersTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeleteSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeleteSlotWithResponseMockTests.testDeleteSlotWithResponse -- Time elapsed: 0.013 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeleteSlotWithResponseMockTests.testDeleteSlotWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6071,10 +6071,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.NameValuePairTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.NameValuePairTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.DomainOwnershipIdentifierCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsUpdateScmAllowedWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateScmAllowedWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateScmAllowedWithResponseMockTests.testUpdateScmAllowedWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateScmAllowedWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateScmAllowedWithResponseMockTests.testUpdateScmAllowedWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6098,7 +6098,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceNameAvailabilityRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceNameAvailabilityRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceNameAvailabilityRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeletedWebAppsListByLocationMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DeletedWebAppsListByLocationMockTests
 [ERROR] com.azure.resourcemanager.web.generated.DeletedWebAppsListByLocationMockTests.testListByLocation -- Time elapsed: 0.010 s <<< ERROR!
@@ -6126,7 +6126,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListUsagesMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListUsagesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListUsagesMockTests.testListUsages -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListUsagesMockTests.testListUsages -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6151,7 +6151,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetVipInfoWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetVipInfoWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetVipInfoWithResponseMockTests.testGetVipInfoWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetVipInfoWithResponseMockTests.testGetVipInfoWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6183,7 +6183,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithResponseMockTests.testGetDatabaseConnectionWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6208,16 +6208,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.HostnameBindingPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.HostnameBindingPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HostnameBindingPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotConfigNamesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SlotConfigNamesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteExtensionInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.TriggeredWebJobPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.TriggeredWebJobPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.TriggeredWebJobPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesSlotMockTests.testListSiteDiagnosticCategoriesSlot -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesSlotMockTests.testListSiteDiagnosticCategoriesSlot -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6266,8 +6266,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeletePrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeletePrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeletePrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6291,8 +6291,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesSlotMockTests.testListBasicPublishingCredentialsPoliciesSlot -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBasicPublishingCredentialsPoliciesSlotMockTests.testListBasicPublishingCredentialsPoliciesSlot -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6320,10 +6320,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.JsonSchemaInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.JsonSchemaInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowArtifactsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowArtifactsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.WorkflowArtifactsTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.020 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseSlotWithResponseMockTests.testGetSiteDetectorResponseSlotWithResponse -- Time elapsed: 0.019 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorResponseSlotWithResponseMockTests.testGetSiteDetectorResponseSlotWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6351,7 +6351,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessThreadInfoInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ProcessThreadInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteByResourceGroupWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteByResourceGroupWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteByResourceGroupWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteByResourceGroupWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6377,7 +6377,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolInstanceMetricDefinitionsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolInstanceMetricDefinitionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolInstanceMetricDefinitionsMockTests.testListWorkerPoolInstanceMetricDefinitions -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolInstanceMetricDefinitionsMockTests.testListWorkerPoolInstanceMetricDefinitions -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6401,10 +6401,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionWithResponseMockTests.testGetPrivateEndpointConnectionWithResponse -- Time elapsed: 0.014 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionWithResponseMockTests.testGetPrivateEndpointConnectionWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6428,12 +6428,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteZipDeploymentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.StaticSiteZipDeploymentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteZipDeploymentTests
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkConnectionStateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PrivateLinkConnectionStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.PrivateLinkConnectionStateTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteDatabaseConnectionWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteDatabaseConnectionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteDatabaseConnectionWithResponseMockTests.testDeleteDatabaseConnectionWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteDatabaseConnectionWithResponseMockTests.testDeleteDatabaseConnectionWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6457,8 +6457,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteDetectorSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteDetectorSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteDetectorSlotWithResponseMockTests.testExecuteSiteDetectorSlotWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteDetectorSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteDetectorSlotWithResponseMockTests.testExecuteSiteDetectorSlotWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6486,8 +6486,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessModuleInfoInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ProcessModuleInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppSnapshotsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppSnapshotsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppSnapshotsWithResponseMockTests.testGetDeletedWebAppSnapshotsWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppSnapshotsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppSnapshotsWithResponseMockTests.testGetDeletedWebAppSnapshotsWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6511,8 +6511,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DomainRegistrationProvidersListOperationsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainRegistrationProvidersListOperationsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainRegistrationProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainRegistrationProvidersListOperationsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainRegistrationProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6536,10 +6536,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ContainerCpuStatisticsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ContainerCpuStatisticsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ContainerCpuStatisticsTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlansCreateOrUpdateMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansCreateOrUpdateMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansCreateOrUpdateMockTests.testCreateOrUpdate -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansCreateOrUpdateMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServicePlansCreateOrUpdateMockTests.testCreateOrUpdate -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6563,8 +6563,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateWorkerPoolMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateWorkerPoolMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateWorkerPoolMockTests.testCreateOrUpdateWorkerPool -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateWorkerPoolMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateWorkerPoolMockTests.testCreateOrUpdateWorkerPool -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6588,15 +6588,15 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ContainerInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.ContainerInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.ContainerInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.QueryUtterancesResultsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.QueryUtterancesResultsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.QueryUtterancesResultsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserInvitationResponseResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserInvitationResponseResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AutoHealCustomActionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AutoHealCustomActionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisSlotWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisSlotWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisSlotWithResponseMockTests.testGetSiteAnalysisSlotWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6621,11 +6621,11 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticDetectorResponsePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.web.generated.DiagnosticDetectorResponsePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.web.generated.DiagnosticDetectorResponsePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.IpAddressTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.IpAddressTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.IpAddressTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteMockTests.testRegisterUserProvidedFunctionAppWithStaticSite -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6650,8 +6650,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsRebootWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsRebootWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsRebootWithResponseMockTests.testRebootWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsRebootWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsRebootWithResponseMockTests.testRebootWithResponse -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6675,12 +6675,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.RenderingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RenderingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.RenderingTests
 [INFO] Running com.azure.resourcemanager.web.generated.PremierAddOnInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.PremierAddOnInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.PremierAddOnInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedWithResponseMockTests.testUpdateFtpAllowedWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedWithResponseMockTests.testUpdateFtpAllowedWithResponse -- Time elapsed: 0.014 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6704,14 +6704,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.IdentifierPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.IdentifierPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.IdentifierPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.TriggeredWebJobCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.TriggeredWebJobCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StampCapacityInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StampCapacityInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StampCapacityInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesLinkBackendMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesLinkBackendMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesLinkBackendMockTests.testLinkBackend -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesLinkBackendMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesLinkBackendMockTests.testLinkBackend -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6735,8 +6735,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteBuildFunctionAppSettingsWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6760,7 +6760,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SiteExtensionInfoPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SiteExtensionInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.VnetGatewayInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VnetGatewayInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteFunctionOverviewArmResourceInnerTests
@@ -6768,10 +6768,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SiteConfigPropertiesDictionaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SiteConfigPropertiesDictionaryTests
 [INFO] Running com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.OutboundEnvironmentEndpointInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategoryWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategoryWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategoryWithResponseMockTests.testGetSiteDiagnosticCategoryWithResponse -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategoryWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategoryWithResponseMockTests.testGetSiteDiagnosticCategoryWithResponse -- Time elapsed: 0.016 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6795,8 +6795,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksForLocationMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.020 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksForLocationMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksForLocationMockTests.testGetFunctionAppStacksForLocation -- Time elapsed: 0.020 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksForLocationMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksForLocationMockTests.testGetFunctionAppStacksForLocation -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6820,10 +6820,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceMetricDefinitionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceMetricDefinitionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ResourceMetricDefinitionInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateDatabaseConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateDatabaseConnectionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateDatabaseConnectionWithResponseMockTests.testCreateOrUpdateDatabaseConnectionWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateDatabaseConnectionWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateDatabaseConnectionWithResponseMockTests.testCreateOrUpdateDatabaseConnectionWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6847,7 +6847,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListApplicationSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListApplicationSettingsWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListApplicationSettingsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsListApplicationSettingsWithResponseMockTests.testListApplicationSettingsWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6874,9 +6874,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendArmResourceInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendArmResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.CsmSlotEntityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.CsmSlotEntityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CsmSlotEntityTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesWithResponseMockTests.testGetNetworkTracesWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -6907,8 +6907,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.OpenAuthenticationPolicyClaimTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.OpenAuthenticationPolicyClaimTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeletedWebAppsGetDeletedWebAppByLocationWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DeletedWebAppsGetDeletedWebAppByLocationWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DeletedWebAppsGetDeletedWebAppByLocationWithResponseMockTests.testGetDeletedWebAppByLocationWithResponse -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DeletedWebAppsGetDeletedWebAppByLocationWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DeletedWebAppsGetDeletedWebAppByLocationWithResponseMockTests.testGetDeletedWebAppByLocationWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6932,8 +6932,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedSlotWithResponseMockTests.testGetFtpAllowedSlotWithResponse -- Time elapsed: 0.017 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedSlotWithResponseMockTests.testGetFtpAllowedSlotWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6957,7 +6957,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.CsmUsageQuotaInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CsmUsageQuotaInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.CsmUsageQuotaInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.EndpointDetailTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.EndpointDetailTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateOrderContactTests
@@ -6967,8 +6967,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.AppInsightsWebAppStackSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AppInsightsWebAppStackSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowsValidateWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowsValidateWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WorkflowsValidateWithResponseMockTests.testValidateWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowsValidateWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WorkflowsValidateWithResponseMockTests.testValidateWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -6992,8 +6992,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetAseV3NetworkingConfigurationWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetAseV3NetworkingConfigurationWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetAseV3NetworkingConfigurationWithResponseMockTests.testGetAseV3NetworkingConfigurationWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetAseV3NetworkingConfigurationWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetAseV3NetworkingConfigurationWithResponseMockTests.testGetAseV3NetworkingConfigurationWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7017,11 +7017,11 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.GlobalValidationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.GlobalValidationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.GlobalValidationTests
 [INFO] Running com.azure.resourcemanager.web.generated.PremierAddOnPatchResourceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PremierAddOnPatchResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceMockTests.testStartNetworkTrace -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -7046,10 +7046,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.PublicCertificatePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PublicCertificatePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.PublicCertificatePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListCapacitiesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListCapacitiesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListCapacitiesMockTests.testListCapacities -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListCapacitiesMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListCapacitiesMockTests.testListCapacities -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7073,10 +7073,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SiteCloneabilityInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SiteCloneabilityInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.web.generated.SiteCloneabilityInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListHostingEnvironmentDetectorResponsesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListHostingEnvironmentDetectorResponsesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListHostingEnvironmentDetectorResponsesMockTests.testListHostingEnvironmentDetectorResponses -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListHostingEnvironmentDetectorResponsesMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListHostingEnvironmentDetectorResponsesMockTests.testListHostingEnvironmentDetectorResponses -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7102,8 +7102,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SnapshotCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SnapshotCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedSlotWithResponseMockTests.testUpdateFtpAllowedSlotWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateFtpAllowedSlotWithResponseMockTests.testUpdateFtpAllowedSlotWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7127,18 +7127,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.VnetInfoResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VnetInfoResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetInfoResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployLogPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.MSDeployLogPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.MSDeployLogPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DefaultAuthorizationPolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.DefaultAuthorizationPolicyTests
 [INFO] Running com.azure.resourcemanager.web.generated.HostingEnvironmentDeploymentInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentDeploymentInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentDeploymentInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.WindowsJavaContainerSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.WindowsJavaContainerSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateEmailHistoryWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateEmailHistoryWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateEmailHistoryWithResponseMockTests.testRetrieveCertificateEmailHistoryWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateEmailHistoryWithResponseMockTests.testRetrieveCertificateEmailHistoryWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7162,10 +7162,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ContentLinkTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ContentLinkTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ContentLinkTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteAnalysisWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteAnalysisWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteAnalysisWithResponseMockTests.testExecuteSiteAnalysisWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteAnalysisWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsExecuteSiteAnalysisWithResponseMockTests.testExecuteSiteAnalysisWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7191,8 +7191,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.TopLevelDomainCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.TopLevelDomainCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsBackupWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsBackupWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsBackupWithResponseMockTests.testBackupWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsBackupWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsBackupWithResponseMockTests.testBackupWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7216,12 +7216,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SnapshotPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.SnapshotPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SnapshotPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsDeploymentTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionsDeploymentTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsDeleteWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsDeleteWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainsDeleteWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsDeleteWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainsDeleteWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7245,10 +7245,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggerRecurrenceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerRecurrenceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerRecurrenceTests
 [INFO] Running com.azure.resourcemanager.web.generated.GlobalsGetSubscriptionOperationWithAsyncResponseWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetSubscriptionOperationWithAsyncResponseWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetSubscriptionOperationWithAsyncResponseWithResponseMockTests.testGetSubscriptionOperationWithAsyncResponseWithResponse -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetSubscriptionOperationWithAsyncResponseWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetSubscriptionOperationWithAsyncResponseWithResponseMockTests.testGetSubscriptionOperationWithAsyncResponseWithResponse -- Time elapsed: 0.018 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7272,8 +7272,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListBackupsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBackupsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBackupsMockTests.testListBackups -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListBackupsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListBackupsMockTests.testListBackups -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7297,9 +7297,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.HttpSettingsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HttpSettingsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.HttpSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionWithResponseMockTests.testGetPrivateEndpointConnectionWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -7324,8 +7324,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesUpdateStaticSiteUserWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUpdateStaticSiteUserWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUpdateStaticSiteUserWithResponseMockTests.testUpdateStaticSiteUserWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUpdateStaticSiteUserWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUpdateStaticSiteUserWithResponseMockTests.testUpdateStaticSiteUserWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7436,8 +7436,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.PremierAddOnPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PremierAddOnPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsMockTests.testListSiteDetectors -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsMockTests.testListSiteDetectors -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7461,18 +7461,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.BlobStorageTokenStoreTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.BlobStorageTokenStoreTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.BlobStorageTokenStoreTests
 [INFO] Running com.azure.resourcemanager.web.generated.LoginScopesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.LoginScopesTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteSealInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteSealInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.SiteSealInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.UserAssignedIdentityTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.UserAssignedIdentityTests
 [INFO] Running com.azure.resourcemanager.web.generated.VirtualDirectoryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VirtualDirectoryTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesMockTests.testListSiteDetectorResponses -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorResponsesMockTests.testListSiteDetectorResponses -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7496,18 +7496,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.QueryUtterancesResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.QueryUtterancesResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.QueryUtterancesResultTests
 [INFO] Running com.azure.resourcemanager.web.generated.IpSecurityRestrictionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.IpSecurityRestrictionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.IpSecurityRestrictionTests
 [INFO] Running com.azure.resourcemanager.web.generated.SolutionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SolutionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SolutionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeletedSiteInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DeletedSiteInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DeletedSiteInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StackMajorVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StackMajorVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StackMajorVersionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesV2WithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesV2WithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesV2WithResponseMockTests.testGetNetworkTracesV2WithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesV2WithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTracesV2WithResponseMockTests.testGetNetworkTracesV2WithResponse -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7531,9 +7531,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ApplicationStackResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.web.generated.ApplicationStackResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.ApplicationStackResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildAppSettingsWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildAppSettingsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildAppSettingsWithResponseMockTests.testListStaticSiteBuildAppSettingsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
@@ -7560,7 +7560,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionPatchRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadataInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadataInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.CapabilityInnerTests
@@ -7568,8 +7568,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.RecommendationRulePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RecommendationRulePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateBuildDatabaseConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateBuildDatabaseConnectionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateBuildDatabaseConnectionWithResponseMockTests.testCreateOrUpdateBuildDatabaseConnectionWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateBuildDatabaseConnectionWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateBuildDatabaseConnectionWithResponseMockTests.testCreateOrUpdateBuildDatabaseConnectionWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7593,20 +7593,20 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.TriggeredJobHistoryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.TriggeredJobHistoryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.TriggeredJobHistoryPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticCategoryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DiagnosticCategoryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DiagnosticCategoryPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppsCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppsCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserProvidedFunctionAppsCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.StaticSiteLinkedBackendTests
 [INFO] Running com.azure.resourcemanager.web.generated.ContainerMemoryStatisticsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ContainerMemoryStatisticsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ContainerMemoryStatisticsTests
 [INFO] Running com.azure.resourcemanager.web.generated.ContinuousWebJobInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.ContinuousWebJobInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.ContinuousWebJobInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsTestUpgradeAvailableNotificationWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsTestUpgradeAvailableNotificationWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsTestUpgradeAvailableNotificationWithResponseMockTests.testTestUpgradeAvailableNotificationWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsTestUpgradeAvailableNotificationWithResponseMockTests.testTestUpgradeAvailableNotificationWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7632,7 +7632,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlanPatchResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AppServicePlanPatchResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployStatusInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.MSDeployStatusInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.MSDeployStatusInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolInstanceMetricDefinitionsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolInstanceMetricDefinitionsMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRolePoolInstanceMetricDefinitionsMockTests.testListMultiRolePoolInstanceMetricDefinitions -- Time elapsed: 0.007 s <<< ERROR!
@@ -7659,7 +7659,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerUsagesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerUsagesMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerUsagesMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWebWorkerUsagesMockTests.testListWebWorkerUsages -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -7686,10 +7686,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.LinuxJavaContainerSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.LinuxJavaContainerSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppStackCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.FunctionAppStackCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.FunctionAppStackCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateAseNetworkingConfigurationWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateAseNetworkingConfigurationWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateAseNetworkingConfigurationWithResponseMockTests.testUpdateAseNetworkingConfigurationWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateAseNetworkingConfigurationWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsUpdateAseNetworkingConfigurationWithResponseMockTests.testUpdateAseNetworkingConfigurationWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7713,8 +7713,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponseMockTests.testDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponseMockTests.testDetachUserProvidedFunctionAppFromStaticSiteBuildWithResponse -- Time elapsed: 0.015 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7738,8 +7738,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteMockTests.testDelete -- Time elapsed: 0.015 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteMockTests.testDelete -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7763,12 +7763,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticAnalysisCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotDifferenceCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SlotDifferenceCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SlotDifferenceCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategorySlotWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategorySlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategorySlotWithResponseMockTests.testGetSiteDiagnosticCategorySlotWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDiagnosticCategorySlotWithResponseMockTests.testGetSiteDiagnosticCategorySlotWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7792,16 +7792,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseConnectionOverviewTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionOverviewTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionOverviewTests
 [INFO] Running com.azure.resourcemanager.web.generated.AnalysisDataTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.AnalysisDataTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.AnalysisDataTests
 [INFO] Running com.azure.resourcemanager.web.generated.ForwardProxyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.ForwardProxyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ForwardProxyTests
 [INFO] Running com.azure.resourcemanager.web.generated.ContainerNetworkInterfaceStatisticsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ContainerNetworkInterfaceStatisticsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionListMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionListMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionListMockTests.testGetPrivateEndpointConnectionList -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateEndpointConnectionListMockTests.testGetPrivateEndpointConnectionList -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7829,8 +7829,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateEndpointConnectionCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PrivateEndpointConnectionCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceProvidersListAseRegionsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceProvidersListAseRegionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceProvidersListAseRegionsMockTests.testListAseRegions -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceProvidersListAseRegionsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ResourceProvidersListAseRegionsMockTests.testListAseRegions -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7860,7 +7860,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsDeploymentStorageAuthenticationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionsDeploymentStorageAuthenticationTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendWithResponseMockTests.testGetLinkedBackendWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -7912,8 +7912,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceSlotWithResponseMockTests.testStopNetworkTraceSlotWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceSlotWithResponseMockTests.testStopNetworkTraceSlotWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7937,10 +7937,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DataTableResponseColumnTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DataTableResponseColumnTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DataTableResponseColumnTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateRegistrationProvidersListOperationsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificateRegistrationProvidersListOperationsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.CertificateRegistrationProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.CertificateRegistrationProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7968,12 +7968,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.RecommendationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RecommendationPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AllowedAudiencesValidationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AllowedAudiencesValidationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AllowedAudiencesValidationTests
 [INFO] Running com.azure.resourcemanager.web.generated.AutoHealActionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AutoHealActionsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithDetailsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithDetailsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithDetailsWithResponseMockTests.testGetBuildDatabaseConnectionWithDetailsWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithDetailsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionWithDetailsWithResponseMockTests.testGetBuildDatabaseConnectionWithDetailsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -7997,11 +7997,11 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.LocalizableStringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.LocalizableStringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.LocalizableStringTests
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployStatusPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.MSDeployStatusPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkerPoolCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.WorkerPoolCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WorkerPoolCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.EndpointDependencyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.EndpointDependencyTests
 [INFO] Running com.azure.resourcemanager.web.generated.RecurrenceScheduleOccurrenceTests
@@ -8009,10 +8009,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteCustomDomainRequestPropertiesArmResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteCustomDomainRequestPropertiesArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebJobPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WebJobPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WebJobPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionSlotMockTests.testApproveOrRejectPrivateEndpointConnectionSlot -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionSlotMockTests.testApproveOrRejectPrivateEndpointConnectionSlot -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8036,8 +8036,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetMultiRolePoolWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetMultiRolePoolWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetMultiRolePoolWithResponseMockTests.testGetMultiRolePoolWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetMultiRolePoolWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetMultiRolePoolWithResponseMockTests.testGetMultiRolePoolWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8061,8 +8061,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.005 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeletePrivateEndpointConnectionMockTests.testDeletePrivateEndpointConnection -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8086,8 +8086,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsSlotWithResponseMockTests.testDeployWorkflowArtifactsSlotWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsSlotWithResponseMockTests.testDeployWorkflowArtifactsSlotWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8111,10 +8111,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AseV3NetworkingConfigurationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AseV3NetworkingConfigurationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AseV3NetworkingConfigurationInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionSlotWithResponseMockTests.testGetPrivateEndpointConnectionSlotWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateEndpointConnectionSlotWithResponseMockTests.testGetPrivateEndpointConnectionSlotWithResponse -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8138,8 +8138,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeleteWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeleteWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeleteWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsDeleteWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8163,8 +8163,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsRestoreMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsRestoreMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsRestoreMockTests.testRestore -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsRestoreMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsRestoreMockTests.testRestore -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8215,8 +8215,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteMockTests.testGetUserProvidedFunctionAppsForStaticSite -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteMockTests.testGetUserProvidedFunctionAppsForStaticSite -- Time elapsed: 0.005 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8240,7 +8240,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AseRegionCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AseRegionCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AseRegionCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.ApplicationStackTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ApplicationStackTests
 [INFO] Running com.azure.resourcemanager.web.generated.FrontEndConfigurationTests
@@ -8275,14 +8275,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticAnalysisInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserArmResourceInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserArmResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.VnetRouteInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetRouteInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendRequestEmailsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendRequestEmailsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendRequestEmailsWithResponseMockTests.testResendRequestEmailsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendRequestEmailsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendRequestEmailsWithResponseMockTests.testResendRequestEmailsWithResponse -- Time elapsed: 0.017 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8306,8 +8306,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolsMockTests.testListWorkerPools -- Time elapsed: 0.013 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolsMockTests.testListWorkerPools -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8333,10 +8333,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ApplicationLogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ApplicationLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.BackupItemPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.BackupItemPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.BackupItemPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesValidateCustomDomainCanBeAddedToStaticSiteMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesValidateCustomDomainCanBeAddedToStaticSiteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesValidateCustomDomainCanBeAddedToStaticSiteMockTests.testValidateCustomDomainCanBeAddedToStaticSite -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesValidateCustomDomainCanBeAddedToStaticSiteMockTests.testValidateCustomDomainCanBeAddedToStaticSite -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8391,16 +8391,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.VolumeMountTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VolumeMountTests
 [INFO] Running com.azure.resourcemanager.web.generated.SnapshotRestoreRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.SnapshotRestoreRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SnapshotRestoreRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggerInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.GeoRegionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.GeoRegionInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.RecurrenceScheduleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RecurrenceScheduleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RecurrenceScheduleTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendEmailWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendEmailWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendEmailWithResponseMockTests.testResendEmailWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendEmailWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersResendEmailWithResponseMockTests.testResendEmailWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8424,8 +8424,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetWorkerPoolWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetWorkerPoolWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetWorkerPoolWithResponseMockTests.testGetWorkerPoolWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetWorkerPoolWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetWorkerPoolWithResponseMockTests.testGetWorkerPoolWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8449,8 +8449,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationMockTests.testStartWebSiteNetworkTraceOperation -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartWebSiteNetworkTraceOperationMockTests.testStartWebSiteNetworkTraceOperation -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8476,7 +8476,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.VirtualNetworkProfileTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VirtualNetworkProfileTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsDeployWorkflowArtifactsWithResponseMockTests.testDeployWorkflowArtifactsWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -8507,10 +8507,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.HandlerMappingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.HandlerMappingTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlanPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AppServicePlanPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.AppServicePlanPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersVerifyDomainOwnershipWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersVerifyDomainOwnershipWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersVerifyDomainOwnershipWithResponseMockTests.testVerifyDomainOwnershipWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersVerifyDomainOwnershipWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersVerifyDomainOwnershipWithResponseMockTests.testVerifyDomainOwnershipWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8534,7 +8534,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateLinkResourcesWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateLinkResourcesWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateLinkResourcesWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateLinkResourcesWithResponseMockTests.testGetPrivateLinkResourcesWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -8559,7 +8559,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteBuildMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteBuildMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteBuildMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetUserProvidedFunctionAppsForStaticSiteBuildMockTests.testGetUserProvidedFunctionAppsForStaticSiteBuild -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -8584,8 +8584,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisWithResponseMockTests.testGetSiteAnalysisWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteAnalysisWithResponseMockTests.testGetSiteAnalysisWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8609,8 +8609,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionsMockTests.testListStaticSiteFunctions -- Time elapsed: 0.005 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionsMockTests.testListStaticSiteFunctions -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8661,14 +8661,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StringListInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StringListInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowVersionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WorkflowVersionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowVersionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.RestoreRequestPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RestoreRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteCustomDomainRequestPropertiesArmResourceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteCustomDomainRequestPropertiesArmResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.KubeEnvironmentsDeleteMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.KubeEnvironmentsDeleteMockTests
-[ERROR] com.azure.resourcemanager.web.generated.KubeEnvironmentsDeleteMockTests.testDelete -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.KubeEnvironmentsDeleteMockTests
+[ERROR] com.azure.resourcemanager.web.generated.KubeEnvironmentsDeleteMockTests.testDelete -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8694,7 +8694,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticDetectorResponseInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.DiagnosticDetectorResponseInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildAppSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildAppSettingsWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildAppSettingsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteBuildAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteBuildAppSettingsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -8719,8 +8719,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesSlotMockTests.testListSiteAnalysesSlot -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesSlotMockTests.testListSiteAnalysesSlot -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8746,8 +8746,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.AllowedPrincipalsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AllowedPrincipalsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendWithResponseMockTests.testUnlinkBackendWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendWithResponseMockTests.testUnlinkBackendWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8771,8 +8771,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteCertificateWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteCertificateWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteCertificateWithResponseMockTests.testDeleteCertificateWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteCertificateWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersDeleteCertificateWithResponseMockTests.testDeleteCertificateWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8800,7 +8800,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.AseV3NetworkingConfigurationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AseV3NetworkingConfigurationPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DatabaseConnectionCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DatabaseConnectionCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowVersionsGetWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowVersionsGetWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WorkflowVersionsGetWithResponseMockTests.testGetWithResponse -- Time elapsed: 0.006 s <<< ERROR!
@@ -8829,13 +8829,13 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsScaleAndConcurrencyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.FunctionsScaleAndConcurrencyTests
 [INFO] Running com.azure.resourcemanager.web.generated.CloningInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.CloningInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CloningInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.AnalysisDefinitionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AnalysisDefinitionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.AnalysisDefinitionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.FlowEndpointsConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FlowEndpointsConfigurationTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsWithDetailsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsWithDetailsMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsWithDetailsMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsWithDetailsMockTests.testGetDatabaseConnectionsWithDetails -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -8887,7 +8887,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.OpenAuthenticationAccessPoliciesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.OpenAuthenticationAccessPoliciesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AzureStaticWebAppsRegistrationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AzureStaticWebAppsRegistrationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.AzureStaticWebAppsRegistrationTests
 [INFO] Running com.azure.resourcemanager.web.generated.NameIdentifierInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.NameIdentifierInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.HybridConnectionLimitsInnerTests
@@ -8903,10 +8903,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.UsagePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.UsagePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppMajorVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.FunctionAppMajorVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionAppMajorVersionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendFromBuildWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendFromBuildWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendFromBuildWithResponseMockTests.testUnlinkBackendFromBuildWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendFromBuildWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesUnlinkBackendFromBuildWithResponseMockTests.testUnlinkBackendFromBuildWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8942,7 +8942,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.KeyInfoInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.KeyInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionAppSettingsWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionAppSettingsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteFunctionAppSettingsWithResponseMockTests.testListStaticSiteFunctionAppSettingsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
@@ -8969,8 +8969,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationSlotWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationSlotWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationSlotWithResponseMockTests.testGetNetworkTraceOperationSlotWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationSlotWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationSlotWithResponseMockTests.testGetNetworkTraceOperationSlotWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -8994,8 +8994,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsListOwnershipIdentifiersMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsListOwnershipIdentifiersMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainsListOwnershipIdentifiersMockTests.testListOwnershipIdentifiers -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsListOwnershipIdentifiersMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainsListOwnershipIdentifiersMockTests.testListOwnershipIdentifiers -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9023,8 +9023,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.GeoRegionCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.GeoRegionCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorWithResponseMockTests.testGetSiteDetectorWithResponse -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetSiteDetectorWithResponseMockTests.testGetSiteDetectorWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9048,7 +9048,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateActionsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateActionsWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateActionsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveCertificateActionsWithResponseMockTests.testRetrieveCertificateActionsWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -9073,14 +9073,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ConnectionStringDictionaryInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ConnectionStringDictionaryInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ConnectionStringDictionaryInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ArcConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ArcConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ArcConfigurationTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggerListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerListResultTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggersListCallbackUrlWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersListCallbackUrlWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersListCallbackUrlWithResponseMockTests.testListCallbackUrlWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersListCallbackUrlWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersListCallbackUrlWithResponseMockTests.testListCallbackUrlWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9104,7 +9104,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppMinorVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.FunctionAppMinorVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionAppMinorVersionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetScmAllowedSlotWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetScmAllowedSlotWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WebAppsGetScmAllowedSlotWithResponseMockTests.testGetScmAllowedSlotWithResponse -- Time elapsed: 0.009 s <<< ERROR!
@@ -9133,7 +9133,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticCategoryCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DiagnosticCategoryCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteConfiguredRolesWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteConfiguredRolesWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteConfiguredRolesWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteConfiguredRolesWithResponseMockTests.testListStaticSiteConfiguredRolesWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -9158,7 +9158,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.UsageCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.UsageCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.UsageCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeleteAseCustomDnsSuffixConfigurationWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeleteAseCustomDnsSuffixConfigurationWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsDeleteAseCustomDnsSuffixConfigurationWithResponseMockTests.testDeleteAseCustomDnsSuffixConfigurationWithResponse -- Time elapsed: 0.009 s <<< ERROR!
@@ -9185,46 +9185,46 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggerCallbackUrlInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerCallbackUrlInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerCallbackUrlInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkerPoolTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkerPoolTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.WorkerPoolTests
 [INFO] Running com.azure.resourcemanager.web.generated.DaprConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.DaprConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DaprConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowSkuTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowSkuTests
 [INFO] Running com.azure.resourcemanager.web.generated.ContinuousWebJobCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ContinuousWebJobCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.HostingEnvironmentProfileTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentProfileTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.HostingEnvironmentProfileTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceMetricDefinitionCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceMetricDefinitionCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DeploymentCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.DeploymentCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.DeploymentCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CertificateDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.CertificateDetailsTests
 [INFO] Running com.azure.resourcemanager.web.generated.TopLevelDomainPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.TopLevelDomainPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.TopLevelDomainPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.FlowAccessControlConfigurationPolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FlowAccessControlConfigurationPolicyTests
 [INFO] Running com.azure.resourcemanager.web.generated.HostnameBindingInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.HostnameBindingInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.HostnameBindingInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.PushSettingsInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PushSettingsInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PushSettingsInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppRuntimeSettingsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionAppRuntimeSettingsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.FunctionAppRuntimeSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotDifferenceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SlotDifferenceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.SlotDifferenceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.RecommendationRuleInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.RecommendationRuleInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RecommendationRuleInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.SkuCapacityTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SkuCapacityTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WorkflowResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.SkuDescriptionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SkuDescriptionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetBackupStatusWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetBackupStatusWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetBackupStatusWithResponseMockTests.testGetBackupStatusWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetBackupStatusWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetBackupStatusWithResponseMockTests.testGetBackupStatusWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9248,8 +9248,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsGetHostingEnvironmentDetectorResponseWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetHostingEnvironmentDetectorResponseWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetHostingEnvironmentDetectorResponseWithResponseMockTests.testGetHostingEnvironmentDetectorResponseWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsGetHostingEnvironmentDetectorResponseWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsGetHostingEnvironmentDetectorResponseWithResponseMockTests.testGetHostingEnvironmentDetectorResponseWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9273,7 +9273,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.PublicCertificateInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PublicCertificateInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PublicCertificateInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DetectorInfoTests
@@ -9283,14 +9283,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.VnetValidationTestFailurePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetValidationTestFailurePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessInfoPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.web.generated.ProcessInfoPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.ProcessInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkConnectionApprovalRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PrivateLinkConnectionApprovalRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.SitePhpErrorLogFlagPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SitePhpErrorLogFlagPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolSkusMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolSkusMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolSkusMockTests.testListWorkerPoolSkus -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolSkusMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListWorkerPoolSkusMockTests.testListWorkerPoolSkus -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9314,8 +9314,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsMockTests.testGetLinkedBackends -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendsMockTests.testGetLinkedBackends -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9341,13 +9341,13 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SnapshotRestoreRequestPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SnapshotRestoreRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadataPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadataPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadataPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppRuntimeSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WebAppRuntimeSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteBuildArmResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.FunctionAppConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.FunctionAppConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateEndpointConnectionListMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateEndpointConnectionListMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetPrivateEndpointConnectionListMockTests.testGetPrivateEndpointConnectionList -- Time elapsed: 0.009 s <<< ERROR!
@@ -9375,7 +9375,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListByResourceGroupMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListByResourceGroupMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListByResourceGroupMockTests.testListByResourceGroup -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListByResourceGroupMockTests.testListByResourceGroup -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9409,8 +9409,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.MigrateMySqlStatusInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.MigrateMySqlStatusInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9436,8 +9436,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.FlowAccessControlConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FlowAccessControlConfigurationTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveSiteSealWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveSiteSealWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveSiteSealWithResponseMockTests.testRetrieveSiteSealWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveSiteSealWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceCertificateOrdersRetrieveSiteSealWithResponseMockTests.testRetrieveSiteSealWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9463,8 +9463,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.HostnameTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HostnameTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.023 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceSlotMockTests.testStartNetworkTraceSlot -- Time elapsed: 0.023 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsStartNetworkTraceSlotMockTests.testStartNetworkTraceSlot -- Time elapsed: 0.019 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9521,10 +9521,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.DeletedAppRestoreRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DeletedAppRestoreRequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SiteConfigurationSnapshotInfoCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggersRunMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersRunMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersRunMockTests.testRun -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersRunMockTests.testRun -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9577,7 +9577,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetBuildDatabaseConnectionsMockTests.testGetBuildDatabaseConnections -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -9602,13 +9602,13 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ServiceSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ServiceSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ServiceSpecificationTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlanCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AppServicePlanCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.IdentifierInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.IdentifierInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServicePlansListByResourceGroupMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansListByResourceGroupMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServicePlansListByResourceGroupMockTests
 [ERROR] com.azure.resourcemanager.web.generated.AppServicePlansListByResourceGroupMockTests.testListByResourceGroup -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -9633,8 +9633,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteUserWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteUserWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteUserWithResponseMockTests.testDeleteStaticSiteUserWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteUserWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteStaticSiteUserWithResponseMockTests.testDeleteStaticSiteUserWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9686,7 +9686,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListDiagnosticsWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListDiagnosticsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListDiagnosticsWithResponseMockTests.testListDiagnosticsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListDiagnosticsWithResponseMockTests.testListDiagnosticsWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9737,12 +9737,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessThreadInfoCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ProcessThreadInfoCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ProcessThreadInfoCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.VnetRoutePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetRoutePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.VnetRoutePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteWithResponseMockTests.testGetBySiteWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasGetBySiteWithResponseMockTests.testGetBySiteWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9768,8 +9768,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.GitHubActionWebAppStackSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.GitHubActionWebAppStackSettingsTests
 [INFO] Running com.azure.resourcemanager.web.generated.TopLevelDomainsGetWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.TopLevelDomainsGetWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.TopLevelDomainsGetWithResponseMockTests.testGetWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.TopLevelDomainsGetWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.TopLevelDomainsGetWithResponseMockTests.testGetWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9795,8 +9795,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.CustomHostnameSitesCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CustomHostnameSitesCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDeleteBuildDatabaseConnectionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteBuildDatabaseConnectionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteBuildDatabaseConnectionWithResponseMockTests.testDeleteBuildDatabaseConnectionWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDeleteBuildDatabaseConnectionWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDeleteBuildDatabaseConnectionWithResponseMockTests.testDeleteBuildDatabaseConnectionWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9820,8 +9820,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedWithResponseMockTests.testGetFtpAllowedWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetFtpAllowedWithResponseMockTests.testGetFtpAllowedWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9845,8 +9845,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggersGetSchemaJsonWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersGetSchemaJsonWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersGetSchemaJsonWithResponseMockTests.testGetSchemaJsonWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersGetSchemaJsonWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersGetSchemaJsonWithResponseMockTests.testGetSchemaJsonWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9872,8 +9872,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SwiftVirtualNetworkPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SwiftVirtualNetworkPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateMultiRolePoolMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateMultiRolePoolMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateMultiRolePoolMockTests.testCreateOrUpdateMultiRolePool -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateMultiRolePoolMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsCreateOrUpdateMultiRolePoolMockTests.testCreateOrUpdateMultiRolePool -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9897,8 +9897,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListMockTests.testList -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ResourceHealthMetadatasListMockTests.testList -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9922,8 +9922,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsUpdateMachineKeyWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateMachineKeyWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateMachineKeyWithResponseMockTests.testUpdateMachineKeyWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateMachineKeyWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateMachineKeyWithResponseMockTests.testUpdateMachineKeyWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9953,8 +9953,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsUpdateApplicationSettingsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateApplicationSettingsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateApplicationSettingsMockTests.testUpdateApplicationSettings -- Time elapsed: 0.012 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsUpdateApplicationSettingsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsUpdateApplicationSettingsMockTests.testUpdateApplicationSettings -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -9980,8 +9980,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ApiManagementConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ApiManagementConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetInboundNetworkDependenciesEndpointsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetInboundNetworkDependenciesEndpointsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetInboundNetworkDependenciesEndpointsMockTests.testGetInboundNetworkDependenciesEndpoints -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetInboundNetworkDependenciesEndpointsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetInboundNetworkDependenciesEndpointsMockTests.testGetInboundNetworkDependenciesEndpoints -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10005,16 +10005,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebSiteInstanceStatusInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.WebSiteInstanceStatusInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WebSiteInstanceStatusInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.ProcessInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ProcessInfoInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.RequestsBasedTriggerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RequestsBasedTriggerTests
 [INFO] Running com.azure.resourcemanager.web.generated.GitHubActionCodeConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.GitHubActionCodeConfigurationTests
 [INFO] Running com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.021 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppWithResponseMockTests.testGetDeletedWebAppWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.GlobalsGetDeletedWebAppWithResponseMockTests.testGetDeletedWebAppWithResponse -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10040,8 +10040,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.RequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.RequestTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesMockTests.testListSiteAnalyses -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteAnalysesMockTests.testListSiteAnalyses -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10065,8 +10065,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationWithResponseMockTests.testGetNetworkTraceOperationWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetNetworkTraceOperationWithResponseMockTests.testGetNetworkTraceOperationWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10094,8 +10094,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SiteLimitsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteLimitsTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteWithResponseMockTests.testDetachUserProvidedFunctionAppFromStaticSiteWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesDetachUserProvidedFunctionAppFromStaticSiteWithResponseMockTests.testDetachUserProvidedFunctionAppFromStaticSiteWithResponse -- Time elapsed: 0.013 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10119,12 +10119,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppMinorVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WebAppMinorVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.WebAppMinorVersionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AzureBlobStorageHttpLogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AzureBlobStorageHttpLogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.AzureBlobStorageHttpLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithDetailsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithDetailsWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithDetailsWithResponseMockTests.testGetDatabaseConnectionWithDetailsWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithDetailsWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionWithDetailsWithResponseMockTests.testGetDatabaseConnectionWithDetailsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10175,10 +10175,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.FlowEndpointsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FlowEndpointsTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkerPoolResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkerPoolResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.WorkerPoolResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionsMockTests.testListStaticSiteBuildFunctions -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesListStaticSiteBuildFunctionsMockTests.testListStaticSiteBuildFunctions -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10202,9 +10202,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DetectorResponseCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.web.generated.DetectorResponseCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.DetectorResponseCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteAppSettingsWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteAppSettingsWithResponseMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteAppSettingsWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.StaticSitesCreateOrUpdateStaticSiteAppSettingsWithResponseMockTests.testCreateOrUpdateStaticSiteAppSettingsWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -10229,7 +10229,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesMockTests
 [ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDiagnosticCategoriesMockTests.testListSiteDiagnosticCategories -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -10281,12 +10281,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ArmIdWrapperTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.ArmIdWrapperTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ArmIdWrapperTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebJobInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.WebJobInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WebJobInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksMockTests.testGetFunctionAppStacks -- Time elapsed: 0.011 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetFunctionAppStacksMockTests.testGetFunctionAppStacks -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10310,12 +10310,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.EnabledConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.EnabledConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.EnabledConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.NonceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.NonceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.NonceTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteBuildMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteBuildMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteBuildMockTests.testRegisterUserProvidedFunctionAppWithStaticSiteBuild -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteBuildMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesRegisterUserProvidedFunctionAppWithStaticSiteBuildMockTests.testRegisterUserProvidedFunctionAppWithStaticSiteBuild -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10370,16 +10370,16 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.DetectorAbnormalTimePeriodTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.DetectorAbnormalTimePeriodTests
 [INFO] Running com.azure.resourcemanager.web.generated.FileSystemApplicationLogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.FileSystemApplicationLogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FileSystemApplicationLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserInvitationRequestResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserInvitationRequestResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserInvitationRequestResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.CustomHostnameSitesPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.CustomHostnameSitesPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.CustomHostnameSitesPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteZipDeploymentArmResourceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteZipDeploymentArmResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsMockTests.testGetDatabaseConnections -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetDatabaseConnectionsMockTests.testGetDatabaseConnections -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10403,14 +10403,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionArmResourceInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ConnStringInfoTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ConnStringInfoTests
 [INFO] Running com.azure.resourcemanager.web.generated.HostnameBindingCollectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.HostnameBindingCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsApplySlotConfigToProductionWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApplySlotConfigToProductionWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsApplySlotConfigToProductionWithResponseMockTests.testApplySlotConfigToProductionWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsApplySlotConfigToProductionWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsApplySlotConfigToProductionWithResponseMockTests.testApplySlotConfigToProductionWithResponse -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10434,8 +10434,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowVersionsListMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowVersionsListMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WorkflowVersionsListMockTests.testList -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowVersionsListMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WorkflowVersionsListMockTests.testList -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10459,7 +10459,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ProcessModuleInfoCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ProcessModuleInfoCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ProcessModuleInfoCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RemotePrivateEndpointConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebJobCollectionTests
@@ -10490,9 +10490,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.AddressResponsePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.AddressResponsePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AddressResponsePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.TopLevelDomainInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.TopLevelDomainInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.TopLevelDomainInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionsRuntimeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionsRuntimeTests
 [INFO] Running com.azure.resourcemanager.web.generated.MigrateMySqlStatusPropertiesTests
@@ -10500,8 +10500,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppStackInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WebAppStackInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoWithResponseMockTests.testGetInstanceInfoWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetInstanceInfoWithResponseMockTests.testGetInstanceInfoWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10531,14 +10531,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.IpAddressRangeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.IpAddressRangeTests
 [INFO] Running com.azure.resourcemanager.web.generated.DataTableResponseObjectTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.DataTableResponseObjectTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DataTableResponseObjectTests
 [INFO] Running com.azure.resourcemanager.web.generated.PremierAddOnPatchResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PremierAddOnPatchResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetPrivateLinkResourcesWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetPrivateLinkResourcesWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateLinkResourcesWithResponseMockTests.testGetPrivateLinkResourcesWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetPrivateLinkResourcesWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetPrivateLinkResourcesWithResponseMockTests.testGetPrivateLinkResourcesWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10562,18 +10562,18 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PrivateLinkResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PrivateLinkResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.HybridConnectionLimitsPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.HybridConnectionLimitsPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.web.generated.HybridConnectionLimitsPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticAnalysisPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.web.generated.DiagnosticAnalysisPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.EnvironmentVariableTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.EnvironmentVariableTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteUserInvitationRequestResourceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.StaticSiteUserInvitationRequestResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesWithResponseMockTests.testGetPrivateLinkResourcesWithResponse -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsGetPrivateLinkResourcesWithResponseMockTests.testGetPrivateLinkResourcesWithResponse -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10601,10 +10601,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.FunctionAppStackInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.FunctionAppStackInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.ResourceCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendForBuildWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendForBuildWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendForBuildWithResponseMockTests.testGetLinkedBackendForBuildWithResponse -- Time elapsed: 0.016 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendForBuildWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetLinkedBackendForBuildWithResponseMockTests.testGetLinkedBackendForBuildWithResponse -- Time elapsed: 0.018 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10630,12 +10630,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.HttpLogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.HttpLogsConfigTests
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceHealthMetadataCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadataCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.web.generated.ResourceHealthMetadataCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.BillingMeterCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.BillingMeterCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.BillingMeterCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetDiagnosticsItemWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetDiagnosticsItemWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetDiagnosticsItemWithResponseMockTests.testGetDiagnosticsItemWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetDiagnosticsItemWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsGetDiagnosticsItemWithResponseMockTests.testGetDiagnosticsItemWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10659,7 +10659,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggersListMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersListMockTests
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WorkflowTriggersListMockTests
 [ERROR] com.azure.resourcemanager.web.generated.WorkflowTriggersListMockTests.testList -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
@@ -10690,8 +10690,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSiteDatabaseConnectionConfigurationFileOverviewTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.StaticSiteDatabaseConnectionConfigurationFileOverviewTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsSlotMockTests.testListSiteDetectorsSlot -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DiagnosticsListSiteDetectorsSlotMockTests.testListSiteDetectorsSlot -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10717,8 +10717,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.VirtualApplicationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VirtualApplicationTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsSlotMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsSlotMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsSlotMockTests.testListSiteBackupsSlot -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsSlotMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsSlotMockTests.testListSiteBackupsSlot -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10748,13 +10748,13 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.ResourceReferenceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.ResourceReferenceTests
 [INFO] Running com.azure.resourcemanager.web.generated.MigrateMySqlRequestPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.MigrateMySqlRequestPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.MigrateMySqlRequestPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticCategoryInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DiagnosticCategoryInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.DiagnosticCategoryInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.LoginRoutesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.LoginRoutesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.LoginRoutesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowVersionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WorkflowVersionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowVersionInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowOutputParameterTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowOutputParameterTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsCreateOrUpdateOwnershipIdentifierWithResponseMockTests
@@ -10783,9 +10783,9 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.SiteLogsConfigInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SiteLogsConfigInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SiteLogsConfigInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkConnectionApprovalRequestResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PrivateLinkConnectionApprovalRequestResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.PrivateLinkConnectionApprovalRequestResourceTests
 [INFO] Running com.azure.resourcemanager.web.generated.AseRegionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.AseRegionInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.CsmOperationDescriptionPropertiesTests
@@ -10799,14 +10799,14 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.SampleUtteranceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SampleUtteranceTests
 [INFO] Running com.azure.resourcemanager.web.generated.SlotSwapStatusTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.SlotSwapStatusTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.SlotSwapStatusTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppInstanceStatusCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WebAppInstanceStatusCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.WebAppInstanceStatusCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.PrivateLinkResourcesWrapperInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.PrivateLinkResourcesWrapperInnerTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsApproveOrRejectPrivateEndpointConnectionMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsApproveOrRejectPrivateEndpointConnectionMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsApproveOrRejectPrivateEndpointConnectionMockTests.testApproveOrRejectPrivateEndpointConnection -- Time elapsed: 0.011 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10830,7 +10830,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.VnetGatewayPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.VnetGatewayPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetGatewayPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificatesDeleteByResourceGroupWithResponseMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificatesDeleteByResourceGroupWithResponseMockTests
 [ERROR] com.azure.resourcemanager.web.generated.CertificatesDeleteByResourceGroupWithResponseMockTests.testDeleteWithResponse -- Time elapsed: 0.009 s <<< ERROR!
@@ -10857,8 +10857,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksMockTests.testGetWebAppStacks -- Time elapsed: 0.009 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ProvidersGetWebAppStacksMockTests.testGetWebAppStacks -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10886,8 +10886,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] Running com.azure.resourcemanager.web.generated.WorkflowTriggerListCallbackUrlQueriesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.WorkflowTriggerListCallbackUrlQueriesTests
 [INFO] Running com.azure.resourcemanager.web.generated.DomainsCheckAvailabilityWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsCheckAvailabilityWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.DomainsCheckAvailabilityWithResponseMockTests.testCheckAvailabilityWithResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.DomainsCheckAvailabilityWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.DomainsCheckAvailabilityWithResponseMockTests.testCheckAvailabilityWithResponse -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10911,12 +10911,12 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.VnetParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.VnetParametersTests
 [INFO] Running com.azure.resourcemanager.web.generated.IdentifierCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.IdentifierCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.IdentifierCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRoleMetricDefinitionsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRoleMetricDefinitionsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRoleMetricDefinitionsMockTests.testListMultiRoleMetricDefinitions -- Time elapsed: 0.006 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRoleMetricDefinitionsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListMultiRoleMetricDefinitionsMockTests.testListMultiRoleMetricDefinitions -- Time elapsed: 0.007 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10941,7 +10941,7 @@ java.lang.IllegalArgumentException: code size limit exceeded
 
 [INFO] Running com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListAppServicePlansMockTests
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListAppServicePlansMockTests
-[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListAppServicePlansMockTests.testListAppServicePlans -- Time elapsed: 0.005 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.web.generated.AppServiceEnvironmentsListAppServicePlansMockTests.testListAppServicePlans -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -10992,8 +10992,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceWithResponseMockTests.testStopNetworkTraceWithResponse -- Time elapsed: 0.008 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsStopNetworkTraceWithResponseMockTests.testStopNetworkTraceWithResponse -- Time elapsed: 0.006 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -11017,10 +11017,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.VnetParametersPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.VnetParametersPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.VnetParametersPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsMockTests.testListSiteBackups -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.WebAppsListSiteBackupsMockTests.testListSiteBackups -- Time elapsed: 0.008 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -11044,10 +11044,10 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployCoreTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.MSDeployCoreTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.MSDeployCoreTests
 [INFO] Running com.azure.resourcemanager.web.generated.ProvidersListOperationsMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersListOperationsMockTests
-[ERROR] com.azure.resourcemanager.web.generated.ProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.ProvidersListOperationsMockTests
+[ERROR] com.azure.resourcemanager.web.generated.ProvidersListOperationsMockTests.testListOperations -- Time elapsed: 0.010 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -11071,8 +11071,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildWithResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildWithResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildWithResponseMockTests.testGetStaticSiteBuildWithResponse -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildWithResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.StaticSitesGetStaticSiteBuildWithResponseMockTests.testGetStaticSiteBuildWithResponse -- Time elapsed: 0.009 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -11096,22 +11096,22 @@ java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.web.generated.OpenAuthenticationAccessPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.OpenAuthenticationAccessPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.OpenAuthenticationAccessPolicyTests
 [INFO] Running com.azure.resourcemanager.web.generated.GeoRegionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.GeoRegionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.web.generated.GeoRegionPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.MSDeployPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.MSDeployPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.OpenIdConnectLoginTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.OpenIdConnectLoginTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.OpenIdConnectLoginTests
 [INFO] Running com.azure.resourcemanager.web.generated.CsmUsageQuotaCollectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.CsmUsageQuotaCollectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.web.generated.CsmUsageQuotaCollectionTests
 [INFO] Running com.azure.resourcemanager.web.generated.DiagnosticMetricSampleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.DiagnosticMetricSampleTests
 [INFO] Running com.azure.resourcemanager.web.generated.RelayServiceConnectionEntityPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.web.generated.RelayServiceConnectionEntityPropertiesTests
 [INFO] Running com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsListAppServiceCertificateOrderDetectorResponseMockTests
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsListAppServiceCertificateOrderDetectorResponseMockTests
-[ERROR] com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsListAppServiceCertificateOrderDetectorResponseMockTests.testListAppServiceCertificateOrderDetectorResponse -- Time elapsed: 0.010 s <<< ERROR!
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsListAppServiceCertificateOrderDetectorResponseMockTests
+[ERROR] com.azure.resourcemanager.web.generated.CertificateOrdersDiagnosticsListAppServiceCertificateOrderDetectorResponseMockTests.testListAppServiceCertificateOrderDetectorResponse -- Time elapsed: 0.012 s <<< ERROR!
 java.lang.IllegalArgumentException: code size limit exceeded
 	at java.base/java.lang.reflect.ProxyGenerator.generateStaticInitializer(ProxyGenerator.java:1262)
 	at java.base/java.lang.reflect.ProxyGenerator.generateClassFile(ProxyGenerator.java:485)
@@ -11367,8 +11367,8 @@ java.lang.IllegalArgumentException: code size limit exceeded
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  25.125 s
-[INFO] Finished at: 2025-04-18T20:42:36Z
+[INFO] Total time:  26.411 s
+[INFO] Finished at: 2025-04-19T20:39:26Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-web: 
 [ERROR] 
