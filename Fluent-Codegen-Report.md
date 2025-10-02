@@ -1,8 +1,8 @@
-Generated at 2025-10-01T19:21:17.415732
+Generated at 2025-10-02T19:23:02.162459
 
-## Success (162)
+## Success (161)
 <details>
-<summary>RP count: 162</summary>
+<summary>RP count: 161</summary>
 
 - EnterpriseKnowledgeGraph
 - agricultureplatform
@@ -104,7 +104,6 @@ Generated at 2025-10-01T19:21:17.415732
 - mission
 - mixedreality
 - mobilenetwork
-- monitor
 - mysqldiscovery
 - netapp
 - networkcloud
@@ -218,35 +217,35 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.258 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.293 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationVersionLifecycleConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.604 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.652 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpamOperatingRegionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IpamOperatingRegionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginCustomHeaderTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OriginCustomHeaderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerNotebookInstanceSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerNotebookInstanceSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerNotebookInstanceSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.MetricTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.MetricTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EventBridgeConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeleteMarkerReplicationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DeleteMarkerReplicationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DeleteMarkerReplicationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordSetFailoverEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CpuOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CpuOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EstablishedMultiRegionAccessPointPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EstablishedMultiRegionAccessPointPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EstablishedMultiRegionAccessPointPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StorageClassAnalysisTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StorageClassAnalysisTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiTypeEnumValueTests
@@ -256,207 +255,207 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.FilterGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcrRepositoryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LastRunErrorStatusCodeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LastRunErrorStatusCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmInstanceInformationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceCountRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceCountRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricStatTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MetricStatTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsDaxClusterPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.AwsDaxClusterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.JobStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.JobStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ReferenceSetsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBTableTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBTableTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBTableTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SummaryStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SummaryStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SummaryStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TaskDefinitionPlacementConstraintTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TaskDefinitionPlacementConstraintTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.TaskDefinitionPlacementConstraintTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.FirewallPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectFileSystemLocationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFileSystemLocationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFileSystemLocationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DestinationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceVersionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceRegistryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceRegistryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MutualAuthenticationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MutualAuthenticationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MutualAuthenticationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OffPeakWindowOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AmdSevSnpSpecificationEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AmdSevSnpSpecificationEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsFileSystemTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EfsFileSystemTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ObjectLockRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SseDescriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProcessorFeatureAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArchitectureValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ArchitectureValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ArchitectureValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsRdsDBSnapshotAttributesResultPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRdsDBSnapshotAttributesResultPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VolumeTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VolumeTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VolumeTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.OperationPreferencesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationPreferenceEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstancesDistributionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstancesDistributionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ImageStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScalingConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RenewalEligibilityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KubernetesNetworkConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.KubernetesNetworkConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GeoProximityLocationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.GeoProximityLocationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceCollectionTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VpcTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaAuthorizerConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaAuthorizerConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaAuthorizerConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkBandwidthGbpsRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InputFormatOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ContinuousBackupsStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UserPausedDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.UserPausedDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.UserPausedDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcsClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.VpcDerivedInfoTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlatformTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlatformTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SseStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.BackupPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulEngineOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulEngineOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContainerDependencyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContainerDependencyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ContainerDependencyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeviceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryMiBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AliasTargetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AliasTargetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CorsConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CorsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamMfaDevicePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcmCertificateSummaryTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AcmCertificateSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.TcpFlagFieldTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginGroupMemberTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginGroupMemberTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationTimeValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationTimeValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MaximumExecutionFrequencyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecorderStatusEnumValueTests
@@ -464,33 +463,33 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MethodSettingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MethodSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GeoRestrictionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.GeoRestrictionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkInterfaceStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DataResourceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DataResourceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AttributeDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionDefinitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeOverrideTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthenticationTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AuthenticationTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeadLetterConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeadLetterConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeadLetterConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionDefinitionAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ActionDefinitionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdUdpSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdUdpSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.FilterTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FilterTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6PrefixTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6PrefixTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OptionSettingTests
@@ -502,13 +501,13 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkAclTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MonitoringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoadBalancerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticGpuAssociationTests
@@ -516,15 +515,15 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TransitionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TransitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DomainEndpointOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceSoftwareOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceSoftwareOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceSoftwareOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnclaveOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnclaveOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScanStatusEnumValueTests
@@ -542,65 +541,65 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LinuxParametersTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LinuxParametersTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationSpecificationResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProposedMultiRegionAccessPointPolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProposedMultiRegionAccessPointPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogPublishingOptionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogPublishingOptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DefaultActionEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DefaultActionEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3AccessPointPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3AccessPointPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3AccessPointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingFrequencyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingFrequencyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingFrequencyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.EnhancedMetricsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.FilterAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.FilterAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetDescriptionAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetDescriptionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubscriptionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SubscriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummariesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudTrailTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CloudTrailTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudTrailTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventCodeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EventCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TotalLocalStorageGBRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TotalLocalStorageGBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortMappingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.PortMappingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PortMappingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RepoUpgradeOnBootEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AddOnTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AddOnTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AddOnTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ModifyingPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoTuneOptionsOutputTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AutoTuneOptionsOutputTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AutoTuneOptionsOutputTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GroupIdentifierTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.GroupIdentifierTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GroupIdentifierTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GrantTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.GrantTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LocationTests
@@ -610,11 +609,11 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2InstanceStatusTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2InstanceStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceSpecTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceSpecTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceSpecTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiIntrospectionConfigEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiIntrospectionConfigEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiIntrospectionConfigEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessRulesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessRulesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationInnerTests
@@ -626,26 +625,26 @@ Generated at 2025-10-01T19:21:17.415732
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OffPeakWindowTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OffPeakWindowTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupReferenceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupReferenceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupReferenceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamGroupPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamGroupPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamGroupPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostEntryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HostEntryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated3Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
-[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
-[ERROR] com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests.testDeserialize -- Time elapsed: 0.006 s <<< FAILURE!
+[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.032 s <<< FAILURE! -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests
+[ERROR] com.azure.resourcemanager.awsconnector.generated.ApiGatewayRestApiTagsUpdateTests.testDeserialize -- Time elapsed: 0.028 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <eo>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -659,101 +658,101 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesAuditLogsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PortTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PortTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VCpuCountRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.VCpuCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResolverLevelMetricsBehaviorEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ResolverLevelMetricsBehaviorEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResolverLevelMetricsBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PingStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PingStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectArtifactsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LifecyclePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeviceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BatchReportModeTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BatchReportModeTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.BatchReportModeTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorTotalMemoryMiBRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SoftwareUpdateOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EventSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrivateIpAddressSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateIpAddressSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6PrefixSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostedZoneConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostedZoneConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProductCodeValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProductCodeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpamTierEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpamTierEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IpamTierEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesCreateOrUpdateMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OwnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OwnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticLoadBalancingv2TargetHealthDescriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccessLogSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRequirementTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRequirementTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRequirementTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketDefinitionForJobTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketDefinitionForJobTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketDefinitionForJobTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBSnapshotAttributeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBSnapshotAttributeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnFeatureAdditionalConfigurationTests
@@ -761,53 +760,53 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InferenceAcceleratorTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InferenceAcceleratorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.UpdateConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StorageTierEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StorageTierEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.StorageTierEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated2Tests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DimensionAutoGenerated2Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapshotOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AuthTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OidcTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OidcTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SeveritySummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SeveritySummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticInferenceAcceleratorAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenanceOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WindowStartTimeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WindowStartTimeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSnsSubscriptionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSnsSubscriptionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBInstanceRoleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DBInstanceRoleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBInstanceRoleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NodeToNodeEncryptionOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NodeToNodeEncryptionOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsWafWebAclSummaryPropertiesTests
@@ -815,159 +814,159 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MatchAttributesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.MatchAttributesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MixedInstancesPolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.MixedInstancesPolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataTagsStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookBuildTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookBuildTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookBuildTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.UserIdGroupPairTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataProtocolStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataProtocolStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectVisibilityTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArchiveRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OperationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceSeverityEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceSeverityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactNamespaceEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEc2AccountAttributePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2AccountAttributePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainProcessingStatusTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DomainProcessingStatusTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DomainProcessingStatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationsListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuntimeManagementConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimeManagementConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimeManagementConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterIssueCodeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterIssueCodeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2RouteTableListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UlimitTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.UlimitTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.UlimitTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FirelensConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.FirelensConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.FirelensConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DatabaseMigrationServiceReplicationInstanceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DatabaseMigrationServiceReplicationInstanceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DatabaseMigrationServiceReplicationInstanceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AvailabilityZoneTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.CustomOriginConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.BucketOwnerAccessEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DataSourceLevelMetricsBehaviorEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DataSourceLevelMetricsBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetGroupTupleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupTupleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HeaderTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.HeaderTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HeaderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationLevelMetricsConfigEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OperationLevelMetricsConfigEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OperationLevelMetricsConfigEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VpcConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CoordinatesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnMalwareProtectionConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CfnMalwareProtectionConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnMalwareProtectionConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2KeyPairTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2KeyPairTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2KeyPairTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionTransitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsRoute53DomainsDomainSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceBootModeValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBootModeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VersioningConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ForwardConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ForwardConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ForwardConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapshotStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SnapshotStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamAccessKeyLastUsedPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AddressTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KmsAliasTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KmsAliasTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KmsAliasTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VolumeFromTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VolumeFromTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsCreateOrReplaceMockTests
@@ -975,7 +974,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamInstanceProfilePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamInstanceProfilePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementConstraintTests
@@ -983,51 +982,51 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsCodeBuildSourceCredentialsInfoPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsCodeBuildSourceCredentialsInfoPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBInstanceTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBInstanceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateOverridesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceRecordTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceRecordTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.ChangeProgressDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EmrClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PublicAccessBlockConfigurationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanningConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributeTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceRoleTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceRoleTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceRoleTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamServerCertificateTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamServerCertificateTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamServerCertificateTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NotebookInstanceStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NotebookInstanceStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.NotebookInstanceStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectClientAliasTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectClientAliasTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ServerTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SamlIdpTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SamlIdpTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyPropertiesTests
@@ -1039,43 +1038,43 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubnetMappingAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetMappingAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginGroupMembersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OriginGroupMembersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OriginGroupMembersTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HypervisorTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationResourceLifecycleConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComputeTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ComputeTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ComputeTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetDescriptionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetDescriptionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetDescriptionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectSourceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementGroupConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAttachmentEnaSrdSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScaleDownBehaviorEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ScaleDownBehaviorEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ScaleDownBehaviorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SqsQueueTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SqsQueueTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SqsQueueTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MacieAllowListTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.RedshiftClusterParameterGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GitSubmodulesConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GitSubmodulesConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FieldLogLevelEnumValueTests
@@ -1083,11 +1082,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBClusterTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBClusterTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SourceSelectionCriteriaTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SecurityGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatePropertiesTests
@@ -1095,25 +1094,25 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionAssociationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Cfns3LogsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AnomalyDetectionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyDetectionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatelessRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StatelessRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccessAnalyzerTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ViewerCertificateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ViewerCertificateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ViewerCertificateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterSettingsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ObjectLockConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsClusterListResultTests
@@ -1123,33 +1122,33 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ExportSourceTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ExportSourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPasswordPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.StatusTypeEnumValueAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetGroupStickinessConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetGroupStickinessConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigStatusTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DomainTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProvisionedThroughputTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProvisionedThroughputTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.RdsEventSubscriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityReservationTargetResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityReservationTargetResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourceTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactsTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactsTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamRoleTagsUpdateTests
@@ -1163,11 +1162,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomActionAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CustomActionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileAutoGeneratedInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InventoryConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VpcConfigResponseTests
@@ -1175,45 +1174,45 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsServiceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentTargetsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentTargetsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WafWebAclSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFiltersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CustomActionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CustomActionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TenancyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.TenancyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TenancyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMaintenancePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccessControlTranslationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EbsOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EbsOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EbsOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderTagsUpdateTests
@@ -1221,45 +1220,45 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ArtifactPackagingEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ArtifactPackagingEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceBlockDeviceMappingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceBlockDeviceMappingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EbsInstanceBlockDeviceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EbsInstanceBlockDeviceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KernelCapabilitiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KernelCapabilitiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationPendingModifiedValuesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationPendingModifiedValuesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LegacyS3OriginTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LegacyS3OriginTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LegacyS3OriginTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TimeToLiveSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcEndpointTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ScalingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanStatusTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanStatusTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicationSubnetGroupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallRuleGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPolicyInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpRangeTests
@@ -1271,23 +1270,23 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProxyConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProxyConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ActionConditionModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3KeyFilterTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3KeyFilterTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AccelerateConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAttachmentTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceAttachmentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.ImageConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KeyAlgorithmEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KeyAlgorithmEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AddressListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv4PrefixTests
@@ -1297,81 +1296,81 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MetricDataQueryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailInstanceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GranteeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GranteeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.GranteeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DBClusterRoleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DBClusterRoleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleGroupOverrideTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BatchRestrictionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BatchRestrictionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.GuardDutyDetectorTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.WebhookFilterTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InsightSelectorTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InsightSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerSecretTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataEndpointStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated2Tests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated2Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated2Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ContributorInsightsSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CfnScanEc2InstanceWithFindingsConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchLogsConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchLogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InitiatedByEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClustersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClustersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ResourcePolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ResourcePolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3ControlMultiRegionAccessPointPolicyDocumentTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CsvTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CsvTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CsvTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapStartResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.HealthCheckTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.GraphQLApiVisibilityEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiVisibilityEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.GraphQLApiVisibilityEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SnapshotTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SnapshotTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BuildStatusConfigTests
@@ -1385,49 +1384,49 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogSetupTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogSetupTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ServerlessV2ScalingConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CredentialProviderTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsExportTaskTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PartitionedPrefixTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PartitionedPrefixTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DaxClusterInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DaxClusterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplatesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Macie2JobSummaryTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ColdStorageOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateDetailsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SubnetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SubnetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentControllerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentControllerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentControllerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.FunctionAssociationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnershipControlsRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ExclusionByResourceTypesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ExclusionByResourceTypesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TracingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TracingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TracingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LegacyCustomOriginTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LegacyCustomOriginTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.VirtualizationTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PolicyTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2IpamListResultTests
@@ -1441,25 +1440,25 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OriginAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HibernationOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.HibernationOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.HibernationOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv6RangeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyMetadataTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyMetadataTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyMetadataTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DockerVolumeConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsTopicTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsTopicTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3OriginConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.S3OriginConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummariesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchPartitionInstanceTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchPartitionInstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoTuneStateEnumValueTests
@@ -1471,177 +1470,177 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentCircuitBreakerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentCircuitBreakerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLambdaFunctionCodeLocationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLambdaFunctionCodeLocationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLambdaFunctionCodeLocationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthenticationModeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AuthenticationModeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApplicationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApplicationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDbSnapshotAttributesResultsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdvancedEventSelectorTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedEventSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuntimePlatformTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PolicyAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3BucketPolicyPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3BucketPolicyPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3BucketPolicyPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.NotificationConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PermissionEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PermissionEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PermissionEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccountAttributeValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AccountAttributeValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfosCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CanarySettingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CanarySettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RRTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RRTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SystemControlTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SystemControlTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SystemControlTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FieldToMatchTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FieldToMatchTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnapStartTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SnapStartTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionExpirationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NoncurrentVersionExpirationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstancePrivateIpAddressTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstancePrivateIpAddressTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstancePrivateIpAddressTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigChangeStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageScanFindingsSummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageScanFindingsSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParameterListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParameterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AddressTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEcrImageDetailPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnFeatureConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CfnFeatureConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnFeatureConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDeviceInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnDataSourceConfigurationsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnDataSourceConfigurationsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoverySpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoverySpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoverySpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.IamAccessKeyLastUsedListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsOrganizationsOrganizationPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsOrganizationsOrganizationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.CloudWatchAlarmTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkApplicationPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OperationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OperationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PortSetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusNameEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.StatusNameEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.StatusNameEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NonCompliantSummaryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.NonCompliantSummaryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NonCompliantSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkEnvironmentTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ControlPlanePlacementResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ControlPlanePlacementResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ControlPlanePlacementResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublishMetricActionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectBuildBatchConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectBuildBatchConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated3Tests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated3Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointAutoGenerated3Tests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AnomalyResultEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyResultEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AnomalyResultEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceIpv6AddressAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SourceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildProjectTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceRequirementsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceRequirementsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LaunchTemplateSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LabelNameConditionModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LabelNameConditionModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LabelNameConditionModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectFleetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StreamSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StreamSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlatformValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.PlatformValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.PlatformValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ImagePullCredentialsTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsMetricFilterInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PropertyValueTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PropertyValueTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PropertyValueTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FilterRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.FilterRuleTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectTlsCertificateAuthorityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectTlsCertificateAuthorityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectTlsCertificateAuthorityTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFormationStackSetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetObjectKeyFormatTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdvancedFieldSelectorTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AdvancedFieldSelectorTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceConfigurationTests
@@ -1653,45 +1652,45 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TmpfsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TmpfsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EnvironmentVariableTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SecretTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecretTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2LoadBalancerListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DestinationOptionsModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationOptionsModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DestinationOptionsModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SourceAuthTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SourceAuthTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecurityGroupMembershipTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StopEc2InstanceOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StopEc2InstanceOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.UserPoolConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.UserPoolConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.UserPoolConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SubnetTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2TargetGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsSsmParameterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmParameterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsSsmParameterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AcceleratorCountRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementGroupStrategyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HttpTokensStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.HttpTokensStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AbortIncompleteMultipartUploadTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AbortIncompleteMultipartUploadTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RuleDefinitionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ipv4PrefixSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv4PrefixSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ipv4PrefixSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedshiftClusterTagsUpdateTests
@@ -1703,37 +1702,37 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoScalingGroupTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2VpcPeeringConnectionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2ImageTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2ImageTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2ImageTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFilterListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SimpleCriterionKeyForJobEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SimpleCriterionKeyForJobEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceStatusDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceStatusDetailsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AuthorizationConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AuthorizationConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.EcsServiceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingV2ListenersListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfilePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Wafv2LoggingConfigurationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KinesisStreamSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.KinesisStreamSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.KinesisStreamSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.JobComparatorEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.JobComparatorEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.JobComparatorEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HardwareTests
@@ -1741,27 +1740,27 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AwsVpcConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ParameterAutoGeneratedTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ParameterAutoGeneratedTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.ParameterAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpAddressTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpAddressTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CookiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CookiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.CookiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkApplicationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.HostnameTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.HostnameTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.HostnameTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SsmResourceComplianceSummaryItemsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2IpamTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2IpamTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2IpamTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CacheTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesListByResourceGroupMockTests
@@ -1771,33 +1770,33 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TierAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TierAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TpmSupportValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RedirectAllRequestsToTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RedirectAllRequestsToTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3LogsConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3LogsConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.S3LogsConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessControlPoliciesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TlsSecurityPolicyEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TlsSecurityPolicyEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.TlsSecurityPolicyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsIamPolicyVersionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsIamPolicyVersionPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TieringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TieringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TieringTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.JobTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.JobTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ComplianceExecutionSummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ComplianceExecutionSummaryTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpSetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MitigationInEffectEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.MitigationInEffectEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MitigationInEffectEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsS3AccessControlPolicyPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsS3AccessControlPolicyPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OutpostConfigResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OutpostConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TimeoutConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.TimeoutConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TimeoutConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PointInTimeRecoveryDescriptionTests
@@ -1821,13 +1820,13 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpamStateEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpamStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatusCodesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.StatusCodesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatusCodesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ServiceConnectDefaultsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpSetReferenceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetReferenceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpSetReferenceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DiskTests
@@ -1839,11 +1838,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SecretsManagerResourcePolicyTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SecretsManagerResourcePolicyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EcrImageDetailPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SingleHeaderModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2NetworkInterfaceTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPolicyInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTagsUpdateTests
@@ -1853,9 +1852,9 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecordersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingStrategyTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AutoDeploymentTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KeyValuePairTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KeyValuePairTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementStrategyTests
@@ -1869,93 +1868,93 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CognitoUserPoolConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CognitoUserPoolConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AutoSnapshotAddOnTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AttachmentStatusEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AttachmentStatusEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s -- in com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLogsLogStreamPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsLogStreamPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkFirewallPolicyListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.QueryLoggingConfigTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.QueryLoggingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AwsLogsSubscriptionFilterPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SageMakerAppTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SageMakerAppTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConditionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConditionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.awsconnector.generated.ConditionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MonitoringStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.MonitoringStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReplicaModificationsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReplicaModificationsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AccessConfigResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.AccessConfigResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AccessConfigResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53ResourceRecordSetTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53ResourceRecordSetTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.LambdaFunctionCodeLocationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterEndpointEncryptionTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterEndpointEncryptionTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.SnsSubscriptionsCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigurationOptionSettingTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigurationOptionSettingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchDomainStatusTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchDomainStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDBContinuousBackupsDescriptionTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImageTypeValuesEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ImageTypeValuesEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticLoadBalancingv2TargetHealthDescriptionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemProtectionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.Route53HostedZoneListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmInstanceInformationListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MetricsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.MetricsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.awsconnector.generated.CloudFrontDistributionListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CapacityProviderStrategyItemTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CapacityProviderStrategyItemTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CfnKubernetesConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CfnKubernetesConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DefaultRetentionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.DefaultRetentionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DefaultRetentionTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEfsMountTargetPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEfsMountTargetPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3AccessPointPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.S3AccessPointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LifecycleHookSpecificationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LifecycleHookSpecificationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApisGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2SubnetListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2SubnetListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EphemeralStorageTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.EphemeralStorageTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.KmsKeyTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotAttributesResultListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PlacementTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.PlacementTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NetworkingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.NetworkingTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsLogStreamsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RdsDBSnapshotTagsUpdateTests
@@ -1963,9 +1962,9 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ReadEndpointTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ReadEndpointTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RecordingModeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RecordingModeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleVariablesModelTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesModelTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesModelTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigSnapshotDeliveryPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigSnapshotDeliveryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.NodeTests
@@ -1973,13 +1972,13 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamPolicyVersionsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.RulesSourceListTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2FlowLogListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseKmsEncryptedObjectsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.SseKmsEncryptedObjectsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SseKmsEncryptedObjectsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAutoRecoveryStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAutoRecoveryStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceAutoRecoveryStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupsGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ImdsSupportValuesEnumValueTests
@@ -2001,15 +2000,15 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceNetworkInterfaceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamRoleListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in com.azure.resourcemanager.awsconnector.generated.IamRoleListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.IamRoleListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ProjectCacheTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ProjectCacheTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.RuleVariablesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.RuleVariablesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ActiveModelTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AppSyncGraphqlApiTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MountPointTests
@@ -2017,15 +2016,15 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SseTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.SseTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceMetadataOptionsStateEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AdditionalAuthenticationProviderTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsAccountTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.Route53DomainsDomainSummaryPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LogsSubscriptionFiltersCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatefulRuleOptionsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatefulRuleOptionsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EcsTaskDefinitionTagsUpdateTests
@@ -2033,75 +2032,75 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamInstanceProfileTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ApiGatewayStageTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IpFamilyEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IpFamilyEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.Ec2AccountAttributesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PublishMetricActionAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PublishMetricActionAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.DynamoDbContinuousBackupsDescriptionsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConfigServiceConfigurationRecorderStatusTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkConfigurationTemplatePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkConfigurationTemplatePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsElasticBeanstalkConfigurationTemplatePropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.MemoryGiBPerVCpuRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.MemoryGiBPerVCpuRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.OrganizationsOrganizationsListMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.DeploymentConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.DeploymentConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.BaselineEbsBandwidthMbpsRequestTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.BaselineEbsBandwidthMbpsRequestTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LoggingFilterModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingFilterModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LoggingFilterModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamVirtualMfaDeviceListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.CodeBuildSourceCredentialsInfoInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrefixListIdTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PrefixListIdTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PrefixListIdTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EfsMountTargetInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EfsMountTargetInnerTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LightsailBucketListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.awsconnector.generated.LightsailBucketListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ConnectionTrackingSpecificationResponseTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateTagsUpdateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.ElasticBeanstalkConfigurationTemplateTagsUpdateTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListByResourceGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.awsconnector.generated.IamMfaDevicesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.CertificateTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PrivateDnsNameOptionsOnLaunchModelPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.SsmParametersGetByResourceGroupWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.SsmParametersGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.IamGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.IamGroupListResultTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.FileSystemTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.ClusterTimelineTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.ClusterTimelineTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceLifecycleTypeEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.awsconnector.generated.InstanceLifecycleTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.AwsEc2VpcEndpointPropertiesTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.EndpointAutoGeneratedTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.EndpointAutoGeneratedTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenSearchWarmPartitionInstanceTypeEnumValueTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchWarmPartitionInstanceTypeEnumValueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenSearchWarmPartitionInstanceTypeEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OpenIdConnectConfigTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesCreateOrReplaceMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.S3BucketPoliciesCreateOrReplaceMockTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.PortRangeTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.PortRangeTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.PortRangeTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.StatelessRuleGroupReferenceTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.StatelessRuleGroupReferenceTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.InstanceAggregatedAssociationOverviewTests
@@ -2109,11 +2108,11 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.TargetHealthReasonEnumValueTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.TargetHealthReasonEnumValueTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OwnershipControlsTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.LicenseConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.LicenseConfigurationTests
 [INFO] Running com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.azure.resourcemanager.awsconnector.generated.OriginShieldTests
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -2125,8 +2124,8 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  29.396 s
-[INFO] Finished at: 2025-10-01T18:13:03Z
+[INFO] Total time:  28.893 s
+[INFO] Finished at: 2025-10-02T18:14:08Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-awsconnector: There are test failures.
 [ERROR] 
@@ -2188,164 +2187,164 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.281 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.271 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsAddDatabasesWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.282 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsAddDatabasesWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.280 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsAddDatabasesWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsRemoveDatabasesWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsRemoveDatabasesWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsRemoveDatabasesWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupCertificateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupCertificateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupCertificateConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.BackgroundJobTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.azurearcdata.generated.BackgroundJobTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.BackgroundJobTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceRunMigrationAssessmentResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceRunMigrationAssessmentResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceRunMigrationAssessmentResponseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.PostgresInstanceSkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.PostgresInstanceSkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.PostgresInstanceSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuCategoryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuCategoryTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateAvailabilityGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateAvailabilityGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateAvailabilityGroupMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateDistributedAvailabilityGroupMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateDistributedAvailabilityGroupMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupListResultTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuVirtualMachineSizeTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuVirtualMachineSizeTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesDeleteByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesDeleteByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesDeleteByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesDatabaseOptionsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesDatabaseOptionsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesDatabaseOptionsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.CronTriggerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.CronTriggerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorStatusTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorStatusTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorStatusTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetJobsStatusWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetJobsStatusWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetJobsStatusWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusRequestTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryColumnTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryColumnTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupIpV4AddressesAndMasksPropertiesItemTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupIpV4AddressesAndMasksPropertiesItemTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverMiLinkResourceIdTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverMiLinkResourceIdTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverMiLinkResourceIdTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.BackupPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.BackupPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.BackupPolicyTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.MonitoringTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.MonitoringTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.MonitoringTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesCreateWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesCreateWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesCreateWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceBpaResponseTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceBpaResponseTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceBpaResponseTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseUpdateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.OperationDisplayTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationDisplayTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationDisplayTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AuthenticationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.AuthenticationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.AuthenticationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverClusterTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverClusterTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverClusterTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DatabasesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.DatabasesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuCategoryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuCategoryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlDatabaseTargetSkuCategoryTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunManagedInstanceLinkAssessmentMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunManagedInstanceLinkAssessmentMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunManagedInstanceLinkAssessmentMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupStateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupStateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstancesDeleteMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstancesDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ServerAssessmentsItemTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ServerAssessmentsItemTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobsStatusResponseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsFailoverWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsFailoverWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupInfoTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupInfoTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourceInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.MiLinkCreateUpdateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.MiLinkCreateUpdateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.MiLinkCreateUpdateConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseListResultTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.BestPracticesAssessmentTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.BestPracticesAssessmentTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.BestPracticesAssessmentTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.OperationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsCreateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsCreateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsCreateMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.OperationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.DistributedAvailabilityGroupCreateUpdateAvailabilityGroupConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobStatusTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobStatusTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceJobStatusTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ServerAssessmentsPropertiesItemsItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ServerAssessmentsPropertiesItemsItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.ServerAssessmentsPropertiesItemsItemTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryResponseTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryResponseTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DataControllersDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.DataControllersDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.DataControllersDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupRetrievalFiltersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupRetrievalFiltersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupRetrievalFiltersTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupReplicaResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupReplicaResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupReplicaResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsFailoverMiLinkMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsFailoverMiLinkMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsMonthlyCostTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsMonthlyCostTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsMonthlyCostTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupCreateUpdateReplicaConfigurationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupCreateUpdateReplicaConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DatabaseAssessmentsItemTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.DatabaseAssessmentsItemTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SequencerActionTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SequencerActionTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceUpdateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceRunBestPracticesAssessmentResponseInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceRunBestPracticesAssessmentResponseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourceInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ExtendedLocationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.ExtendedLocationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.ExtendedLocationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetAllAvailabilityGroupsMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetAllAvailabilityGroupsMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesGetAllAvailabilityGroupsMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateManagedInstanceLinkMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateManagedInstanceLinkMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateManagedInstanceLinkMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingOptionsTests
 [ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingOptionsTests
-[ERROR] com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingOptionsTests.testDeserialize -- Time elapsed: 0.011 s <<< FAILURE!
+[ERROR] com.azure.resourcemanager.azurearcdata.generated.K8SSchedulingOptionsTests.testDeserialize -- Time elapsed: 0.010 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <bonqvpkvlrxnjeas>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -2359,135 +2358,135 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceTelemetryRequestTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDnsDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDnsDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDnsDetailsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.UploadWatermarkTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.UploadWatermarkTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.UploadWatermarkTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceSkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceSkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlManagedInstanceSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlManagedInstanceTargetSkuCategoryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlManagedInstanceTargetSkuCategoryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlManagedInstanceTargetSkuCategoryTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentResponseInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentResponseInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentResponseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.CommonSkuTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.CommonSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseUpdateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupUpdateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupUpdateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupUpdateTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SResourceRequirementsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SResourceRequirementsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SResourceRequirementsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ImpactedObjectsSuitabilitySummaryTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ImpactedObjectsSuitabilitySummaryTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.CostTypeValuesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.CostTypeValuesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.CostTypeValuesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesDeleteByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesDeleteByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesDeleteByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SActiveDirectoryConnectorTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SActiveDirectoryConnectorTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SActiveDirectoryConnectorTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseUpdatePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicenseUpdatePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllersTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsListMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ImpactedObjectsInfoTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.ImpactedObjectsInfoTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdatePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdatePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseUpdatePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.MigrationAssessmentSettingsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.MigrationAssessmentSettingsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.MigrationAssessmentSettingsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupSpecTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupSpecTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsDetailViewWithResponseMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsDetailViewWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ArcSqlServerAvailabilityGroupListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.ArcSqlServerAvailabilityGroupListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.ArcSqlServerAvailabilityGroupListResultTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ScheduleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ScheduleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.ScheduleTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ClientConnectionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.ClientConnectionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ClientConnectionTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.OperationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlManagedInstanceTargetSkuTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlManagedInstanceTargetSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesDeleteMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupCreateUpdateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupCreateUpdateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupCreateUpdateConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationResultsAzureSqlVirtualMachineTargetSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.HostIpAddressInformationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.HostIpAddressInformationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.HostIpAddressInformationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupStaticIpListenerPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupStaticIpListenerPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupStaticIpListenerPropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorSpecTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorSpecTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorSpecTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesReplicasTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesReplicasTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesReplicasTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunBestPracticesAssessmentWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunBestPracticesAssessmentWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunBestPracticesAssessmentWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesDatabasesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesDatabasesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupResourcePropertiesDatabasesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.EntraAuthenticationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.EntraAuthenticationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDomainDetailsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDomainDetailsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryConnectorDomainDetailsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentRequestTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentRequestTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceManagedInstanceLinkAssessmentRequestTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesBackupInformationTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabaseResourcePropertiesBackupInformationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SNetworkSettingsTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SNetworkSettingsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SNetworkSettingsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesCreateWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesCreateWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerDatabasesCreateWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseListResultTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicensesGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.K8SSettingsTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.K8SSettingsTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DiskSizesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.DiskSizesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupDatabaseReplicaResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupDatabaseReplicaResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlAvailabilityGroupDatabaseReplicaResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunMigrationAssessmentWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunMigrationAssessmentWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerInstancesRunMigrationAssessmentWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.DbmEndpointTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.DbmEndpointTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ManagedInstanceLinkCreateUpdateConfigurationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.ManagedInstanceLinkCreateUpdateConfigurationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.ManagedInstanceLinkCreateUpdateConfigurationTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsForceFailoverAllowDataLossWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsForceFailoverAllowDataLossWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsForceFailoverAllowDataLossWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.ActiveDirectoryDomainControllerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationSummaryTargetSkuTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationSummaryTargetSkuTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesCreateWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesCreateWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerEsuLicensesCreateWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupConfigureTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.AvailabilityGroupConfigureTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupResourceInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerAvailabilityGroupsCreateWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.PostgresInstancesDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.PostgresInstancesDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.azurearcdata.generated.PostgresInstancesDeleteMockTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.FailoverGroupPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.FailoverGroupPropertiesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SqlServerLicenseInnerTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SqlServerInstanceBpaColumnTests
@@ -2497,7 +2496,7 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.CostOptionSelectedValuesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.azurearcdata.generated.CostOptionSelectedValuesTests
 [INFO] Running com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationSummaryTargetSkuCategoryTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationSummaryTargetSkuCategoryTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.azurearcdata.generated.SkuRecommendationSummaryTargetSkuCategoryTests
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -2509,8 +2508,8 @@ org.opentest4j.AssertionFailedError: expected: <fakeTokenPlaceholder> but was: <
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10.111 s
-[INFO] Finished at: 2025-10-01T18:13:53Z
+[INFO] Total time:  9.770 s
+[INFO] Finished at: 2025-10-02T18:14:58Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-azurearcdata: There are test failures.
 [ERROR] 
@@ -2624,8 +2623,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.905 s
-[INFO] Finished at: 2025-10-01T18:39:48Z
+[INFO] Total time:  4.709 s
+[INFO] Finished at: 2025-10-02T18:41:08Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-iotoperations: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-iotoperations/src/main/java/com/azure/resourcemanager/iotoperations/models/AkriConnectorTemplateHelmDeleteConfiguration.java:[142,20] wait() in com.azure.resourcemanager.iotoperations.models.AkriConnectorTemplateHelmDeleteConfiguration cannot override wait() in java.lang.Object
@@ -2667,7 +2666,7 @@ warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generatio
 warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
 warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
 info    | FluentGen | Read YAML
-info    | FluentNamer | Created temp directory for code model: /tmp/code-modelfc74f541-faff-448b-a054-3065a8e1faca9677212712321569855
+info    | FluentNamer | Created temp directory for code model: /tmp/code-modelb7a63104-d1ec-4190-843b-d4fa5cba5b039841299626283311904
 info    | FluentNamer | Load fluent settings
 info    | FluentNamer | Transform code model
 info    | FluentGen | Map code model to client model
@@ -2737,60 +2736,60 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.297 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.290 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.204 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcesListByMhsmResourceWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.IpRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.IpRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.ServiceSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkServiceConnectionStateTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListByResourceGroupMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCheckMhsmNameAvailabilityWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.KeyAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.KeyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSecurityDomainPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsDeleteMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmTriggerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmTriggerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.LifetimeActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.CheckNameAvailabilityResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionItemTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedServiceIdentityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedServiceIdentityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedServiceIdentityTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetDeletedWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.LogSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.OperationDisplayTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcePropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testSerialize -- Time elapsed: 0.007 s <<< ERROR!
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretAttributesTests
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretAttributesTests.testSerialize -- Time elapsed: 0.010 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '1739449678457555780' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2831,50 +2830,50 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MetricSpecificationTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceListResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceListResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceListResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmGeoReplicatedRegionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourcePropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DimensionPropertiesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DimensionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.VaultsListDeletedMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmSkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmSkuTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.OperationInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.OperationInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsPutWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.azure.resourcemanager.keyvault.generated.OperationsListMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.KeyRotationPolicyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsListBySubscriptionMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListBySubscriptionMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsListBySubscriptionMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceListResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmServiceTagRuleTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmServiceTagRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.TrackedResourceInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.TrackedResourceInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.TrackedResourceInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyReleasePolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests
 [ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testSerialize -- Time elapsed: 0.003 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchParametersTests.testSerialize -- Time elapsed: 0.001 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '2726034943657769889' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2923,18 +2922,18 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsCheckNameAvailabilityWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.VaultsCheckNameAvailabilityWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.VaultsCheckNameAvailabilityWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmRotationPolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.AttributesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.006 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.AttributesTests
-[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testSerialize -- Time elapsed: 0.001 s <<< ERROR!
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.AttributesTests
+[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testSerialize -- Time elapsed: 0 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '5273179551661824620' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2945,7 +2944,7 @@ java.time.format.DateTimeParseException: Text '5273179551661824620' could not be
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testDeserialize -- Time elapsed: 0.005 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.AttributesTests.testDeserialize -- Time elapsed: 0.004 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '5273179551661824620' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
 	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1948)
@@ -2957,79 +2956,79 @@ java.time.format.DateTimeParseException: Text '5273179551661824620' could not be
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SkuTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.SkuTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.SkuTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkServiceConnectionStateTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateLinkServiceConnectionStateTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcesListByVaultWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcesListByVaultWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourcesListByVaultWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.RotationPolicyTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.RotationPolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.OperationPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.TriggerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.TriggerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.TriggerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.KeyReleasePolicyTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ResourceListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.UserAssignedIdentityTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionItemTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyRotationPolicyAttributesTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmKeyRotationPolicyAttributesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.VaultsDeleteByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.OperationListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.OperationListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.OperationListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmRegionsListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsCreateOrUpdateMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsPurgeDeletedMockTests
 [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.VaultsPurgeDeletedMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionsGetWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListResultTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.VaultCheckNameAvailabilityParametersTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityParametersTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.NetworkRuleSetTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.NetworkRuleSetTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.NetworkRuleSetTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmNetworkRuleSetTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmNetworkRuleSetTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedManagedHsmPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmsGetByResourceGroupWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.MhsmipRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionInnerTests
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsListByResourceMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsPutWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.CheckMhsmNameAvailabilityResultInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.VirtualNetworkRuleTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
-[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests
 [ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testSerialize -- Time elapsed: 0.001 s <<< ERROR!
 java.time.format.DateTimeParseException: Text '114781880441121611' could not be parsed at index 0
 	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2046)
@@ -3041,7 +3040,7 @@ java.time.format.DateTimeParseException: Text '114781880441121611' could not be 
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
 
-[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testDeserialize -- Time elapsed: 0.002 s <<< ERROR!
+[ERROR] com.azure.resourcemanager.keyvault.generated.SecretPatchPropertiesTests.testDeserialize -- Time elapsed: 0.007 s <<< ERROR!
 java.io.UncheckedIOException: java.io.IOException: java.time.DateTimeException: Instant exceeds minimum or maximum instant
 	at com.azure.core@1.56.0/com.azure.core.implementation.serializer.DefaultJsonSerializer.deserializeFromBytes(DefaultJsonSerializer.java:34)
 	at com.azure.core@1.56.0/com.azure.core.implementation.util.StringContent.toObject(StringContent.java:66)
@@ -3075,21 +3074,21 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 	... 11 more
 
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.azure.resourcemanager.keyvault.generated.MhsmPrivateEndpointConnectionsDeleteMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmLifetimeActionTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.DeletedVaultListResultTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.PrivateLinkResourceTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.azure.resourcemanager.keyvault.generated.VaultsGetDeletedWithResponseMockTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.PrivateEndpointConnectionPropertiesTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.ManagedHsmInnerTests
 [INFO] Running com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.azure.resourcemanager.keyvault.generated.MhsmVirtualNetworkRuleTests
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -3108,8 +3107,8 @@ Caused by: java.time.DateTimeException: Instant exceeds minimum or maximum insta
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  8.403 s
-[INFO] Finished at: 2025-10-01T18:41:24Z
+[INFO] Total time:  7.943 s
+[INFO] Finished at: 2025-10-02T18:42:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project azure-resourcemanager-keyvault: 
 [ERROR] 
@@ -3165,8 +3164,8 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.069 s
-[INFO] Finished at: 2025-10-01T18:41:41Z
+[INFO] Total time:  3.045 s
+[INFO] Finished at: 2025-10-02T18:43:03Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-kubernetesconfiguration: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-kubernetesconfiguration/src/main/java/com/azure/resourcemanager/kubernetesconfiguration/models/KustomizationPatchDefinition.java:[224,20] wait() in com.azure.resourcemanager.kubernetesconfiguration.models.KustomizationPatchDefinition cannot override wait() in java.lang.Object
@@ -3279,6 +3278,703 @@ error   | Autorest completed with an error. If you think the error message is un
 </details>
 
 <details>
+<summary>monitor</summary>
+
+**stdout**
+```
+AutoRest code generation utility [cli version: 3.7.2; node: v20.19.5]
+(C) 2018 Microsoft Corporation.
+https://aka.ms/autorest
+info    | AutoRest core version selected from configuration: 3.9.7.
+info    |    Loading AutoRest core      '/home/runner/.autorest/@autorestcore@3.9.7/nodemodules/@autorest/core/dist' (3.9.7)
+warning | DeprecatedConfig | Using directive.0.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.0.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.1.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.2.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.3.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.4.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.5.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.6.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.7.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.8.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.9.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.10.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.11.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.12.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.13.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.14.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.15.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.16.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.17.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.18.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.19.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.20.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.21.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.22.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.23.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.24.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.25.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.26.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.27.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.28.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.29.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.30.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.31.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.32.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.33.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.34.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.35.suppress which is deprecated and will be removed in the future.
+warning | DeprecatedConfig | Using directive.36.suppress which is deprecated and will be removed in the future.
+info    |    Loading local AutoRest extension '@autorest/java' (/home/runner/work/autorest.java/autorest.java)
+info    |    Loading local AutoRest extension '@autorest/java.fluent' (/home/runner/work/autorest.java/autorest.java/fluentgen)
+info    |    Loading AutoRest extension '@autorest/modelerfour' (4.26.2->4.26.2)
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:11:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRuleAssociations_API.json:11:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:11:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/PrivateLinkScopes/preview/2023-06-01-preview/privateLinkScopes_API.json:5:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > OperationStatus > properties > error)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/PrivateLinkScopes/preview/2023-06-01-preview/privateLinkScopes_API.json:905:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > AzureMonitorPrivateLinkScopeProperties > properties > accessModeSettings)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/PrivateLinkScopes/preview/2023-06-01-preview/privateLinkScopes_API.json:977:9
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:5:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > EventData > properties > resourceProviderName)
+  keys: [ [32m'externalDocs'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:227:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > EventData > properties > resourceType)
+  keys: [ [32m'externalDocs'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:243:9
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/eventCategories_API.json:5:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:5:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > EventData > properties > resourceProviderName)
+  keys: [ [32m'externalDocs'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:230:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > EventData > properties > resourceType)
+  keys: [ [32m'externalDocs'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:246:9
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/alertRulesIncidents_API.json:5:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:5:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2023-01-01-preview/activityLogAlerts_API.json:7:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2018-03-01/metricAlert_API.json:6:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > DynamicMetricCriteria > properties > failingPeriods)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2018-03-01/metricAlert_API.json:1025:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ScheduledQueryRuleProperties > properties > actions)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2025-01-01-preview/scheduledQueryRule_API.json:441:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ScheduledQueryRuleProperties > properties > resolveConfiguration)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2025-01-01-preview/scheduledQueryRule_API.json:463:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > ScheduledQueryRuleResource > properties > properties)
+  keys: [ [32m'required'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2025-01-01-preview/scheduledQueryRule_API.json:540:9
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2019-03-01/metricBaselines_API.json:5:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2024-10-01-preview/actionGroups_API.json:5:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > TestNotificationDetailsResponse > properties > context)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2024-10-01-preview/actionGroups_API.json:489:9
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > IncidentReceiver > properties > connection)
+  keys: [ [32m'type'[39m ]
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/preview/2024-10-01-preview/actionGroups_API.json:1004:9
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2021-10-01/actionGroups_NetworkSecurityPerimeter_API.json:5:5
+warning | OutdatedExtension | Semantic violation: Extension 'x-ms-code-generation-settings' is not supported in Autorest V3. It will just be ignored. (info > x-ms-code-generation-settings)
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2021-10-01/dataCollectionEndpoints_NetworkSecurityPerimeter_API.json:7:5
+warning | IgnoredPropertyNextToRef | Semantic violation: Sibling values alongside $ref will be ignored. See https://github.com/Azure/autorest/blob/main/docs/openapi/howto/$ref-siblings.md for allowed values (components > schemas > Resource > properties > systemData)
+  keys: [ [32m'type'[39m ]
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-configurationAccess' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:348:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-logsIngestion' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:356:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-metricsIngestion' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:364:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-networkAcls' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:372:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-failoverConfiguration' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:412:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpoint-metadata' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:424:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpointResource-properties' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:445:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpointResource-sku' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:481:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpointResource-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:489:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionEndpointResource-systemData' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:532:9
+warning | PreCheck/SchemaMissingType | The schema 'ResourceForUpdate-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionEndpoints_API.json:719:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleAssociation-metadata' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRuleAssociations_API.json:360:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleAssociationProxyOnlyResource-properties' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRuleAssociations_API.json:378:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleAssociationProxyOnlyResource-systemData' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRuleAssociations_API.json:421:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-metadata' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:478:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-endpoints' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:490:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-references' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:502:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-agentSettings' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:510:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-dataSources' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:525:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-directDataSources' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:533:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-destinations' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:541:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRule-ingestionQuotas' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:556:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleResource-properties' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:598:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleResource-sku' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:634:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleResource-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:642:9
+warning | PreCheck/SchemaMissingType | The schema 'DataCollectionRuleResource-systemData' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:685:9
+warning | PreCheck/SchemaMissingType | The schema 'DataImportSources-eventHub' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:780:9
+warning | PreCheck/SchemaMissingType | The schema 'DataSourcesSpec-dataImports' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:865:9
+warning | PreCheck/SchemaMissingType | The schema 'DestinationsSpec-azureMonitorMetrics' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:921:9
+warning | PreCheck/SchemaMissingType | The schema 'IngestionQuotas-logs' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1302:9
+warning | PreCheck/SchemaMissingType | The schema 'LogFileSettings-text' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1340:9
+warning | PreCheck/SchemaMissingType | The schema 'LogFilesDataSource-settings' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1421:9
+warning | PreCheck/SchemaMissingType | The schema 'OtelLogsDataSource-resourceAttributeRouting' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1581:9
+warning | PreCheck/SchemaMissingType | The schema 'OtelMetricsDataSource-resourceAttributeRouting' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1669:9
+warning | PreCheck/SchemaMissingType | The schema 'OtelTracesDataSource-resourceAttributeRouting' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1752:9
+warning | PreCheck/SchemaMissingType | The schema 'ReferencesSpec-enrichmentData' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:1998:9
+warning | PreCheck/SchemaMissingType | The schema 'ResourceForUpdate-identity' with an undefined type and 'allOf'/'anyOf'/'oneOf' is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-03-11/dataCollectionRules_API.json:2026:9
+warning | PreCheck/SchemaMissingType | The schema 'LocalizableString' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:94:5
+warning | PreCheck/SchemaMissingType | The schema 'SenderAuthorization' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:110:5
+warning | PreCheck/SchemaMissingType | The schema 'HttpRequestInfo' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:127:5
+warning | PreCheck/SchemaMissingType | The schema 'EventData' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:148:5
+warning | PreCheck/SchemaMissingType | The schema 'EventDataCollection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/activityLogs_API.json:304:5
+warning | PreCheck/SchemaMissingType | The schema 'LocalizableString' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/eventCategories_API.json:77:5
+warning | PreCheck/SchemaMissingType | The schema 'EventCategoryCollection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/eventCategories_API.json:93:5
+warning | PreCheck/SchemaMissingType | The schema 'LocalizableString' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:97:5
+warning | PreCheck/SchemaMissingType | The schema 'SenderAuthorization' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:113:5
+warning | PreCheck/SchemaMissingType | The schema 'HttpRequestInfo' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:130:5
+warning | PreCheck/SchemaMissingType | The schema 'EventData' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:151:5
+warning | PreCheck/SchemaMissingType | The schema 'EventDataCollection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2015-04-01/tenantActivityLogs_API.json:307:5
+warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:220:5
+warning | PreCheck/SchemaMissingType | The schema 'Resource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:245:9
+warning | PreCheck/SchemaMissingType | The schema 'RetentionPolicy' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:258:5
+warning | PreCheck/SchemaMissingType | The schema 'MetricSettings' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:277:5
+warning | PreCheck/SchemaMissingType | The schema 'LogSettings' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:299:5
+warning | PreCheck/SchemaMissingType | The schema 'ServiceDiagnosticSettings' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:319:5
+warning | PreCheck/SchemaMissingType | The schema 'ServiceDiagnosticSettingsResourcePatch' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:370:5
+warning | PreCheck/SchemaMissingType | The schema 'ServiceDiagnosticSettingsResourcePatch-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-09-01/serviceDiagnosticsSettings_API.json:373:9
+warning | PreCheck/SchemaMissingType | The schema 'Incident' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/alertRulesIncidents_API.json:129:5
+warning | PreCheck/SchemaMissingType | The schema 'IncidentListResult' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/alertRulesIncidents_API.json:161:5
+warning | PreCheck/SchemaMissingType | The schema 'Resource' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:224:5
+warning | PreCheck/SchemaMissingType | The schema 'Resource-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:249:9
+warning | PreCheck/SchemaMissingType | The schema 'RetentionPolicy' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:262:5
+warning | PreCheck/SchemaMissingType | The schema 'LogProfileProperties' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:281:5
+warning | PreCheck/SchemaMissingType | The schema 'LogProfileResourcePatch' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:336:5
+warning | PreCheck/SchemaMissingType | The schema 'LogProfileResourcePatch-tags' with an undefined type and additionalProperties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:339:9
+warning | PreCheck/SchemaMissingType | The schema 'LogProfileCollection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2016-03-01/logProfiles_API.json:352:5
+warning | PreCheck/SchemaMissingType | The schema 'MetricNamespaceName' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-02-01/metricNamespaces_API.json:80:5
+warning | PreCheck/SchemaMissingType | The schema 'MetricNamespaceCollection' with an undefined type and declared properties is a bit ambiguous. This has been auto-corrected to 'type:object'
+    - file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2024-02-01/metricNamespaces_API.json:128:5
+warning | PreCheck/CheckDuplicateSchemas | Checking for duplicate schemas, this could take a (long) while.  Run with --verbose for more detail.
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'Resource' (2 differences):
+  - properties.tags.description: "Gets or sets a list of key value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater in length than 128 characters and a value no greater in length than 256 characters." => "Resource tags"
+  - properties.systemData: {"readOnly":true,"description":"The system metadata related to the response.","$ref":"#/components/schemas/schemas:1520"} => <none>
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'Resource' (8 differences):
+  - properties.id.description: "Azure resource Id" => "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+  - properties.name.description: "Azure resource name" => "The name of the resource"
+  - properties.type.description: "Azure resource type" => "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+  - properties.location: {"x-ms-mutability":["create","read"],"$ref":"#/components/schemas/schemas:461","description":"Resource location"} => <none>
+  - properties.tags: {"$ref":"#/components/schemas/schemas:462","description":"Gets or sets a list of key value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater in length than 128 characters and a value no greater in length than 256 characters."} => <none>
+  - properties.systemData: {"readOnly":true,"description":"The system metadata related to the response.","$ref":"#/components/schemas/schemas:1520"} => <none>
+  - required: ["location"] => <none>
+  - title: <none> => "Resource"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'Resource' (9 differences):
+  - properties.id.$ref: "#/components/schemas/schemas:458" => "#/components/schemas/schemas:1593"
+  - properties.id.description: "Azure resource Id" => "Fully qualified resource ID for the resource. E.g. \"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}\""
+  - properties.name.description: "Azure resource name" => "The name of the resource"
+  - properties.type.description: "Azure resource type" => "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+  - properties.location: {"x-ms-mutability":["create","read"],"$ref":"#/components/schemas/schemas:461","description":"Resource location"} => <none>
+  - properties.tags: {"$ref":"#/components/schemas/schemas:462","description":"Gets or sets a list of key value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater in length than 128 characters and a value no greater in length than 256 characters."} => <none>
+  - properties.systemData.description: "The system metadata related to the response." => "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  - required: ["location"] => <none>
+  - title: <none> => "Resource"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'Resource' (9 differences):
+  - properties.id.$ref: "#/components/schemas/schemas:458" => "#/components/schemas/schemas:1688"
+  - properties.id.description: "Azure resource Id" => "Fully qualified resource ID for the resource. E.g. \"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}\""
+  - properties.name.description: "Azure resource name" => "The name of the resource"
+  - properties.type.description: "Azure resource type" => "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+  - properties.location: {"x-ms-mutability":["create","read"],"$ref":"#/components/schemas/schemas:461","description":"Resource location"} => <none>
+  - properties.tags: {"$ref":"#/components/schemas/schemas:462","description":"Gets or sets a list of key value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater in length than 128 characters and a value no greater in length than 256 characters."} => <none>
+  - properties.systemData.description: "The system metadata related to the response." => "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  - required: ["location"] => <none>
+  - title: <none> => "Resource"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'LocalizableString' (2 differences):
+  - properties.value.description: "the invariant value." => "The invariant value."
+  - properties.localizedValue.description: "the locale specific value." => "The display name."
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (6 differences):
+  - properties.code.$ref: "#/components/schemas/schemas:531" => "#/components/schemas/schemas:739"
+  - properties.code.description: "Error code" => "The error code."
+  - properties.code.readOnly: <none> => true
+  - properties.message.$ref: "#/components/schemas/schemas:532" => "#/components/schemas/schemas:740"
+  - properties.message.description: "Error message indicating why the operation failed." => "The error message indicating why the operation failed."
+  - properties.message.readOnly: <none> => true
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (3 differences):
+  - properties.code: {"$ref":"#/components/schemas/schemas:531","description":"Error code"} => <none>
+  - properties.message: {"$ref":"#/components/schemas/schemas:532","description":"Error message indicating why the operation failed."} => <none>
+  - properties.error: <none> => {"$ref":"#/components/schemas/schemas:827"}
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (3 differences):
+  - properties.code: {"$ref":"#/components/schemas/schemas:531","description":"Error code"} => <none>
+  - properties.message: {"$ref":"#/components/schemas/schemas:532","description":"Error message indicating why the operation failed."} => <none>
+  - properties.error: <none> => {"$ref":"#/components/schemas/schemas:918"}
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (4 differences):
+  - properties.code: {"$ref":"#/components/schemas/schemas:531","description":"Error code"} => <none>
+  - properties.message: {"$ref":"#/components/schemas/schemas:532","description":"Error message indicating why the operation failed."} => <none>
+  - properties.error: <none> => {"$ref":"#/components/schemas/schemas:1554","description":"The error object."}
+  - title: <none> => "Error response"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (4 differences):
+  - properties.code: {"$ref":"#/components/schemas/schemas:531","description":"Error code"} => <none>
+  - properties.message: {"$ref":"#/components/schemas/schemas:532","description":"Error message indicating why the operation failed."} => <none>
+  - properties.error: <none> => {"$ref":"#/components/schemas/schemas:1645","description":"The error object."}
+  - title: <none> => "Error response"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse' (10 differences):
+  - properties.code.$ref: "#/components/schemas/schemas:531" => "#/components/schemas/schemas:1804"
+  - properties.code.description: "Error code" => "The error code."
+  - properties.code.readOnly: <none> => true
+  - properties.message.$ref: "#/components/schemas/schemas:532" => "#/components/schemas/schemas:1805"
+  - properties.message.description: "Error message indicating why the operation failed." => "The error message."
+  - properties.message.readOnly: <none> => true
+  - properties.target: <none> => {"$ref":"#/components/schemas/schemas:1806","description":"The error target.","readOnly":true}
+  - properties.details: <none> => {"x-ms-identifiers":["message","target"],"$ref":"#/components/schemas/schemas:1807","description":"The error details.","readOnly":true}
+  - properties.additionalInfo: <none> => {"x-ms-identifiers":[],"$ref":"#/components/schemas/schemas:1808","description":"The error additional info.","readOnly":true}
+  - title: <none> => "Error Response"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'AzureResource' (10 differences):
+  - properties.id.description: "The resource Id." => "Azure resource Id"
+  - properties.name.description: "The name of the resource." => "Azure resource name"
+  - properties.type.description: "The type of the resource." => "Azure resource type"
+  - properties.location.x-ms-mutability.0: "read" => "create"
+  - properties.location.x-ms-mutability.1: "create" => "read"
+  - properties.location.$ref: "#/components/schemas/schemas:705" => "#/components/schemas/schemas:974"
+  - properties.location.description: "The location of the resource. Azure Activity Log Alert rules are supported on Global, West Europe and North Europe regions." => "Resource location"
+  - properties.tags.description: "The tags of the resource." => "Resource tags"
+  - properties.identity: <none> => {"$ref":"#/components/schemas/schemas:2021"}
+  - required: <none> => ["location"]
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse-error' (2 differences):
+  - properties.details.$ref: "#/components/schemas/schemas:831" => "#/components/schemas/schemas:922"
+  - properties.additionalInfo.$ref: "#/components/schemas/schemas:832" => "#/components/schemas/schemas:923"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorResponse-error-additionalInfoItem' (1 differences):
+  - properties.info.$ref: "#/components/schemas/schemas:835" => "#/components/schemas/schemas:926"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorDetail' (1 differences):
+  - properties.additionalInfo.$ref: "#/components/schemas/schemas:841" => "#/components/schemas/schemas:931"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorDetail' (14 differences):
+  - properties.code.$ref: "#/components/schemas/schemas:838" => "#/components/schemas/schemas:1486"
+  - properties.code.description: "Unlocalized string which can be used to programmatically identify the error." => "The error code."
+  - properties.code.readOnly: <none> => true
+  - properties.message.$ref: "#/components/schemas/schemas:839" => "#/components/schemas/schemas:1487"
+  - properties.message.description: "Describes the error in detail and provides debugging information." => "The error message."
+  - properties.message.readOnly: <none> => true
+  - properties.target.$ref: "#/components/schemas/schemas:840" => "#/components/schemas/schemas:1488"
+  - properties.target.description: "The target of the particular error (for example, the name of the property in error)." => "The error target."
+  - properties.target.readOnly: <none> => true
+  - properties.additionalInfo.$ref: "#/components/schemas/schemas:841" => "#/components/schemas/schemas:1490"
+  - properties.additionalInfo.description: "An array of objects with 'type' and 'info' properties. The schema of 'info' is service-specific and dependent on the 'type' string." => "The error additional info."
+  - properties.additionalInfo.x-ms-identifiers: <none> => []
+  - properties.additionalInfo.readOnly: <none> => true
+  - properties.details: <none> => {"x-ms-identifiers":["message","target"],"$ref":"#/components/schemas/schemas:1489","description":"The error details.","readOnly":true}
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorDetail' (14 differences):
+  - properties.code.$ref: "#/components/schemas/schemas:838" => "#/components/schemas/schemas:1555"
+  - properties.code.description: "Unlocalized string which can be used to programmatically identify the error." => "The error code."
+  - properties.code.readOnly: <none> => true
+  - properties.message.$ref: "#/components/schemas/schemas:839" => "#/components/schemas/schemas:1556"
+  - properties.message.description: "Describes the error in detail and provides debugging information." => "The error message."
+  - properties.message.readOnly: <none> => true
+  - properties.target.$ref: "#/components/schemas/schemas:840" => "#/components/schemas/schemas:1557"
+  - properties.target.description: "The target of the particular error (for example, the name of the property in error)." => "The error target."
+  - properties.target.readOnly: <none> => true
+  - properties.additionalInfo.$ref: "#/components/schemas/schemas:841" => "#/components/schemas/schemas:1559"
+  - properties.additionalInfo.description: "An array of objects with 'type' and 'info' properties. The schema of 'info' is service-specific and dependent on the 'type' string." => "The error additional info."
+  - properties.additionalInfo.x-ms-identifiers: <none> => []
+  - properties.additionalInfo.readOnly: <none> => true
+  - properties.details: <none> => {"x-ms-identifiers":["message","target"],"$ref":"#/components/schemas/schemas:1558","description":"The error details.","readOnly":true}
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorDetail' (14 differences):
+  - properties.code.$ref: "#/components/schemas/schemas:838" => "#/components/schemas/schemas:1646"
+  - properties.code.description: "Unlocalized string which can be used to programmatically identify the error." => "The error code."
+  - properties.code.readOnly: <none> => true
+  - properties.message.$ref: "#/components/schemas/schemas:839" => "#/components/schemas/schemas:1647"
+  - properties.message.description: "Describes the error in detail and provides debugging information." => "The error message."
+  - properties.message.readOnly: <none> => true
+  - properties.target.$ref: "#/components/schemas/schemas:840" => "#/components/schemas/schemas:1648"
+  - properties.target.description: "The target of the particular error (for example, the name of the property in error)." => "The error target."
+  - properties.target.readOnly: <none> => true
+  - properties.additionalInfo.$ref: "#/components/schemas/schemas:841" => "#/components/schemas/schemas:1650"
+  - properties.additionalInfo.description: "An array of objects with 'type' and 'info' properties. The schema of 'info' is service-specific and dependent on the 'type' string." => "The error additional info."
+  - properties.additionalInfo.x-ms-identifiers: <none> => []
+  - properties.additionalInfo.readOnly: <none> => true
+  - properties.details: <none> => {"x-ms-identifiers":["message","target"],"$ref":"#/components/schemas/schemas:1649","description":"The error details.","readOnly":true}
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ErrorDetail-additionalInfoItem' (1 differences):
+  - properties.info.$ref: "#/components/schemas/schemas:844" => "#/components/schemas/schemas:934"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'Origin' (6 differences):
+  - type: "object" => "string"
+  - properties: {"addedBy":{"$ref":"#/components/schemas/schemas:1270","description":"The ID of the origin - for example, in case of 'Manual', the user ID/app ID, and in case of 'Automatic', the name of the automatic system"},"addedByType":{"$ref":"#/components/schemas/AddedByType","description":"The source of the origin - Manual or Automatic"}} => <none>
+  - required: ["addedBy","addedByType"] => <none>
+  - enum: <none> => ["user","system","user,system"]
+  - x-ms-enum: <none> => {"name":"Origin","modelAsString":true}
+  - readOnly: <none> => true
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'TrackedResource' (1 differences):
+  - allOf.0.$ref: "#/components/schemas/schemas:1445" => "#/components/schemas/schemas:1592"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ProxyResource' (1 differences):
+  - allOf.0.$ref: "#/components/schemas/schemas:1445" => "#/components/schemas/schemas:1592"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ProxyResource' (1 differences):
+  - allOf.0.$ref: "#/components/schemas/schemas:1445" => "#/components/schemas/schemas:1687"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'PrivateEndpoint' (1 differences):
+  - properties.id.description: "The ARM identifier for private endpoint." => "The ARM identifier for Private Endpoint"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'PrivateEndpointConnection' (2 differences):
+  - properties.properties.$ref: "#/components/schemas/schemas:1990" => "#/components/schemas/schemas:2036"
+  - allOf.0.$ref: "#/components/schemas/schemas:1687" => "#/components/schemas/schemas:1445"
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'PrivateEndpointConnectionProperties' (3 differences):
+  - properties.groupIds: {"$ref":"#/components/schemas/schemas:1991","description":"The group ids for the private endpoint resource.","readOnly":true} => <none>
+  - properties.privateEndpoint.$ref: "#/components/schemas/schemas:1984" => "#/components/schemas/schemas:2033"
+  - properties.privateEndpoint.description: "The private endpoint resource." => "The resource of private end point."
+warning | PreCheck/DuplicateSchema | Duplicate Schema named 'ManagedServiceIdentity' (2 differences):
+  - properties.userAssignedIdentities.$ref: "#/components/schemas/schemas:2012" => "#/components/schemas/schemas:2029"
+  - properties.userAssignedIdentities.description: "The set of user assigned identities associated with the resource. The userAssignedIdentities dictionary keys will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}. The dictionary values can be empty objects ({}) in requests." => <none>
+warning | SecurityDefinedSpecAndConfig | OpenAPI spec has a security definition but autorest security config is defined. Security config from autorest will be used.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Modeler/MissingType | The schema 'components·1v6g420·schemas·errordetail·properties·additionalinfo·items·properties·info·additionalproperties' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2018-03-01/metricAlert_API.json#/components/schemas/components·1v6g420·schemas·errordetail·properties·additionalinfo·items·properties·info·additionalproperties
+warning | Modeler/MissingType | The schema 'components·89oj09·schemas·errorresponse·properties·error·properties·additionalinfo·items·properties·info·additionalproperties' has no type or format information whatsoever. Location:
+   file:///home/runner/work/autorest.java/autorest.java/azure-rest-api-specs/specification/monitor/resource-manager/Microsoft.Insights/stable/2018-03-01/metricAlert_API.json#/components/schemas/components·89oj09·schemas·errorresponse·properties·error·properties·additionalinfo·items·properties·info·additionalproperties
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | Deprecated | seal-single-value-enum-by-default is a temporary flag that WILL be removed in the future. Please change the spec to add x-ms-enum.modelAsString=false for enums with this issue.
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Origin' -> 'OriginAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ManagedServiceIdentity' -> 'ManagedServiceIdentityAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetail' -> 'ErrorDetailAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetail' -> 'ErrorDetailAutoGenerated2'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetail' -> 'ErrorDetailAutoGenerated3'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetail' -> 'ErrorDetailAutoGenerated4'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'PrivateEndpointConnection' -> 'PrivateEndpointConnectionAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'PrivateEndpointConnectionProperties' -> 'PrivateEndpointConnectionPropertiesAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'PrivateEndpoint' -> 'PrivateEndpointAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated2'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated3'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated4'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated5'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'Resource' -> 'ResourceAutoGenerated6'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'TrackedResource' -> 'TrackedResourceAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated2'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated3'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated4'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated5'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponse' -> 'ErrorResponseAutoGenerated6'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ProxyResource' -> 'ProxyResourceAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ProxyResource' -> 'ProxyResourceAutoGenerated2'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'LocalizableString' -> 'LocalizableStringAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'AzureResource' -> 'AzureResourceAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponseError' -> 'ErrorResponseErrorAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorDetailAdditionalInfoItem' -> 'ErrorDetailAdditionalInfoItemAutoGenerated'
+warning | PreNamer/DeduplicateName | Deduplicating schema name: 'ErrorResponseErrorAdditionalInfoItem' -> 'ErrorResponseErrorAdditionalInfoItemAutoGenerated'
+info    | FluentGen | Read YAML
+info    | FluentNamer | Created temp directory for code model: /tmp/code-model68ff1e48-f88d-4a30-b382-a791fd6c761910816312899936323569
+info    | FluentNamer | Load fluent settings
+info    | FluentNamer | Transform code model
+info    | SchemaNameNormalization | Override default name, from 'timeStamp' to 'timestamp'
+info    | SchemaNameNormalization | Override default name, from 'resourceregion' to 'resourceRegion'
+info    | SchemaNameNormalization | Override default name, from 'timeStamp' to 'timestamp'
+info    | SchemaNameNormalization | Override default name, from 'webHookProperties' to 'webhookProperties'
+info    | SchemaNameNormalization | Override default name, from 'MetricAlertActionWebHookProperties' to 'MetricAlertActionWebhookProperties'
+info    | SchemaRenamer | Rename model from 'MetricUnit' to 'Unit'
+info    | NamingConflictResolver | Rename operation group from 'ServiceDiagnosticSettings' to 'ServiceDiagnosticSettingsOperation'
+info    | NamingConflictResolver | Rename operation group from 'ScheduledQueryRule' to 'ScheduledQueryRuleOperation'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'DataCollectionEndpoints'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'DataCollectionEndpoints'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'DataCollectionRules'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'DataCollectionRules'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'PrivateLinkScopes'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'PrivateLinkScopeOperationStatus'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'AutoscaleSettings'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'AutoscaleSettings'
+warning | OperationNameNormalization | Conflict operation name found after attempted rename '[list]', in operation group 'MetricDefinitions'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'ActivityLogAlerts'
+info    | OperationNameNormalization | Rename operation from 'listBySubscriptionId' to 'list', in operation group 'ActivityLogAlerts'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'MetricAlerts'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'MetricAlerts'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'ScheduledQueryRules'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'ScheduledQueryRules'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'ActionGroups'
+info    | OperationNameNormalization | Rename operation from 'listBySubscriptionId' to 'list', in operation group 'ActionGroups'
+info    | OperationNameNormalization | Rename operation from 'listBySubscription' to 'list', in operation group 'AzureMonitorWorkspaces'
+info    | OperationNameNormalization | Rename operation from 'get' to 'getByResourceGroup', in operation group 'AzureMonitorWorkspaces'
+info    | ResourceTypeNormalization | Add parent Resource, for 'DataCollectionEndpointResource'
+info    | ResourceTypeNormalization | Rename system data from 'DataCollectionEndpointResourceSystemData' to 'SystemData'
+warning | ResourceTypeNormalization | Ignored properties [], for DataCollectionEndpointResourceSystemData
+info    | ResourceTypeNormalization | Add parent ProxyResource, for 'DataCollectionRuleAssociationProxyOnlyResource'
+info    | ResourceTypeNormalization | Rename system data from 'DataCollectionRuleAssociationProxyOnlyResourceSystemData' to 'SystemData'
+warning | ResourceTypeNormalization | Ignored properties [], for DataCollectionRuleAssociationProxyOnlyResourceSystemData
+info    | ResourceTypeNormalization | Add parent Resource, for 'DataCollectionRuleResource'
+info    | ResourceTypeNormalization | Rename system data from 'DataCollectionRuleResourceSystemData' to 'SystemData'
+warning | ResourceTypeNormalization | Ignored properties [], for DataCollectionRuleResourceSystemData
+info    | ResourceTypeNormalization | Change parent from 'TrackedResource' to 'Resource', for 'AzureMonitorPrivateLinkScope'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'PrivateEndpointConnection'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'PrivateLinkResource'
+info    | ResourceTypeNormalization | Change parent from 'AzureResource' to 'Resource', for 'ActivityLogAlertResource'
+info    | ResourceTypeNormalization | Add parent Resource, for 'ScheduledQueryRuleResource'
+info    | ResourceTypeNormalization | Change parent from 'AzureResource' to 'Resource', for 'ActionGroupResource'
+info    | ResourceTypeNormalization | Change parent from 'TrackedResource' to 'Resource', for 'AzureMonitorWorkspaceResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'PrivateEndpointConnectionAutoGenerated'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'AzureResourceManagerCommonTypesTrackedResourceUpdate'
+info    | ResourceTypeNormalization | Change parent from 'TrackedResource' to 'Resource', for 'HealthModel'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
+info    | ResourceTypeNormalization | Rename schema from 'ProxyResource' to 'ProxyResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'TrackedResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
+info    | ResourceTypeNormalization | Rename schema from 'ProxyResource' to 'ProxyResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'ProxyResource'
+info    | ResourceTypeNormalization | Rename schema from 'ProxyResource' to 'ProxyResource'
+info    | ResourceTypeNormalization | Change parent from 'Resource' to 'ProxyResource', for 'TrackedResource'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseCommonV2' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponse' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'AutoscaleErrorResponse' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseAutoGenerated' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorContract' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ManagementError' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseAutoGenerated3' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseAutoGenerated4' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseAutoGenerated5' to 'ManagementError'
+info    | ErrorTypeNormalization | Rename error from 'ErrorResponseAutoGenerated6' to 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ErrorAdditionalInfo'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ErrorDetailAutoGenerated2'
+info    | SchemaCleanup | Remove unused object schema 'ErrorResponseErrorAdditionalInfoItem'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'ErrorDetailAutoGenerated3'
+info    | SchemaCleanup | Remove unused object schema 'ErrorResponseErrorAdditionalInfoItemAutoGenerated'
+info    | SchemaCleanup | Remove unused object schema 'ManagementError'
+info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
+info    | SchemaCleanup | Remove unused object schema 'AzureResource'
+info    | SchemaCleanup | Remove unused object schema 'AzureResource'
+info    | SchemaCleanup | Remove unused object schema 'TrackedResource'
+info    | SchemaCleanup | Remove unused choice schema 'CreatedByType'
+info    | SchemaCleanup | Remove unused object schema 'ErrorDetailAdditionalInfoItem'
+info    | SchemaCleanup | Remove unused object schema 'ErrorDetailAdditionalInfoItemAutoGenerated'
+info    | FluentGen | Map code model to client model
+info    | FluentMapper | Add Inner to response types: [DataCollectionRuleResource, LocalizableString, HealthModel, Response, NetworkSecurityPerimeterConfiguration, ServiceDiagnosticSettingsResource, TestNotificationDetailsResponse, Relationship, MetricsContainerResource, PrivateEndpointConnection, EventData, RelatedAlerts, SubscriptionScopeMetricDefinition, DataCollectionRuleAssociationProxyOnlyResource, PrivateLinkResourceListResult, PredictiveResponse, InvestigationResult, MetricAlertResource, LogProfileResource, SignalDefinition, PrivateEndpointConnectionListResult, DiscoveryRule, PagedRelatedResource, DataCollectionEndpointResource, ActivityLogAlertResource, AutoscaleSettingResource, MetricDefinition, PrivateLinkResource, AzureMonitorWorkspaceResource, Incident, SingleMetricBaseline, MetricNamespace, Operation, ScopedResource, IssueResource, PagedRelatedAlert, MetricAlertStatusCollection, ActionGroupResource, ScheduledQueryRuleResource, Entity, RelatedResources, OperationStatus, AuthenticationSetting, AzureMonitorPrivateLinkScope, InvestigationMetadata]
+info    | FluentMapper | Add Inner for type 'LocalizableString': []
+info    | FluentMapper | Add Inner as requested: [ScaleRule, AutoscaleProfile]
+info    | Javagen | Client property name subscriptionId
+info    | Javagen | Client property name endpoint
+info    | FluentGen | Java template for client model
+warning | JavaPackage | Skip unit test for model 'DataCollectionRuleResourceInner', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'DataCollectionRuleResourceProperties', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'DataCollectionRule', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'DataCollectionRuleDataSources', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'DataSourcesSpec', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'EtwProviderDataSource', caused by key 'keyword'
+warning | JavaPackage | Skip unit test for model 'OperationStatusInner', caused by key 'code'
+warning | JavaPackage | Skip unit test for model 'EventDataCollection', caused by key 'authorization'
+warning | JavaPackage | Skip unit test for model 'EventDataInner', caused by key 'authorization'
+warning | JavaPackage | Skip unit test for model 'ServiceDiagnosticSettingsResourceInner', caused by key 'eventHubAuthorizationRuleId'
+warning | JavaPackage | Skip unit test for model 'ServiceDiagnosticSettings', caused by key 'eventHubAuthorizationRuleId'
+warning | JavaPackage | Skip unit test for model 'ServiceDiagnosticSettingsResourcePatch', caused by key 'eventHubAuthorizationRuleId'
+warning | JavaPackage | Skip unit test for model 'ResponseInner', caused by key 'errorCode'
+warning | JavaPackage | Skip unit test for model 'Metric', caused by key 'errorCode'
+error   | FluentGen | Failed to successfully run fluentgen plugin java.lang.NumberFormatException: For input string: ".nan"
+java.lang.NumberFormatException: For input string: ".nan"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:65)
+	at java.base/java.lang.Long.parseLong(Long.java:678)
+	at java.base/java.lang.Long.valueOf(Long.java:1144)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromType(ModelTestCaseUtil.java:145)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.addForProperty(ModelTestCaseUtil.java:215)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromModel(ModelTestCaseUtil.java:68)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromType(ModelTestCaseUtil.java:184)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.addForProperty(ModelTestCaseUtil.java:215)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromModel(ModelTestCaseUtil.java:68)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromType(ModelTestCaseUtil.java:184)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromType(ModelTestCaseUtil.java:161)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.addForProperty(ModelTestCaseUtil.java:215)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromModel(ModelTestCaseUtil.java:68)
+	at com.microsoft.typespec.http.client.generator.core.util.ModelTestCaseUtil.jsonFromModel(ModelTestCaseUtil.java:53)
+	at com.microsoft.typespec.http.client.generator.core.template.ModelTestTemplate.write(ModelTestTemplate.java:76)
+	at com.microsoft.typespec.http.client.generator.core.model.javamodel.JavaPackage.addModelUnitTest(JavaPackage.java:309)
+	at com.microsoft.typespec.http.client.generator.mgmt.FluentGen.handleTemplate(FluentGen.java:275)
+	at com.microsoft.typespec.http.client.generator.mgmt.FluentGen.processInternal(FluentGen.java:101)
+	at com.microsoft.typespec.http.client.generator.core.extension.plugin.NewPlugin.process(NewPlugin.java:324)
+	at com.azure.autorest.fluent.Main.lambda$main$1(Main.java:14)
+	at com.microsoft.typespec.http.client.generator.core.extension.jsonrpc.Connection.lambda$dispatch$2(Connection.java:143)
+	at com.microsoft.typespec.http.client.generator.core.extension.jsonrpc.Connection.lambda$process$4(Connection.java:245)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+	Suppressed: java.lang.IllegalStateException: Writing of the JSON object must be completed before the writer can be closed. Current writing state is 'ROOT'.
+		at com.azure.json.implementation.DefaultJsonWriter.close(DefaultJsonWriter.java:219)
+		at com.microsoft.typespec.http.client.generator.core.template.ModelTestTemplate.write(ModelTestTemplate.java:74)
+		... 12 more
+
+fatal   | Process() cancelled due to failure 
+error   |   Error: Plugin fluentgen reported failure.
+error   | Autorest completed with an error. If you think the error message is unclear, or is a bug, please declare an issues at https://github.com/Azure/autorest/issues with the error message you are seeing.
+
+```
+**stderr**
+```
+
+```
+</details>
+
+<details>
 <summary>network</summary>
 
 **stdout**
@@ -3344,8 +4040,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  23.540 s
-[INFO] Finished at: 2025-10-01T18:54:38Z
+[INFO] Total time:  24.022 s
+[INFO] Finished at: 2025-10-02T18:55:55Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project azure-resourcemanager-network: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-network/src/test/java/com/azure/resourcemanager/network/generated/NetworkManagersCreateOrUpdateWithResponseMockTests.java:[14,1] a type with the same simple name is already defined by the single-type-import of com.azure.resourcemanager.network.NetworkManager
@@ -3454,8 +4150,8 @@ error   | Autorest completed with an error. If you think the error message is un
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.287 s
-[INFO] Finished at: 2025-10-01T19:05:23Z
+[INFO] Total time:  2.378 s
+[INFO] Finished at: 2025-10-02T19:06:45Z
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project azure-resourcemanager-resourcegraph: Compilation failure: Compilation failure: 
 [ERROR] /home/runner/work/autorest.java/autorest.java/fluent_generated/azure-resourcemanager-resourcegraph/src/main/java/com/azure/resourcemanager/resourcegraph/fluent/ResourceGraphClient.java:[26,12] method getEndpoint() is already defined in interface com.azure.resourcemanager.resourcegraph.fluent.ResourceGraphClient
